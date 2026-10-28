@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "format": "AVIF",
+  "page_count": 84,
+  "resolution": "one native-resolution image per page",
+  "bit_depth": 8,
+  "quality": {
+    "ordinary": 35,
+    "detail": 45,
+    "detail_source_pdf_pages": [
+      1,
+      2,
+      26,
+      42,
+      43
+    ]
+  },
+  "speed": 0,
+  "effort": "maximum libheif encoder effort",
+  "chroma": {
+    "monochrome": "400",
+    "color": "420",
+    "monochrome_condition": "Every source RGB pixel has exactly equal channels.",
+    "monochrome_page_count": 82,
+    "color_page_count": 2
+  },
+  "color_space": "sRGB; unprofiled source RGB interpreted as sRGB",
+  "metadata_stripped": true,
+  "upscaled": false,
+  "tools": {
+    "imagemagick": "Version: ImageMagick 7.1.2-18 Q16 x86_64 23822 https://imagemagick.org",
+    "libheif": "1.21.2",
+    "libaom_installed_package": "3.13.1-2ubuntu0.1"
+  },
+  "encoder_operations": [
+    "Interpret RGB as sRGB",
+    "Use Grayscale type only after exact channel equality",
+    "Retain native dimensions",
+    "Encode 8-bit AVIF, strip ancillary metadata, heic:chroma=420, heic:speed=0, quality 35 or 45"
+  ],
+  "quality_qualification": {
+    "tested_values": [
+      25,
+      30,
+      35,
+      45
+    ],
+    "selection": "Q35 preserves ordinary notation detail; Q45 retains faint handwriting, fine index text and faded cover details. Lower tested values visibly soften thin detail.",
+    "limits": "Sample-supported selection; no claim of an exhaustive global size minimum or every-glyph visual certification."
+  },
+  "verification": {
+    "files": 84,
+    "bytes": 9576956,
+    "checks": [
+      "All source/restoration lineage and recorded donor-region approvals verified",
+      "All final file digests and dimensions verified",
+      "Actual AV1 chroma and 8-bit signaling checked",
+      "Final filenames and raw restored RGB hashes matched to page metadata"
+    ],
+    "native_decode_comparisons": [
+      {
+        "sequence": 1,
+        "page_id": "p-2ae39d65869e",
+        "file": "pages/0001.avif",
+        "sha256": "cb2514d82e9b407fdc6438812b04a6f6c27ab082afcde7dc5cb23959dfa68994",
+        "native_regions": [
+          [
+            502,
+            1560,
+            1102,
+            1920
+          ]
+        ],
+        "reviewed_features": "Faded cover publisher imprint and original color.",
+        "result": "No added musical or textual ambiguity observed in the compared regions."
+      },
+      {
+        "sequence": 2,
+        "page_id": "p-5380f5bcc2a2",
+        "file": "pages/0002.avif",
+        "sha256": "3c1349e3c4572bd0cf9fa99c642a809cf7fb1b6b93520319425ef87972a1204c",
+        "native_regions": [
+          [
+            373,
+            1551,
+            973,
+            1911
+          ]
+        ],
+        "reviewed_features": "Dense shape notes, sharp/natural signs, dotted rhythms and lyrics.",
+        "result": "No added musical or textual ambiguity observed in the compared regions."
+      },
+      {
+        "sequence": 3,
+        "page_id": "p-106820a51136",
+        "file": "pages/0003.avif",
+        "sha256": "d4ff832208ddbb1bdce2df1d1ea7c5f9a28576277aab80e497c645b372decb63",
+        "native_regions": [
+          [
+            428,
+            1492,
+            1028,
+            1852
+          ]
+        ],
+        "reviewed_features": "Both publisher imprints and adjacent faint pencil.",
+        "result": "No added musical or textual ambiguity observed in the compared regions."
+      },
+      {
+        "sequence": 5,
+        "page_id": "p-9396357ed40c",
+        "file": "pages/0005.avif",
+        "sha256": "2dd7103194959eafce055ad69eeeaea9d9928af8abd04c1859a3a434fef86bb3",
+        "native_regions": [
+          [
+            349,
+            779,
+            949,
+            1139
+          ]
+        ],
+        "reviewed_features": "Lower unique fragment staves, shaped notes and lyric continuation.",
+        "result": "No added musical or textual ambiguity observed in the compared regions."
+      },
+      {
+        "sequence": 6,
+        "page_id": "p-63363c5efb1a",
+        "file": "pages/0006.avif",
+        "sha256": "a8fea18c3f2bba722fb79843b915a1e48a20219a6865e10f3e965fc2d04145e0",
+        "native_regions": [
+          [
+            329,
+            1543,
+            929,
+            1903
+          ],
+          [
+            40,
+            1850,
+            800,
+            2260
+          ]
+        ],
+        "reviewed_features": "Donor-repaired closing music systems, sharps, slurs and lyric word divisions.",
+        "result": "No added musical or textual ambiguity observed in the compared regions."
+      },
+      {
+        "sequence": 8,
+        "page_id": "p-90b65ff02f59",
+        "file": "pages/0008.avif",
+        "sha256": "fef09c3209399799679ffbd630f5781adbd64e40a8eaf120c80254417ce13c10",
+        "native_regions": [
+          [
+            80,
+            1350,
+            680,
+            1710
+          ]
+        ],
+        "reviewed_features": "Hollow noteheads, dotted rhythm, flags and lyric hyphens.",
+        "result": "No added musical or textual ambiguity observed in the compared regions."
+      },
+      {
+        "sequence": 12,
+        "page_id": "p-745c0509a7f1",
+        "file": "pages/0012.avif",
+        "sha256": "505d1ce8fd1954b8f842b08177e175de616ca2feb587476ffb83b706fa5f6a4f",
+        "native_regions": [
+          [
+            100,
+            180,
+            700,
+            540
+          ]
+        ],
+        "reviewed_features": "Key signature, naturals, shaped notes and small lyric glyphs.",
+        "result": "No added musical or textual ambiguity observed in the compared regions."
+      },
+      {
+        "sequence": 27,
+        "page_id": "p-0a39330730a4",
+        "file": "pages/0027.avif",
+        "sha256": "b80f3259c0d61ed5fd7ee16bf8e44571687f9329546cca8db46e9a733c0dc230",
+        "native_regions": [
+          [
+            720,
+            1050,
+            1320,
+            1410
+          ]
+        ],
+        "reviewed_features": "Thin hollow noteheads, stems, slurs and staff rules in the right column.",
+        "result": "No added musical or textual ambiguity observed in the compared regions."
+      },
+      {
+        "sequence": 51,
+        "page_id": "p-668edc85a015",
+        "file": "pages/0051.avif",
+        "sha256": "f06f39d848004d697902928c2d9a06ca6fca3278c4b425f036ab88165422a25b",
+        "native_regions": [
+          [
+            450,
+            20,
+            1050,
+            380
+          ]
+        ],
+        "reviewed_features": "Pencil annotation, small copyright line, title and shaped notes.",
+        "result": "No added musical or textual ambiguity observed in the compared regions."
+      },
+      {
+        "sequence": 64,
+        "page_id": "p-685e4708c675",
+        "file": "pages/0064.avif",
+        "sha256": "3134d05195bdb51e8d73948362da28fe53e3f20114720b7406936f368883cefc",
+        "native_regions": [
+          [
+            20,
+            1650,
+            800,
+            2050
+          ]
+        ],
+        "reviewed_features": "Corrected donor overlap, recovered bottom-left notes, shaped-note outlines and final lyric line.",
+        "result": "No added musical or textual ambiguity observed in the compared regions.",
+        "independent_review": "A second Codex review confirmed the original diamond and oval remain distinct without a third head; key, clef, neighboring hollow head and beam retain structure at native, 2x and 4x inspection."
+      },
+      {
+        "sequence": 83,
+        "page_id": "p-4cef13152bf1",
+        "file": "pages/0083.avif",
+        "sha256": "2b4ef96ca02e1e366fe55d7bfe7f3a1db1374682193725bdc3ad4b8866f09d24",
+        "native_regions": [
+          [
+            40,
+            980,
+            720,
+            1380
+          ]
+        ],
+        "reviewed_features": "Small index entries and numbers across faint pencil and the fold.",
+        "result": "No added musical or textual ambiguity observed in the compared regions."
+      },
+      {
+        "sequence": 84,
+        "page_id": "p-c88851ff7b1c",
+        "file": "pages/0084.avif",
+        "sha256": "270f5c0e29277ce8d046f97723a872eaf5039e8fe4acfeb303c746602867166a",
+        "native_regions": [
+          [
+            200,
+            120,
+            1000,
+            720
+          ]
+        ],
+        "reviewed_features": "Faint penciled arithmetic and retained cover color.",
+        "result": "No added musical or textual ambiguity observed in the compared regions."
+      }
+    ]
+  }
+}

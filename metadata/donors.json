@@ -1,0 +1,150 @@
+[
+  {
+    "donor_id": "gw1923-wonderful-jesus",
+    "title": "Wonderful Jesus",
+    "book": {
+      "title": "The Gospel Way",
+      "publisher": "The A. J. Showalter Co.",
+      "publication_place": "Dalton, Georgia",
+      "publication_year": 1923,
+      "hymn_number": "127",
+      "hymnary_digital_scan_page": "126"
+    },
+    "credit": "Digitized page accessed through Hymnary.org, Calvin University. Historical publication by The A. J. Showalter Co.; author James Rowe, composer J. P. Denton. A distinct holding-library or scanner credit was not established from the accessed pages.",
+    "url": "https://hymnary.org/hymn/GW1923/127",
+    "role": "corroborating-reference",
+    "source_sha256": "e853e0f46e1f3ecc7620eba3f709f9cae962bcd9cf933999a71b87ab08350970",
+    "limitations": [
+      "Round noteheads differ from the shaped-note CRS printing: this is not an interchangeable pixel patch.",
+      "Visual comparison of surviving passages supports the match; a complete four-part note-by-note transcription/collation has not been performed.",
+      "Hymnary digital scan page 126 is not asserted to be a printed page number. The scan visibly identifies hymn No. 127."
+    ],
+    "used_regions": []
+  },
+  {
+    "donor_id": "m2z1922-wonderful-jesus",
+    "title": "Wonderful Jesus",
+    "book": {
+      "title": "Marching to Zion",
+      "publisher": "The A. J. Showalter Co.",
+      "publication_place": "Dalton, Georgia",
+      "publication_year": 1922,
+      "hymn_number": "21",
+      "hymnary_digital_scan_page": "21"
+    },
+    "credit": "Digitized page accessed through Hymnary.org, Calvin University. Historical publication by The A. J. Showalter Co.; author James Rowe, composer J. P. Denton. A distinct holding-library or scanner credit was not established from the accessed pages.",
+    "url": "https://hymnary.org/hymn/M2Z1922/21",
+    "role": "corroborating-reference",
+    "source_sha256": "611379f215053d339ce6bf292c3167d49dbbd1a9829d39352219588ae73635f7",
+    "limitations": [
+      "Round noteheads differ from the shaped-note CRS printing.",
+      "This is another printed occurrence, not evidence that the two Showalter books derive from independent musical sources.",
+      "No complete four-part transcription/collation performed."
+    ],
+    "used_regions": []
+  },
+  {
+    "donor_id": "bw1925-wonderful-jesus",
+    "title": "Wonderful Jesus",
+    "book": {
+      "title": "The Blessed Way",
+      "publisher": "The A. J. Showalter Co.",
+      "publication_place": "Dalton, Georgia",
+      "publication_year": 1925,
+      "hymn_number": "77",
+      "hymnary_digital_scan_page": "80"
+    },
+    "credit": "Digitized page accessed through Hymnary.org, Calvin University. Historical publication by The A. J. Showalter Co.; author James Rowe, composer J. P. Denton. A distinct holding-library or scanner credit was not established from the accessed pages.",
+    "url": "https://hymnary.org/hymn/BW1925/77",
+    "role": "local-pixel-source",
+    "source_sha256": "ef5d9c23a5bb636fe7ccc1dce1a1f8674a76bbb818bfb42cc572b234b2efa49d",
+    "file": "restoration/sources/blessed-way-1925-77.jpg",
+    "limitations": [
+      "The owner notice reads 1912 rather than 1913. No correction or interpretation of that discrepancy is asserted.",
+      "This setting uses D.S. and Fine, condensing the song to four systems; CRS writes out the ending in five systems.",
+      "The two musical regions and two single-word crops are evaluated separately against surviving CRS and the 1913-imprint references; no whole-page arrangement equivalence is claimed.",
+      "The scan also includes the ending of a different hymn above Wonderful Jesus."
+    ],
+    "used_regions": [
+      [
+        40,
+        2290,
+        2200,
+        2715
+      ],
+      [
+        1820,
+        1990,
+        2200,
+        2225
+      ],
+      [
+        1180,
+        2205,
+        1285,
+        2270
+      ],
+      [
+        1320,
+        2205,
+        1410,
+        2270
+      ]
+    ]
+  },
+  {
+    "donor_id": "daily1907-lords-supper",
+    "title": "The Lord’s Supper",
+    "book": {
+      "title": "Primitive Baptist Hymn and Tune Book",
+      "compilers": [
+        "John R. Daily",
+        "J. Harvey Daily"
+      ],
+      "publisher": "John R. & J. Harvey Daily",
+      "publication_place": "Indianapolis, Indiana",
+      "date_evidence": "Preface dated September 1907; copyright-entry notice dated 1902. No later edition date is inferred.",
+      "hymn_number": "171",
+      "pdf_page_number": 111,
+      "printed_page_number": null
+    },
+    "credit": "Public PDF accessed at PrimitiveBaptist.net. Historical publication by John R. & J. Harvey Daily, Indianapolis; words credited to Joseph Hart and tune to Hugh Wilson. A separate scanning institution was not established from the accessed source.",
+    "url": "https://primitivebaptist.net/singing/primitive-baptist-hymn-and-tune-book-by-john-and-harvey-daily.pdf",
+    "role": "local-pixel-source",
+    "source_sha256": "58c0b9ff4d381aaee0cb5793f292834cf9ea48f4319012d2398289b5f6a5ca3a",
+    "file": "restoration/sources/daily-1907-171.png",
+    "pdf": {
+      "download_url": "https://primitivebaptist.net/singing/primitive-baptist-hymn-and-tune-book-by-john-and-harvey-daily.pdf",
+      "sha256": "642a2d2c89e0f395370d4b93bd2de99f99ba4a9dcdfef9b489b0bd57bbc94aa5",
+      "bytes": 14602405
+    },
+    "render_lineage": {
+      "source_pdf_sha256": "642a2d2c89e0f395370d4b93bd2de99f99ba4a9dcdfef9b489b0bd57bbc94aa5",
+      "page_index_zero_based": 110,
+      "pdf_page_number": 111,
+      "tool": "PyMuPDF",
+      "version": "1.27.2.2",
+      "matrix": [
+        3,
+        3
+      ],
+      "colorspace": "RGB",
+      "alpha": false,
+      "verification": "Re-rendered PNG bytes match the stored PNG SHA256."
+    },
+    "limitations": [
+      "No full arrangement collation or claim of identical engraving.",
+      "Verse wording differs elsewhere; no donor lyrics are used.",
+      "Donor printing is worn and its source stroke gaps remain; no notes or lines are drawn to fill them.",
+      "Preface/copyright evidence identifies the early publication context; no exact later impression date is claimed."
+    ],
+    "used_regions": [
+      [
+        400,
+        1700,
+        770,
+        1900
+      ]
+    ]
+  }
+]

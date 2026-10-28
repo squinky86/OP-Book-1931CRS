@@ -1,0 +1,1430 @@
+[
+  {
+    "sequence": 1,
+    "id": "p-2ae39d65869e",
+    "description": "Front cover with title and Slater Music Company imprint; preserve wear and markings.",
+    "kind": "front-cover",
+    "source_pdf_pages": [
+      1
+    ],
+    "file": "pages/0001.avif",
+    "width": 1605,
+    "height": 2329,
+    "sha256": "cb2514d82e9b407fdc6438812b04a6f6c27ab082afcde7dc5cb23959dfa68994",
+    "restored_rgb_sha256": "da70fcf4065816d0822462a92cf02f82fae5ac90568d68c11aedf960874803f0",
+    "bytes": 132394,
+    "chroma": "420",
+    "quality": 45
+  },
+  {
+    "sequence": 2,
+    "id": "p-5380f5bcc2a2",
+    "description": "Inside front cover: Watching You; handwritten shelfmark.",
+    "kind": "music",
+    "source_pdf_pages": [
+      2
+    ],
+    "file": "pages/0002.avif",
+    "width": 1346,
+    "height": 2315,
+    "sha256": "3c1349e3c4572bd0cf9fa99c642a809cf7fb1b6b93520319425ef87972a1204c",
+    "restored_rgb_sha256": "f7175f8077f73a268768df70da88b26fb45de5ba6d3489d3676998acc535f3f3",
+    "bytes": 226883,
+    "chroma": "400",
+    "quality": 45
+  },
+  {
+    "sequence": 3,
+    "id": "p-106820a51136",
+    "description": "Title page with compiler and both publisher imprints.",
+    "kind": "title",
+    "source_pdf_pages": [
+      2
+    ],
+    "file": "pages/0003.avif",
+    "width": 1457,
+    "height": 2228,
+    "sha256": "d4ff832208ddbb1bdce2df1d1ea7c5f9a28576277aab80e497c645b372decb63",
+    "restored_rgb_sha256": "5b24559664f5429f2a372debacef16ac4427bfe95594d33d41ca904658c98133",
+    "bytes": 77901,
+    "chroma": "400",
+    "quality": 45
+  },
+  {
+    "sequence": 4,
+    "id": "p-ec0148267a0c",
+    "description": "Are You Washed in the Blood: surviving lower fragment exposed in PDF view 3.",
+    "kind": "fragment",
+    "source_pdf_pages": [
+      3
+    ],
+    "file": "pages/0004.avif",
+    "width": 1308,
+    "height": 1243,
+    "sha256": "a5958606cfa69b3028e5dfdfe5ab3e00737e061930e1806a7d531af0a33c2ea3",
+    "restored_rgb_sha256": "c0a40f5d486c8ecafbd1079808fd1142a91c310678cc3696e801ba07f81862f5",
+    "bytes": 51546,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 5,
+    "id": "p-9396357ed40c",
+    "description": "I'll Be Satisfied: surviving lower fragment exposed in PDF view 3.",
+    "kind": "fragment",
+    "source_pdf_pages": [
+      3
+    ],
+    "file": "pages/0005.avif",
+    "width": 1298,
+    "height": 1164,
+    "sha256": "2dd7103194959eafce055ad69eeeaea9d9928af8abd04c1859a3a434fef86bb3",
+    "restored_rgb_sha256": "eab5b55151af75f41da0d57b0d9ca680bcd1e75d3fd31d80aeb3d875f3c005bc",
+    "bytes": 67429,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 6,
+    "id": "p-63363c5efb1a",
+    "description": "Wonderful Jesus, No. 2: source fragments with documented local repairs from a matching historical printing.",
+    "kind": "music",
+    "source_pdf_pages": [
+      4
+    ],
+    "file": "pages/0006.avif",
+    "width": 1258,
+    "height": 2304,
+    "sha256": "a8fea18c3f2bba722fb79843b915a1e48a20219a6865e10f3e965fc2d04145e0",
+    "restored_rgb_sha256": "8af7834802530b3c30c3bc7b7d2fa264f792b4f00bb0c0a54bc0b7b4a78067c8",
+    "bytes": 111163,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 7,
+    "id": "p-faa10fe2578d",
+    "description": "I Will Trade the Old Cross for a Crown, No. 3: complete surviving source-side capture.",
+    "kind": "music",
+    "source_pdf_pages": [
+      4
+    ],
+    "file": "pages/0007.avif",
+    "width": 1312,
+    "height": 2103,
+    "sha256": "56c5ecad156dc31f5130a4dd2c36b719d78b13eab078ab59f88fd52e324d278f",
+    "restored_rgb_sha256": "e8cd9ecc8e8d3ab67f67274a0faba1ff32deb69184168248e8c14ff22bd7ddd5",
+    "bytes": 141094,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 8,
+    "id": "p-90b65ff02f59",
+    "description": "There Is Sunlight.",
+    "kind": "music",
+    "source_pdf_pages": [
+      5
+    ],
+    "file": "pages/0008.avif",
+    "width": 1423,
+    "height": 2185,
+    "sha256": "fef09c3209399799679ffbd630f5781adbd64e40a8eaf120c80254417ce13c10",
+    "restored_rgb_sha256": "fc2b034d9d03781b540e18c9f55a900e8cb2888e5120f78f5890331655464559",
+    "bytes": 118401,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 9,
+    "id": "p-26d45b90b27b",
+    "description": "I Am Thine, O Lord.",
+    "kind": "music",
+    "source_pdf_pages": [
+      5
+    ],
+    "file": "pages/0009.avif",
+    "width": 1428,
+    "height": 2191,
+    "sha256": "9454c9855026653f35b47b87b0fc19f2763cef559099d70998b8fc413151a50e",
+    "restored_rgb_sha256": "ae353df937b28e319787d875ab83b688fc9a6b702e68f6642831a2fee150e2b3",
+    "bytes": 111978,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 10,
+    "id": "p-8f631e93f75d",
+    "description": "Leaning on the Everlasting Arms.",
+    "kind": "music",
+    "source_pdf_pages": [
+      6
+    ],
+    "file": "pages/0010.avif",
+    "width": 1402,
+    "height": 2203,
+    "sha256": "cec3a044ef8285cda0278105f63b3ffb7ba9735b52732c6f28f466b058a015cd",
+    "restored_rgb_sha256": "71e0c4740f28a4d411e9b4bf2c01fb78723d74bf5403f2bebd0c0d1e3d7044d8",
+    "bytes": 110828,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 11,
+    "id": "p-a759da659c01",
+    "description": "Not a Step Without Jesus.",
+    "kind": "music",
+    "source_pdf_pages": [
+      6
+    ],
+    "file": "pages/0011.avif",
+    "width": 1389,
+    "height": 2187,
+    "sha256": "6dd97d65086ffce38cf3eae9a102721083b7fd534d78a3993260ffdb56d50b0f",
+    "restored_rgb_sha256": "fbfe713089e9e8b48c24fdc03f8783fcd1646cc30ded33fbd8d28d953947e7a7",
+    "bytes": 98205,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 12,
+    "id": "p-745c0509a7f1",
+    "description": "For Him, My Lord.",
+    "kind": "music",
+    "source_pdf_pages": [
+      7
+    ],
+    "file": "pages/0012.avif",
+    "width": 1402,
+    "height": 2198,
+    "sha256": "505d1ce8fd1954b8f842b08177e175de616ca2feb587476ffb83b706fa5f6a4f",
+    "restored_rgb_sha256": "c9eaf65bfe1d62b6160f2b1b92e81ab3a4efe53685cd2dd5081a9517fcb90966",
+    "bytes": 103308,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 13,
+    "id": "p-ea3ad947c2cc",
+    "description": "For Him, My Lord, concluded; The Star of Hope.",
+    "kind": "music",
+    "source_pdf_pages": [
+      7
+    ],
+    "file": "pages/0013.avif",
+    "width": 1404,
+    "height": 2195,
+    "sha256": "cd010f4579605ddaac4264a6dc7f9d282efd9cde18ebd3af56a957d76ee60ba0",
+    "restored_rgb_sha256": "916dc261274e1ad94fcd91045c2a75eb2481648838c65a9f3a1ac477faba8c55",
+    "bytes": 94463,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 14,
+    "id": "p-6b816c50583f",
+    "description": "Will Jesus Find Us Watching.",
+    "kind": "music",
+    "source_pdf_pages": [
+      8
+    ],
+    "file": "pages/0014.avif",
+    "width": 1396,
+    "height": 2195,
+    "sha256": "f482541b22ab3badf65ba0daab802f991ffe15d8f16fe35e3d921f3ef9589aac",
+    "restored_rgb_sha256": "1e94126a7b4d86fb30775a2c3ab3af5288e259105efd20bc255dd6a4692fec5d",
+    "bytes": 103003,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 15,
+    "id": "p-199f234597a1",
+    "description": "Bringing in the Sheaves.",
+    "kind": "music",
+    "source_pdf_pages": [
+      8
+    ],
+    "file": "pages/0015.avif",
+    "width": 1391,
+    "height": 2208,
+    "sha256": "947bf1abe09ef5357c7f9d3b29779290f2b160fa6bbd111122c6ec9b44ac780a",
+    "restored_rgb_sha256": "c88c5f02eb8257b83ffd0f2773a8574641552203c8f4b5e86fa66e6f23c1e6f2",
+    "bytes": 105751,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 16,
+    "id": "p-52fac837eeaf",
+    "description": "His Picture Is in My Heart.",
+    "kind": "music",
+    "source_pdf_pages": [
+      9
+    ],
+    "file": "pages/0016.avif",
+    "width": 1413,
+    "height": 2200,
+    "sha256": "88799e747de0fe3e20ecd5b74aad056aa8bc403b88ce70215d96a93bbb76b22a",
+    "restored_rgb_sha256": "84a2676b3a40a13d6be13dd4bffdcb3e2d7e81ba6d4afa7aa5dbf8031bf9e4c5",
+    "bytes": 111435,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 17,
+    "id": "p-5c637f9ea781",
+    "description": "God Will Provide.",
+    "kind": "music",
+    "source_pdf_pages": [
+      9
+    ],
+    "file": "pages/0017.avif",
+    "width": 1397,
+    "height": 2169,
+    "sha256": "f141d76c903f6a997eaa6158ea3912956138924108349edc583a9c01d1bb4655",
+    "restored_rgb_sha256": "74bb58d11547a4fbae7626bec502f25e8f07194d5a9e85b9d9421a501076712e",
+    "bytes": 86645,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 18,
+    "id": "p-6f5aa7f22b03",
+    "description": "I'll Be Satisfied Then.",
+    "kind": "music",
+    "source_pdf_pages": [
+      10
+    ],
+    "file": "pages/0018.avif",
+    "width": 1413,
+    "height": 2168,
+    "sha256": "6ac58aea227f88042660e9b7f3ad6bc98a09f69b86bed0d360b1426d20602d77",
+    "restored_rgb_sha256": "5006e34196f22a56b63ccaa15731f4e2bdf36644126c93c29d376bb6e6df2bf9",
+    "bytes": 95564,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 19,
+    "id": "p-a20c77085d59",
+    "description": "The Best Friend of All.",
+    "kind": "music",
+    "source_pdf_pages": [
+      10
+    ],
+    "file": "pages/0019.avif",
+    "width": 1466,
+    "height": 2141,
+    "sha256": "d534ad7c9a51a63cdc3225b9ff906183fcc896d9c06fe7e9fd95091dfa31bcf3",
+    "restored_rgb_sha256": "c823dee32428bcfe37ffac6aa37fa876a2148f4ad1ab4d543c4cdb0781e7c866",
+    "bytes": 103189,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 20,
+    "id": "p-8e84213fce75",
+    "description": "Nearer to Thee.",
+    "kind": "music",
+    "source_pdf_pages": [
+      11
+    ],
+    "file": "pages/0020.avif",
+    "width": 1423,
+    "height": 2187,
+    "sha256": "5248876b6330c8cb4f1c0c18520e15df571e0b29702a0754c9334d57521c15c7",
+    "restored_rgb_sha256": "2fe60b2bcf3576a788dde81d0e7ae5942a86d54475c057747cd1d962d1344c64",
+    "bytes": 109440,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 21,
+    "id": "p-0a07cd264f8d",
+    "description": "Take It to Jesus.",
+    "kind": "music",
+    "source_pdf_pages": [
+      11
+    ],
+    "file": "pages/0021.avif",
+    "width": 1400,
+    "height": 2158,
+    "sha256": "0044a3e3e1d053a6219679fe5c4fa4bf55e116d93b962f015918a90492d6f7d3",
+    "restored_rgb_sha256": "285e3c582cec74eed32bd722438e4eeb5bc6875186cbc622dbd0029d610b9bfc",
+    "bytes": 98359,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 22,
+    "id": "p-059a81db8cce",
+    "description": "Looking to Thee.",
+    "kind": "music",
+    "source_pdf_pages": [
+      12
+    ],
+    "file": "pages/0022.avif",
+    "width": 1373,
+    "height": 2193,
+    "sha256": "87809801b9d029d4552a1abaf06fc5dea5b6dc696edfccbdbf800da1783b9b9d",
+    "restored_rgb_sha256": "0569ce4331f532a07a0facffd3c908c282f39c91c94c58d329830ff921d32e29",
+    "bytes": 96524,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 23,
+    "id": "p-014480458055",
+    "description": "I'll Follow.",
+    "kind": "music",
+    "source_pdf_pages": [
+      12
+    ],
+    "file": "pages/0023.avif",
+    "width": 1409,
+    "height": 2171,
+    "sha256": "8d7ec76983d287075244dc037355d8acfd207e1112242d5a9d81a8205d2d2619",
+    "restored_rgb_sha256": "117e33579d1e586db6d7115b6c38a9e0e9b4b4dff57b479fb01ad24b51b496f8",
+    "bytes": 109966,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 24,
+    "id": "p-13ecf82814cd",
+    "description": "Give Jesus a Chance Today.",
+    "kind": "music",
+    "source_pdf_pages": [
+      13
+    ],
+    "file": "pages/0024.avif",
+    "width": 1395,
+    "height": 2192,
+    "sha256": "8a8d352e3104a270323c1e6d70d97940d693e7ac1d77856b8ddb8e6ed4e22714",
+    "restored_rgb_sha256": "bb509332a7b3dcf031c53c2d5bb8d75b904d8b2fe46bc9fdfb64b624813452e6",
+    "bytes": 102368,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 25,
+    "id": "p-0ee23bd0b82c",
+    "description": "In the Morning of Joy.",
+    "kind": "music",
+    "source_pdf_pages": [
+      13
+    ],
+    "file": "pages/0025.avif",
+    "width": 1413,
+    "height": 2174,
+    "sha256": "e874b40af7df7b5ede432ac86df089f87bcba2b923d2966a057595f047717ede",
+    "restored_rgb_sha256": "21f9aa93270367b72c5a2be4be1c6002c5a92c8c8f07858a0dbb136a54213028",
+    "bytes": 117782,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 26,
+    "id": "p-eafa21aec998",
+    "description": "Jesus Is at Your Door!",
+    "kind": "music",
+    "source_pdf_pages": [
+      14
+    ],
+    "file": "pages/0026.avif",
+    "width": 1401,
+    "height": 2192,
+    "sha256": "3555494df7996b9030e7528a08dc27c49c7f326bd2861d55fab25b6e2bda8ba5",
+    "restored_rgb_sha256": "0d8af39739d5962362a6b64a22b804d44b00e92edd8033be70c70c42f1a3698f",
+    "bytes": 100309,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 27,
+    "id": "p-0a39330730a4",
+    "description": "Why Not You?",
+    "kind": "music",
+    "source_pdf_pages": [
+      14
+    ],
+    "file": "pages/0027.avif",
+    "width": 1405,
+    "height": 2157,
+    "sha256": "b80f3259c0d61ed5fd7ee16bf8e44571687f9329546cca8db46e9a733c0dc230",
+    "restored_rgb_sha256": "ee56caee3cd9be5a4f4ae47712cef5c0fe804ca7f2bf0ddd6a13f9e830c1b9d7",
+    "bytes": 74028,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 28,
+    "id": "p-457c90c3bf31",
+    "description": "O Why Not To-night?",
+    "kind": "music",
+    "source_pdf_pages": [
+      15
+    ],
+    "file": "pages/0028.avif",
+    "width": 1461,
+    "height": 2200,
+    "sha256": "9c70221d2c465b789951b421e671188b052835989768287e27f66c0ec8eaea02",
+    "restored_rgb_sha256": "d429f986b1ef245f37009d5d4c7c50a4f0e73b97095ab79d9f9318cd824ddde3",
+    "bytes": 91222,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 29,
+    "id": "p-0ed98f394fb4",
+    "description": "Open the Portals.",
+    "kind": "music",
+    "source_pdf_pages": [
+      15
+    ],
+    "file": "pages/0029.avif",
+    "width": 1432,
+    "height": 2150,
+    "sha256": "f1b80912c0c6ca202692e79982330a2dffb0dd2aa07f78afd3e1335af61bc41b",
+    "restored_rgb_sha256": "36658a3cc0db53b8eb08cf35bdb8fecae4d65e7912c94313f414beb0e7f9b8d3",
+    "bytes": 100029,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 30,
+    "id": "p-10b0464ba860",
+    "description": "Give Your Best to Jesus.",
+    "kind": "music",
+    "source_pdf_pages": [
+      16
+    ],
+    "file": "pages/0030.avif",
+    "width": 1421,
+    "height": 2173,
+    "sha256": "a3a15bed45e92ca55563ddb030f91547ba2ffb783b767b2c8b46f88add595fc2",
+    "restored_rgb_sha256": "754f4916c329b8b394be901c2c39a482c774515b8dbd07763722e64b38360184",
+    "bytes": 101534,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 31,
+    "id": "p-f0c251c679ed",
+    "description": "The Message of the King.",
+    "kind": "music",
+    "source_pdf_pages": [
+      16
+    ],
+    "file": "pages/0031.avif",
+    "width": 1414,
+    "height": 2145,
+    "sha256": "c9c4b571e01c34ecf715f6fcfedac6432d7e51123ddd0aca2fb35702b3e9aafd",
+    "restored_rgb_sha256": "55ae3694932a27938dfc0d217b84e196a43bd6c09f2cf03d66f1c8700e9013f3",
+    "bytes": 111416,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 32,
+    "id": "p-548eaa3cb02d",
+    "description": "I Am Resolved.",
+    "kind": "music",
+    "source_pdf_pages": [
+      17
+    ],
+    "file": "pages/0032.avif",
+    "width": 1416,
+    "height": 2174,
+    "sha256": "17decb6f267b9fda9bbd5e4115539468bc00330ef8b251e227af46086becaee5",
+    "restored_rgb_sha256": "17c0985c77c14e84dbe655b1cc31f5497c13f89304c43764338fc8aa28e8da5a",
+    "bytes": 101577,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 33,
+    "id": "p-dee110eafbe4",
+    "description": "Is Thy Heart Right with God?",
+    "kind": "music",
+    "source_pdf_pages": [
+      17
+    ],
+    "file": "pages/0033.avif",
+    "width": 1417,
+    "height": 2139,
+    "sha256": "bd52e9edfbb24ad7164d591bbeddb487bd124047fb4aeb7aa3f1e46dacacd43f",
+    "restored_rgb_sha256": "77d5421cc751ddee4f09b93f09f1d1b1c337ece3f26b5fdce05ca1787e1a45d1",
+    "bytes": 100815,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 34,
+    "id": "p-8b9d398c3915",
+    "description": "There Is No Other Way.",
+    "kind": "music",
+    "source_pdf_pages": [
+      18
+    ],
+    "file": "pages/0034.avif",
+    "width": 1451,
+    "height": 2171,
+    "sha256": "8f9624feb41331c56b58ec0f97566aa1377e54d697564fcbd7d69c229ee0ca6d",
+    "restored_rgb_sha256": "8bd822ebc0e3001fa2b716a73020fa546efc294584f409bb31df65493f85d7b7",
+    "bytes": 107658,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 35,
+    "id": "p-24393133e450",
+    "description": "There Is No Other Way, continuation; Twill Not Be Long.",
+    "kind": "music",
+    "source_pdf_pages": [
+      18
+    ],
+    "file": "pages/0035.avif",
+    "width": 1419,
+    "height": 2160,
+    "sha256": "86d2bdd38cbd332d2bd47fdaf81d7dc04830c2dcdb18120f7b1fd538e15d4b0d",
+    "restored_rgb_sha256": "a417ac1c38a99d5e064fab2e99913350b9236cfc2e18998e0c2ee57222e45008",
+    "bytes": 107711,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 36,
+    "id": "p-fd0d5791f13c",
+    "description": "Throw Out the Life-Line.",
+    "kind": "music",
+    "source_pdf_pages": [
+      19
+    ],
+    "file": "pages/0036.avif",
+    "width": 1417,
+    "height": 2176,
+    "sha256": "73eb1c18df6c956909501ed499ca8a3d74ba8db1acd28b956e384d2d46d4b419",
+    "restored_rgb_sha256": "a22f2a70fb8105f248b5168f47c715d95017d915da680f39f7e88f49434ed2cb",
+    "bytes": 125582,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 37,
+    "id": "p-9ba80582419b",
+    "description": "His Way with Thee.",
+    "kind": "music",
+    "source_pdf_pages": [
+      19
+    ],
+    "file": "pages/0037.avif",
+    "width": 1420,
+    "height": 2184,
+    "sha256": "8717ba23c74808933a46b1034753dab89d304f5ca1d9b6d3af53f70d3b6ddfb4",
+    "restored_rgb_sha256": "abdded05fd2415e9fd353a9008a3c0460e5da663288bd4a5d2ceb4caa8dee718",
+    "bytes": 106708,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 38,
+    "id": "p-95c30a08828b",
+    "description": "When We All Get to Heaven.",
+    "kind": "music",
+    "source_pdf_pages": [
+      20
+    ],
+    "file": "pages/0038.avif",
+    "width": 1267,
+    "height": 2246,
+    "sha256": "39d7e8537bef800244077cb8b74c667acad0cf66db48ed160e06d36967740a45",
+    "restored_rgb_sha256": "1447bfed5f23377c9570fa1c2650f03adf635f4597ba497047c3af49860c7eb5",
+    "bytes": 117201,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 39,
+    "id": "p-3f12be8fe0c0",
+    "description": "There's a Crown for Your Cross.",
+    "kind": "music",
+    "source_pdf_pages": [
+      20
+    ],
+    "file": "pages/0039.avif",
+    "width": 1461,
+    "height": 2222,
+    "sha256": "5c05b9a59c5f96a3d202a67e2ea7068fb82071f23b254fbd03ef5b3853dea484",
+    "restored_rgb_sha256": "43bec2a1ed7e2ba03aaa205e95c8ef4e8c33df4c2d4b7d8e63db36aad297f88d",
+    "bytes": 113922,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 40,
+    "id": "p-65b7601a9584",
+    "description": "There's a Home for the Soul.",
+    "kind": "music",
+    "source_pdf_pages": [
+      21
+    ],
+    "file": "pages/0040.avif",
+    "width": 1418,
+    "height": 2193,
+    "sha256": "5b3b4b6673ab6dbce4e28364e236b542525d7a9052ff441d031ea8ca9ce66648",
+    "restored_rgb_sha256": "d099d4179688aa52d7a80d0d1ef4cef60ceb99ac34810e5f9a8c386e29c926a1",
+    "bytes": 121067,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 41,
+    "id": "p-237df902ff4e",
+    "description": "There's a Home for the Soul, continuation; Everything to Me.",
+    "kind": "music",
+    "source_pdf_pages": [
+      21
+    ],
+    "file": "pages/0041.avif",
+    "width": 1420,
+    "height": 2187,
+    "sha256": "6a7e0623a74206fa6ff45dce456bba5345e1b0ec729521cbeb573301e726fae3",
+    "restored_rgb_sha256": "3617cf07c90478a9786493f184df32e914ce43e718e651ad9a727f960163d00f",
+    "bytes": 87251,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 42,
+    "id": "p-eb9c75e12a4a",
+    "description": "In That Home of the Soul.",
+    "kind": "music",
+    "source_pdf_pages": [
+      22
+    ],
+    "file": "pages/0042.avif",
+    "width": 1413,
+    "height": 2181,
+    "sha256": "61284f7920a4a69ce6545ea7770732dc3039eb1bc0072293925a4b97bf4f07fb",
+    "restored_rgb_sha256": "943e30757480464f85db6dea06e44d286a170f4fb92e3960b3616c961cf0fe16",
+    "bytes": 122124,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 43,
+    "id": "p-ba391313f21d",
+    "description": "Still Outside.",
+    "kind": "music",
+    "source_pdf_pages": [
+      22
+    ],
+    "file": "pages/0043.avif",
+    "width": 1435,
+    "height": 2173,
+    "sha256": "b25003f6c0f6e811b6aec15a2a1c547f84197686df1eec7e44a805f6a2312dce",
+    "restored_rgb_sha256": "b82bd62b9d7cea4b385977efd41f9da33704989585cfe07b22b854a13f40a3fe",
+    "bytes": 89579,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 44,
+    "id": "p-e754a244653b",
+    "description": "Saved and Satisfied.",
+    "kind": "music",
+    "source_pdf_pages": [
+      23
+    ],
+    "file": "pages/0044.avif",
+    "width": 1328,
+    "height": 2138,
+    "sha256": "be260b5875b294b56227c04f2e57b2345ae6005c34f2658a11fdaf0dd75cd8dc",
+    "restored_rgb_sha256": "b6f56ebb150fdfaa4f1225b77a5440c9cf75e7a670b35ece6723fae5da34ee72",
+    "bytes": 111240,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 45,
+    "id": "p-0973d7309ebd",
+    "description": "Wonderful Story of Love.",
+    "kind": "music",
+    "source_pdf_pages": [
+      23
+    ],
+    "file": "pages/0045.avif",
+    "width": 1435,
+    "height": 2119,
+    "sha256": "5aa7649f7cc6aae925b5011a7db6426d63d4b28477f063643e3370052ed0ba8d",
+    "restored_rgb_sha256": "c397588c2fe2480269bfdc5421880d80f9474b2eea3059318bcf0988ea4e5f26",
+    "bytes": 118637,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 46,
+    "id": "p-0ed5f11a6c1d",
+    "description": "When They Ring the Golden Bells.",
+    "kind": "music",
+    "source_pdf_pages": [
+      24
+    ],
+    "file": "pages/0046.avif",
+    "width": 1363,
+    "height": 2116,
+    "sha256": "6e1cd5c57baa2e8a382e1b95aa8fb51f01187364ad3409653688936787c4150d",
+    "restored_rgb_sha256": "afa25b5383eee928ce1ac1336ff75889b9028a8cd2cfd6833f0a212aad2c156d",
+    "bytes": 127749,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 47,
+    "id": "p-9ae8ca7e6f32",
+    "description": "Jesus Stood on the Shore.",
+    "kind": "music",
+    "source_pdf_pages": [
+      24
+    ],
+    "file": "pages/0047.avif",
+    "width": 1429,
+    "height": 2067,
+    "sha256": "92c7a7a7613252880ed167c5f5b6e249c0d50d49fa18f2845ede45d86a41540d",
+    "restored_rgb_sha256": "3a195bec1119840fecfb38b1378b5d349e9fd626b71442672a8a978696f84863",
+    "bytes": 110317,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 48,
+    "id": "p-93e142a7cd54",
+    "description": "We Pass This Way but Once.",
+    "kind": "music",
+    "source_pdf_pages": [
+      25
+    ],
+    "file": "pages/0048.avif",
+    "width": 1420,
+    "height": 2202,
+    "sha256": "8a4dfa4d043744affd5a534012aec3be062a34d0c6d445967ce5c3e0a0134041",
+    "restored_rgb_sha256": "3608c947d80c62dda4b5a2de6267a3191bd58841a8d562e4c3dc93ad41d1d582",
+    "bytes": 97748,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 49,
+    "id": "p-9e3b93494afb",
+    "description": "Lily of the Valley.",
+    "kind": "music",
+    "source_pdf_pages": [
+      25
+    ],
+    "file": "pages/0049.avif",
+    "width": 1436,
+    "height": 2197,
+    "sha256": "cff9ba730447d488137ab71a130097910e18295e915f63c7ea5794e043951ee6",
+    "restored_rgb_sha256": "9b14adea4b530f9d4a425eb8ef84cb211127f3f18b2365897665085c2c0e7749",
+    "bytes": 90607,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 50,
+    "id": "p-0c4a832ebfcb",
+    "description": "I'm Going to Live with Jesus.",
+    "kind": "music",
+    "source_pdf_pages": [
+      26
+    ],
+    "file": "pages/0050.avif",
+    "width": 1264,
+    "height": 2274,
+    "sha256": "e92d8f770267504f773f22290e7e07ffee55e2eafe8f853c1a1744a5b029ac6b",
+    "restored_rgb_sha256": "b0eb005cd42c81c1d3fbde470d81a3f468ecaf8fed4b52376017c85572176882",
+    "bytes": 166465,
+    "chroma": "400",
+    "quality": 45
+  },
+  {
+    "sequence": 51,
+    "id": "p-668edc85a015",
+    "description": "I've Never Loved Him Better; handwritten marking above title.",
+    "kind": "music",
+    "source_pdf_pages": [
+      26
+    ],
+    "file": "pages/0051.avif",
+    "width": 1492,
+    "height": 2293,
+    "sha256": "f06f39d848004d697902928c2d9a06ca6fca3278c4b425f036ab88165422a25b",
+    "restored_rgb_sha256": "74e3a54600149f07d66e5d2587b8b2340399cc5bc89c8f8902e9f1aa964103da",
+    "bytes": 160438,
+    "chroma": "400",
+    "quality": 45
+  },
+  {
+    "sequence": 52,
+    "id": "p-2b7a5a247d3b",
+    "description": "To the Work.",
+    "kind": "music",
+    "source_pdf_pages": [
+      27
+    ],
+    "file": "pages/0052.avif",
+    "width": 1353,
+    "height": 2150,
+    "sha256": "0cdf1658f21eddc85c0c1c1f930717a52921b138687ebf1bb4b55e5191c40df0",
+    "restored_rgb_sha256": "b0ca8cc7251f5f30e32b820cc759d5ee80669ad188c022190dd7baede9458647",
+    "bytes": 137311,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 53,
+    "id": "p-69c4897b0f9f",
+    "description": "Seeking for Me.",
+    "kind": "music",
+    "source_pdf_pages": [
+      27
+    ],
+    "file": "pages/0053.avif",
+    "width": 1488,
+    "height": 2222,
+    "sha256": "72281176909ccf22bc357664a5a79c1d697ccc635346c4b0c860c9849f3cd40d",
+    "restored_rgb_sha256": "cb1c5fb65f021a59d6ce5d016b63d6ee6f0b4305a54a386506be0288a8b6f45f",
+    "bytes": 103372,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 54,
+    "id": "p-13fc745fc47a",
+    "description": "Standing on the Promises.",
+    "kind": "music",
+    "source_pdf_pages": [
+      28
+    ],
+    "file": "pages/0054.avif",
+    "width": 1491,
+    "height": 2225,
+    "sha256": "1eebdc7e730fa37f4471d5b86e0d7c9022658a13aa988c4cc957aee365668bac",
+    "restored_rgb_sha256": "a12453754e273c168b3dd6e9b7d7340d5505927d0f9223d9e1652efca45b025f",
+    "bytes": 112733,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 55,
+    "id": "p-aae5a13030ae",
+    "description": "Standing on the Promises, concluded; What a Friend We Have.",
+    "kind": "music",
+    "source_pdf_pages": [
+      28
+    ],
+    "file": "pages/0055.avif",
+    "width": 1536,
+    "height": 2210,
+    "sha256": "a992719d3ede964427c8565681d4dcfd137623e4a16eae7cff8bbccf9dd25790",
+    "restored_rgb_sha256": "9153f49dcc7496a52935267d4b1d292bf7ff9e013e208591f8eb677d999f10e7",
+    "bytes": 104660,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 56,
+    "id": "p-72c27ed717c6",
+    "description": "Let Your Light Shine Out.",
+    "kind": "music",
+    "source_pdf_pages": [
+      29
+    ],
+    "file": "pages/0056.avif",
+    "width": 1473,
+    "height": 2228,
+    "sha256": "9d4f13d3ef19b80a87c14d3d87307c678078be36cad0304803b290c2aa6bd8a7",
+    "restored_rgb_sha256": "449e415527ded3af72d0b89d26b49e2a456f0b6a3a09e693f02a1f13358ea682",
+    "bytes": 106455,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 57,
+    "id": "p-77ed380c8ec5",
+    "description": "When His Body Was Broken for Me.",
+    "kind": "music",
+    "source_pdf_pages": [
+      29
+    ],
+    "file": "pages/0057.avif",
+    "width": 1533,
+    "height": 2258,
+    "sha256": "4d02a3e2be2b0806b458b13baf9fd64964f88e0fe99cbfc18f50996963ab72bf",
+    "restored_rgb_sha256": "bc221b51429d576e70d8d39230a59b78f75f3433a787b7097d2b8bc2d0f85b5f",
+    "bytes": 109585,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 58,
+    "id": "p-a53b32dd9b9c",
+    "description": "What Shall Our Answers Be?",
+    "kind": "music",
+    "source_pdf_pages": [
+      30
+    ],
+    "file": "pages/0058.avif",
+    "width": 1361,
+    "height": 2206,
+    "sha256": "f11e5e3cf0904bb44afbe84f4a7c402db76f9e6a0c1837a65255c56357f767e2",
+    "restored_rgb_sha256": "bab7b30da619435db017da32f574751e9a5be55cfd65dc1b6c4720ec3ee88fb8",
+    "bytes": 141861,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 59,
+    "id": "p-2404a27ea87d",
+    "description": "The Rock That Is Higher Than I.",
+    "kind": "music",
+    "source_pdf_pages": [
+      30
+    ],
+    "file": "pages/0059.avif",
+    "width": 1461,
+    "height": 2268,
+    "sha256": "7a0534be6faddd69d6e1f5e07c16d466a15641b067c8a292056de2fc0a531299",
+    "restored_rgb_sha256": "309f36ce8bb565ff306e3fbbb0f5b4e49a42f758e243b59845ddfb11574ca6d9",
+    "bytes": 100457,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 60,
+    "id": "p-6ed69d621262",
+    "description": "We're Marching to Zion.",
+    "kind": "music",
+    "source_pdf_pages": [
+      31
+    ],
+    "file": "pages/0060.avif",
+    "width": 1478,
+    "height": 2242,
+    "sha256": "6fc24b68e7e9e6cc2689db3b34bbf3f58ac6b0eb75d6debfa49480722b382bd2",
+    "restored_rgb_sha256": "c1df96f492619e15b43ed25414c263013df31ab1e2d9ad685e2221b0dc7909be",
+    "bytes": 125295,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 61,
+    "id": "p-c9a485c48330",
+    "description": "Sheltered by Atoning Grace.",
+    "kind": "music",
+    "source_pdf_pages": [
+      31
+    ],
+    "file": "pages/0061.avif",
+    "width": 1503,
+    "height": 2254,
+    "sha256": "89a2c3754304f279304bfcbaa2179e0d134e724792233d33a4ddb940b67c420b",
+    "restored_rgb_sha256": "337e6ba5534e9621f32f9df7fb9d2d3e2532b29675f267a78b517c8b38f7595b",
+    "bytes": 104938,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 62,
+    "id": "p-c663c0405491",
+    "description": "Remember Me.",
+    "kind": "music",
+    "source_pdf_pages": [
+      32
+    ],
+    "file": "pages/0062.avif",
+    "width": 1476,
+    "height": 2224,
+    "sha256": "6db2244bf229a3fabb5c48e597b520da2c9ccfea7f1c047bc214a46f49cdce9e",
+    "restored_rgb_sha256": "197343790c85ee8d025daf74828608cb63cf683faa792d1feb7d7736c8b486fa",
+    "bytes": 91871,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 63,
+    "id": "p-71fb9814240a",
+    "description": "Remember Me, concluded.",
+    "kind": "music",
+    "source_pdf_pages": [
+      32
+    ],
+    "file": "pages/0063.avif",
+    "width": 1437,
+    "height": 2108,
+    "sha256": "d2ff6cf76d45028f357f019e591188d74f7372947f49b77df31cf0b2d9c0a43a",
+    "restored_rgb_sha256": "48895f384aac0ab31bdc4880689168b985af990ab4e81a989e6555670cd5724c",
+    "bytes": 63307,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 64,
+    "id": "p-685e4708c675",
+    "description": "Work for Jesus; The Lord's Supper, with documented local source repairs to the folded bass passage.",
+    "kind": "music",
+    "source_pdf_pages": [
+      33
+    ],
+    "file": "pages/0064.avif",
+    "width": 1284,
+    "height": 2057,
+    "sha256": "3134d05195bdb51e8d73948362da28fe53e3f20114720b7406936f368883cefc",
+    "restored_rgb_sha256": "4d2fe08396e2101cb283f700e5566fe9f5a667d715a4caeac5ce16b98089817f",
+    "bytes": 143843,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 65,
+    "id": "p-ca739c25b57b",
+    "description": "Kneel at the Cross.",
+    "kind": "music",
+    "source_pdf_pages": [
+      33
+    ],
+    "file": "pages/0065.avif",
+    "width": 1309,
+    "height": 2262,
+    "sha256": "498e45f95889d23b4b7c972792eceb3b59c96ba04e4a7aba5179d3c084a95219",
+    "restored_rgb_sha256": "b1e9a9dc02ad3333872795052b7978ee23e986f3a43d7cfdf54d9e8a644cbe2f",
+    "bytes": 97792,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 66,
+    "id": "p-28be6a209775",
+    "description": "I Gave My Life for Thee.",
+    "kind": "music",
+    "source_pdf_pages": [
+      34
+    ],
+    "file": "pages/0066.avif",
+    "width": 1402,
+    "height": 2191,
+    "sha256": "b06205a5ea534d890528a15ef594562e74f0fa1392658812f67331cce7fcbd64",
+    "restored_rgb_sha256": "1a3f88ff01ed7bd39c30a251224b59dd46871badb50346517a01fa9ab9a19a24",
+    "bytes": 109229,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 67,
+    "id": "p-f62bbd5dc129",
+    "description": "Press Along to Glory-Land.",
+    "kind": "music",
+    "source_pdf_pages": [
+      34
+    ],
+    "file": "pages/0067.avif",
+    "width": 1434,
+    "height": 2190,
+    "sha256": "bd113775354790a705aa0e2382d9b7afac0e8d5295b5c7e904d086a5b35cd36d",
+    "restored_rgb_sha256": "f5cdf8478668409c1d1d50b2bcd2d7a11d45168eba46052b0f11ae51bd2a568a",
+    "bytes": 107629,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 68,
+    "id": "p-583d18bd1672",
+    "description": "The Sweet By and By.",
+    "kind": "music",
+    "source_pdf_pages": [
+      35
+    ],
+    "file": "pages/0068.avif",
+    "width": 1443,
+    "height": 2173,
+    "sha256": "1b97baf2d61d5f23974c5826b7c3bd365bc31b1c6f108137d94ccf3225f0cf76",
+    "restored_rgb_sha256": "fba22aa393c4597fb4604885859a95e58268b55e261131fe5a86bd1042caf098",
+    "bytes": 93878,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 69,
+    "id": "p-70b4f873e509",
+    "description": "Promised Land.",
+    "kind": "music",
+    "source_pdf_pages": [
+      35
+    ],
+    "file": "pages/0069.avif",
+    "width": 1456,
+    "height": 2198,
+    "sha256": "432153ebbd16695c7299266d2ee8e1c79dc41e69bd3ada144a9ebd3703046bd3",
+    "restored_rgb_sha256": "e36c9c46dfb4f0fb28f746bf3cbb14ef9743abb0a900a5462cfaa49e6e25c9c9",
+    "bytes": 86349,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 70,
+    "id": "p-f74ae3fb63aa",
+    "description": "Why Do You Wait; Praise the Lord.",
+    "kind": "music",
+    "source_pdf_pages": [
+      36
+    ],
+    "file": "pages/0070.avif",
+    "width": 1469,
+    "height": 2239,
+    "sha256": "e916bfc6ac83eae9ea8dce38377ce01748cb6c04447ef45040fd466980e66f1e",
+    "restored_rgb_sha256": "bf905d90a4d8e2821af3537a93c3bee12bc7f16ac2dc074b1f6956cdde23a9bd",
+    "bytes": 134405,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 71,
+    "id": "p-ed3029abffba",
+    "description": "Praise the Lord, concluded; Who at My Door Is Standing?",
+    "kind": "music",
+    "source_pdf_pages": [
+      36
+    ],
+    "file": "pages/0071.avif",
+    "width": 1479,
+    "height": 2149,
+    "sha256": "bb865a42c41c6086d7839fd3eb2dc64f9378495fd35e52f9e5bb10c8b3f4f50b",
+    "restored_rgb_sha256": "d80cb552dcb329607462f0173d842096a85545c3fb126e2edd9369ef611921c0",
+    "bytes": 104798,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 72,
+    "id": "p-e9e528e2ca59",
+    "description": "Glory to His Name; Olive's Brow.",
+    "kind": "music",
+    "source_pdf_pages": [
+      37
+    ],
+    "file": "pages/0072.avif",
+    "width": 1466,
+    "height": 2243,
+    "sha256": "f46d3140189dbccea014261673f95c611faf8b0e7016ffac364e830d5103b383",
+    "restored_rgb_sha256": "2a48885245758b124a8289c86322fd1f965cae9bfb04fbabdab8359daee70077",
+    "bytes": 132322,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 73,
+    "id": "p-b8146482f6b8",
+    "description": "Blessed Assurance; He Leadeth Me.",
+    "kind": "music",
+    "source_pdf_pages": [
+      37
+    ],
+    "file": "pages/0073.avif",
+    "width": 1449,
+    "height": 2234,
+    "sha256": "d42f09c8baa4be1df3e26c70c46bf1e1e1f809b0f582be198a5262df00d8f984",
+    "restored_rgb_sha256": "cf5f8a71c43a622b37d8d09e69ac45c2e4a668f242d64074c4a3aae31b75dc6f",
+    "bytes": 141290,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 74,
+    "id": "p-521079c49cd2",
+    "description": "O Save Me at the Cross; There Is a Fountain.",
+    "kind": "music",
+    "source_pdf_pages": [
+      38
+    ],
+    "file": "pages/0074.avif",
+    "width": 1456,
+    "height": 2154,
+    "sha256": "c75f405d9d560cb5575f7d5a40c51855a2657e064b5d26e65515a1cfc906498e",
+    "restored_rgb_sha256": "35278e40fb3f1c97ae083cf16ad5585586f33566b37a362db9aafa5296179aa7",
+    "bytes": 141770,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 75,
+    "id": "p-f67022ab3ca1",
+    "description": "Blessed Be the Name; Blest Be the Tie That Binds.",
+    "kind": "music",
+    "source_pdf_pages": [
+      38
+    ],
+    "file": "pages/0075.avif",
+    "width": 1435,
+    "height": 2159,
+    "sha256": "8ac5647ad65db2f3e04d140a2f4a0f83c2759f6812e7ae334f2b1e1274c310d5",
+    "restored_rgb_sha256": "9febf7ebfe4fa7ab11fa90c4287a102dfac83af07c2463a4693cc5b081cc704e",
+    "bytes": 114260,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 76,
+    "id": "p-88d8f68a04f3",
+    "description": "God Will Take Care of You; Savior, More Than Life.",
+    "kind": "music",
+    "source_pdf_pages": [
+      39
+    ],
+    "file": "pages/0076.avif",
+    "width": 1478,
+    "height": 2266,
+    "sha256": "84f616348199dd88baa8d8b5ad1666bc30e093dcbb0772216fc4587a9d913cd3",
+    "restored_rgb_sha256": "b39d9900278a7f0bbe7151035fb951cf7323c6cd6cb939b6d5d2512a9e63c217",
+    "bytes": 117335,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 77,
+    "id": "p-dbfd16eeaeda",
+    "description": "Savior, More Than Life, continuation; Pass Me Not.",
+    "kind": "music",
+    "source_pdf_pages": [
+      39
+    ],
+    "file": "pages/0077.avif",
+    "width": 1458,
+    "height": 2190,
+    "sha256": "c4c0605863419db6ff39449673d90d84aea55b0b00159c618b0e7a885b31da0a",
+    "restored_rgb_sha256": "e383df21fd30c4e71759a6ad85cbcc2c9de10d10d6a231b27b39d08f5196a54d",
+    "bytes": 122018,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 78,
+    "id": "p-1b665e1c7d4b",
+    "description": "I Will Follow Jesus; I Am Coming.",
+    "kind": "music",
+    "source_pdf_pages": [
+      40
+    ],
+    "file": "pages/0078.avif",
+    "width": 1489,
+    "height": 2173,
+    "sha256": "49b18d0987771bf5e10c822c6fc66a2daf2dad6bc97d0157e5446d70f3a84dd1",
+    "restored_rgb_sha256": "063c96a358a4521150cc7b6d1672783d4946cb5435cd701ab421bffc3079cb70",
+    "bytes": 124347,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 79,
+    "id": "p-4e3a9d48237c",
+    "description": "There's a Great Day Coming; Lord, I'm Coming Home.",
+    "kind": "music",
+    "source_pdf_pages": [
+      40
+    ],
+    "file": "pages/0079.avif",
+    "width": 1433,
+    "height": 2155,
+    "sha256": "eb9cb9a3932ab51aa34f34431f239c8a44559133f50f8c8174f80048f4a9feae",
+    "restored_rgb_sha256": "e75da312142071b745fa1dc0ce32ff6a7f60f08e0bafc6519113601d440c0e06",
+    "bytes": 150263,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 80,
+    "id": "p-0762fc34c7e6",
+    "description": "Near the Cross; Nothing but the Blood.",
+    "kind": "music",
+    "source_pdf_pages": [
+      41
+    ],
+    "file": "pages/0080.avif",
+    "width": 1458,
+    "height": 2115,
+    "sha256": "10d3b196edbe6de6628c51c8baf5d29469ef7d2955dcf92f969b12f8bbc78b50",
+    "restored_rgb_sha256": "0f1b6e7c39b9f5f006f76782c26fa52cd2b9cc2250dc0f65d3c67a120374fdd3",
+    "bytes": 114498,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 81,
+    "id": "p-8a7f9d19310a",
+    "description": "Almost Persuaded; Why Keep Jesus Waiting?",
+    "kind": "music",
+    "source_pdf_pages": [
+      41
+    ],
+    "file": "pages/0081.avif",
+    "width": 1402,
+    "height": 2137,
+    "sha256": "8aad062ba242a4fd080823701853545a427051835cae3d61c7fdd3ff1cdf3db8",
+    "restored_rgb_sha256": "78a0c71cfdfbaef306a0cd63faa074e1ca6bfe6201cf738743c32559650c6d0e",
+    "bytes": 121087,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 82,
+    "id": "p-a88754765642",
+    "description": "Revive Us Again; Jesus Shall Reign; O Happy Day.",
+    "kind": "music",
+    "source_pdf_pages": [
+      42
+    ],
+    "file": "pages/0082.avif",
+    "width": 1501,
+    "height": 2156,
+    "sha256": "c83885759923f6a69987d9250f39ccfcb48c2ab7c87fc96d692d5474d7a41e6d",
+    "restored_rgb_sha256": "32a43845df8ed126ff6f1b597f593c451ad325ddb929a12ac0dd22ecfe99fdb5",
+    "bytes": 223593,
+    "chroma": "400",
+    "quality": 45
+  },
+  {
+    "sequence": 83,
+    "id": "p-4cef13152bf1",
+    "description": "Printed index; preserve handwritten markings and discoloration.",
+    "kind": "index",
+    "source_pdf_pages": [
+      42
+    ],
+    "file": "pages/0083.avif",
+    "width": 1426,
+    "height": 2227,
+    "sha256": "2b4ef96ca02e1e366fe55d7bfe7f3a1db1374682193725bdc3ad4b8866f09d24",
+    "restored_rgb_sha256": "b8fcef04982e27be17384a202d447a82f76a5611bd6ef2a9d13a48ebd9ecdbc8",
+    "bytes": 206533,
+    "chroma": "400",
+    "quality": 45
+  },
+  {
+    "sequence": 84,
+    "id": "p-c88851ff7b1c",
+    "description": "Back cover; preserve surface wear and all markings.",
+    "kind": "back-cover",
+    "source_pdf_pages": [
+      43
+    ],
+    "file": "pages/0084.avif",
+    "width": 1602,
+    "height": 2288,
+    "sha256": "270f5c0e29277ce8d046f97723a872eaf5039e8fe4acfeb303c746602867166a",
+    "restored_rgb_sha256": "4de5011beb0f1a1b587b8b67b6c488a59b89b03b4de6e143ae2744cbb9ee03d6",
+    "bytes": 139319,
+    "chroma": "420",
+    "quality": 45
+  }
+]

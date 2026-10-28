@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "status": "visual-review-complete",
+  "original_pdf_sha256": "ce9196a21548965345a318e125dc86e30c31432feeeea1a9317db617d060f669",
+  "restored_rgb_index": {
+    "pages_file": "metadata/pages.json",
+    "sha256": "53346a8c53c87e7e0ec3e60946f497f4ac84aace84084f16dca49af160236a96",
+    "serialization": "UTF-8 compact JSON array [[id,restored_rgb_sha256],...] in pages.json order; separators comma and colon, no whitespace or trailing newline"
+  },
+  "scope": {
+    "full_page_views": 84,
+    "native_ordinary_views": 12,
+    "native_ordinary_ids": [
+      "p-5380f5bcc2a2",
+      "p-106820a51136",
+      "p-e754a244653b",
+      "p-0c4a832ebfcb",
+      "p-668edc85a015",
+      "p-2b7a5a247d3b",
+      "p-a53b32dd9b9c",
+      "p-71fb9814240a",
+      "p-ca739c25b57b",
+      "p-ed3029abffba",
+      "p-a88754765642",
+      "p-4cef13152bf1"
+    ],
+    "independently_reviewed_special_views": 5,
+    "special_ids": [
+      "p-ec0148267a0c",
+      "p-9396357ed40c",
+      "p-63363c5efb1a",
+      "p-faa10fe2578d",
+      "p-685e4708c675"
+    ],
+    "checks": [
+      "Page extent, headings, credits, lyrics and visible staff coverage compared with source images.",
+      "Twelve ordinary views additionally compared at native pixel scale, including gutter notation, short staves, page edges, title and index.",
+      "Local donor music and words compared with surviving source print and donor regions; source-only assemblies checked for unrelated-song contamination.",
+      "All 84 RGB fingerprints match the reviewed restoration masters."
+    ],
+    "excludes": [
+      "Exhaustive symbolic verification of every note and letter.",
+      "AVIF encoding fidelity and browser behavior; assessed separately."
+    ]
+  },
+  "local_repairs": [
+    {
+      "page_id": "p-63363c5efb1a",
+      "donor_id": "bw1925-wonderful-jesus",
+      "donor_regions": [
+        [
+          40,
+          2290,
+          2200,
+          2715
+        ],
+        [
+          1820,
+          1990,
+          2200,
+          2225
+        ],
+        [
+          1180,
+          2205,
+          1285,
+          2270
+        ],
+        [
+          1320,
+          2205,
+          1410,
+          2270
+        ]
+      ],
+      "review": "Two locally matching musical regions and the words hold and His correspond. Donor-only Fine/D.S. text and neighboring hymn content are excluded; CRS heading, owner line and written-out ending remain."
+    },
+    {
+      "page_id": "p-685e4708c675",
+      "donor_id": "daily1907-lords-supper",
+      "donor_regions": [
+        [
+          400,
+          1700,
+          770,
+          1900
+        ]
+      ],
+      "review": "Only concealed lower-stroke portions enter the fold mask. Both donor pickup heads are excluded; the two visible CRS pickup heads remain. Clef/key pixels come separately from the preceding bass staff of the same CRS score."
+    }
+  ],
+  "limitations": [
+    "The two PDF3 views are unique partial song fragments; absent upper music and physical holes remain missing.",
+    "Donor correspondence is local; the complete arrangements, engraving and lyric wording are not asserted identical.",
+    "Worn donor strokes, source abrasions, faint print, handwriting and some fold marks remain visible.",
+    "Measured flattening preserves sampled source pixels; it does not recover unknown three-dimensional page geometry."
+  ],
+  "reviewers": "Codex agents, including separate-agent visual comparisons of the special-page repairs."
+}

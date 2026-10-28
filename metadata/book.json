@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "id": "church-and-revival-songs-1931",
+  "title": "Church and Revival Songs",
+  "subtitle": "A Superior Collection of Gospel Songs for Use in Sunday Schools, Church Worship and Revival Meetings",
+  "compiler": "Will W. Slater",
+  "publication_year": 1931,
+  "year_evidence": "Owner-confirmed edition, recorded in OpenPsalm issues 1 and 11; not a printed date transcribed from the title page.",
+  "publishers": [
+    {
+      "name": "The Slater Music Company",
+      "place": "Fort Smith, Arkansas"
+    },
+    {
+      "name": "The Christian Worker Publishing Company",
+      "place": "Wichita, Kansas"
+    }
+  ],
+  "language": "en",
+  "original": {
+    "file": "original/M2198.S53_S58_1931.pdf",
+    "sha256": "ce9196a21548965345a318e125dc86e30c31432feeeea1a9317db617d060f669",
+    "bytes": 32157562,
+    "pdf_views": 43,
+    "received_on": "2026-10-27",
+    "transaction_number": "50948"
+  },
+  "source": {
+    "institution": "University of Arkansas Libraries, Special Collections",
+    "credit": "Special Collections, University of Arkansas Libraries, Fayetteville.",
+    "catalog": "https://onesearch.uark.edu/permalink/01UARK_INST/mf9901/alma991025444849707336",
+    "citation_guide": "https://libraries.uark.edu/specialcollections/research/citations.php"
+  },
+  "rights": {
+    "original": {
+      "status": "public-domain",
+      "jurisdiction": "US",
+      "effective_date": "2027-01-01",
+      "basis": "1931 publication; maximum 95-year U.S. term, through year-end.",
+      "pdm_applied": false,
+      "pdm_reference": "https://creativecommons.org/public-domain/pdm/",
+      "pdm_scope_note": "PDM describes worldwide public-domain status; only U.S. status is established here."
+    },
+    "restoration": {
+      "dedication": "CC0-1.0",
+      "uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "scope": "Contributor-owned rights in restored scans, processing code, metadata and documentation."
+    }
+  },
+  "presentation": {
+    "pages": "metadata/pages.json",
+    "default_format": "image/avif",
+    "download": "original/M2198.S53_S58_1931.pdf"
+  },
+  "restoration": {
+    "recipe": "restoration/recipe.json.gz",
+    "recipe_sha256": "ce93dcf0237b76e2f6036ea16eb40467f2a2656eada74c0e4689e248bcdcba18",
+    "reading_views": 84,
+    "partial_fragments": 2,
+    "method": "Source-pixel cleanup, measured staff rectification, and documented local historical-source repairs. No generated notation or lyrics.",
+    "validation": "All-page source/contact review, native checks on twelve difficult ordinary pages, independent local donor checks, and reproducible RGB fingerprints.",
+    "environment": {
+      "python": "3.14.4",
+      "architecture": "x86_64",
+      "dependencies": "requirements.txt",
+      "resampling": "OpenCV cubic; one composed geometric sampling for ordinary music pages"
+    }
+  },
+  "encoding": {
+    "codec": "AV1 in AVIF",
+    "speed": 0,
+    "quality": 35,
+    "detail_quality": 45,
+    "detail_pdf_pages": [
+      1,
+      2,
+      26,
+      42,
+      43
+    ],
+    "monochrome_when_gray": true,
+    "color_chroma": "420",
+    "bit_depth": 8,
+    "size": "native restored dimensions",
+    "imagemagick": "7.1.2-18",
+    "libheif": "1.21.2"
+  }
+}

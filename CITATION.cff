@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Cite this dataset and the historical book citation in README.md. Retain the University of Arkansas source credit."
+type: dataset
+title: "Church and Revival Songs (1931): preserved scan and restored reading pages"
+authors:
+  - family-names: Hood
+    given-names: Jonathan
+repository-code: "https://github.com/squinky86/OP-Book-1931CRS"
+license: CC0-1.0
+abstract: >-
+  The unchanged University of Arkansas scan and 84 restored AVIF reading views,
+  with reproducible processing records. Historical source: Will W. Slater,
+  compiler, Church and Revival Songs, 1931. Special Collections, University of
+  Arkansas Libraries, Fayetteville. Original U.S. public-domain date: January 1,
+  2027. CC0 applies to contributor-owned restoration and dataset contributions;
+  see LICENSE.md for the separate historical source status.

@@ -4,7 +4,7 @@
   "original_pdf_sha256": "ce9196a21548965345a318e125dc86e30c31432feeeea1a9317db617d060f669",
   "restored_rgb_index": {
     "pages_file": "metadata/pages.json",
-    "sha256": "53346a8c53c87e7e0ec3e60946f497f4ac84aace84084f16dca49af160236a96",
+    "sha256": "76751a2ae748b10972dfb4d888afc5cecd9862f6c839414e369c883b3e0440a5",
     "serialization": "UTF-8 compact JSON array [[id,restored_rgb_sha256],...] in pages.json order; separators comma and colon, no whitespace or trailing newline"
   },
   "scope": {
@@ -36,6 +36,7 @@
       "Page extent, headings, credits, lyrics and visible staff coverage compared with source images.",
       "Twelve ordinary views additionally compared at native pixel scale, including gutter notation, short staves, page edges, title and index.",
       "Local donor music and words compared with surviving source print and donor regions; source-only assemblies checked for unrelated-song contamination.",
+      "PDF capture 3: full upper songs, exposed lower music, torn-seam verses, handwriting and permission footer retained; independent source comparisons and 18 source-ink regression landmarks checked.",
       "All 84 RGB fingerprints match the reviewed restoration masters."
     ],
     "excludes": [
@@ -90,10 +91,24 @@
     }
   ],
   "limitations": [
-    "The two PDF3 views are unique partial song fragments; absent upper music and physical holes remain missing.",
+    "PDF capture 3 contains overlapping torn leaves from different songs. All visible content is retained; genuinely covered or missing notes and words remain unavailable.",
     "Donor correspondence is local; the complete arrangements, engraving and lyric wording are not asserted identical.",
     "Worn donor strokes, source abrasions, faint print, handwriting and some fold marks remain visible.",
     "Measured flattening preserves sampled source pixels; it does not recover unknown three-dimensional page geometry."
   ],
-  "reviewers": "Codex agents, including separate-agent visual comparisons of the special-page repairs."
+  "reviewers": "Codex agents, including separate-agent visual comparisons of the special-page repairs.",
+  "capture_coverage": [
+    {
+      "page_id": "p-ec0148267a0c",
+      "source_pdf_page": 3,
+      "measured_staff_controls": 10,
+      "review": "Full left capture retains the No. 2 heading and upper systems, partial third treble and verse beginnings, exposed words at the tear, six lower staff bands and permission footer. Scanner-only outer strips removed."
+    },
+    {
+      "page_id": "p-9396357ed40c",
+      "source_pdf_page": 3,
+      "measured_staff_controls": 9,
+      "review": "Full right capture retains the No. 3 heading and upper systems and six exposed lower staff bands. The torn first lower treble band remains source-derived without being forced to an ambiguous staff control. Outer scanner rim removed."
+    }
+  ]
 }

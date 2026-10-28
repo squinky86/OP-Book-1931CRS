@@ -9,8 +9,8 @@
 - Never invent missing notation or lyrics. Record exact source regions for
   repairs; retain partial-fragment and source-wear limitations.
 - Preserve the University credit and staff/source acknowledgments.
-- Original rights: U.S. public domain from January 1, 2027; see `LICENSE.md`
-  for the Public Domain Mark scope. Contributor-owned restoration work is CC0.
+- Original rights: U.S. public domain from January 1, 2027. Contributor-owned
+  restoration work is CC0; see `LICENSE.md` for the separate scopes.
 - After processing changes, regenerate and compare RGB fingerprints, inspect
   affected musical content, run `python -m unittest discover -s tests`, and
   verify final files with `python scripts/restore.py --verify`.

@@ -54,9 +54,8 @@
   },
   "restoration": {
     "recipe": "restoration/recipe.json.gz",
-    "recipe_sha256": "ce93dcf0237b76e2f6036ea16eb40467f2a2656eada74c0e4689e248bcdcba18",
+    "recipe_sha256": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f",
     "reading_views": 84,
-    "partial_fragments": 2,
     "method": "Source-pixel cleanup, measured staff rectification, and documented local historical-source repairs. No generated notation or lyrics.",
     "validation": "All-page source/contact review, native checks on twelve difficult ordinary pages, independent local donor checks, and reproducible RGB fingerprints.",
     "environment": {
@@ -64,7 +63,8 @@
       "architecture": "x86_64",
       "dependencies": "requirements.txt",
       "resampling": "OpenCV cubic; one composed geometric sampling for ordinary music pages"
-    }
+    },
+    "views_with_overlapping_leaves": 2
   },
   "encoding": {
     "codec": "AV1 in AVIF",

@@ -9,15 +9,19 @@ repairs. [restoration/recipe.json.gz](restoration/recipe.json.gz) records the
 parameters; [metadata/donors.json](metadata/donors.json) identifies borrowed
 regions and their historical sources.
 
-Two overlapping captures near the front expose unique lower fragments of
-*Are You Washed in the Blood* and *I’ll Be Satisfied*. These survive as reading
-views 4 and 5, with repeated upper songs removed. They remain partial: covered
-or missing passages are not recreated. The physical origin of the exposed
-*Are You Washed* fragment is unverified. *I’ll Be Satisfied* differs from the complete
-*I’ll Be Satisfied Then*, No. 16, elsewhere in the book.
+Reading views 4 and 5 retain the visible content of both halves of PDF capture
+3. This includes the upper songs, *Wonderful Jesus* (No. 2) and *I Will Trade
+the Old Cross For a Crown* (No. 3), and the exposed lower fragments of *Are You
+Washed in the Blood* and *I’ll Be Satisfied*. Repeated upper material and partial
+verses along the torn edges remain visible. The lower fragments are partial
+because other leaves cover them; covered or missing passages are not recreated.
+The physical origin of the exposed *Are You Washed* fragment is unverified.
+*I’ll Be Satisfied* differs from the complete *I’ll Be Satisfied Then*, No. 16,
+elsewhere in the book.
 
-*Wonderful Jesus* uses locally matching musical regions and the words “hold
-His” from *The Blessed Way* (1925), corroborated by earlier printings. Its
+The separate *Wonderful Jesus* reading view (view 6) uses locally matching
+musical regions and the words “hold His” from *The Blessed Way* (1925),
+corroborated by earlier printings. Its
 different D.S./Fine instructions are excluded. *The Lord’s Supper* uses its own
 preceding clef/key and a small matching region from the Daily hymnbook to
 recover concealed bass material. Original visible noteheads remain intact.

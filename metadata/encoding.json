@@ -50,7 +50,7 @@
   },
   "verification": {
     "files": 84,
-    "bytes": 9576956,
+    "bytes": 9715690,
     "checks": [
       "All source/restoration lineage and recorded donor-region approvals verified",
       "All final file digests and dimensions verified",
@@ -107,20 +107,74 @@
         "result": "No added musical or textual ambiguity observed in the compared regions."
       },
       {
+        "sequence": 4,
+        "page_id": "p-ec0148267a0c",
+        "file": "pages/0004.avif",
+        "sha256": "838f22396d2db3fdd6263ec30f5a2677bbb2f8c0c7428be9de000b76cb30a9c3",
+        "native_regions": [
+          [
+            15,
+            50,
+            1425,
+            550
+          ],
+          [
+            180,
+            960,
+            1420,
+            1450
+          ],
+          [
+            220,
+            1850,
+            1425,
+            2260
+          ],
+          [
+            225,
+            550,
+            1415,
+            985
+          ]
+        ],
+        "reviewed_features": "Upper titles, credits and both music systems; torn-seam text and notes; lower notation and permission footer.",
+        "result": "No added musical or textual ambiguity observed in the compared regions.",
+        "independent_review": "Separate-agent native-scale comparison against final restored PNGs; source tears and abrasion remain."
+      },
+      {
         "sequence": 5,
         "page_id": "p-9396357ed40c",
         "file": "pages/0005.avif",
-        "sha256": "2dd7103194959eafce055ad69eeeaea9d9928af8abd04c1859a3a434fef86bb3",
+        "sha256": "c5c27f733bc59e1a16dcd93cb559764204635395480f026920266d992909e64b",
         "native_regions": [
           [
-            349,
-            779,
-            949,
-            1139
+            20,
+            50,
+            1270,
+            545
+          ],
+          [
+            25,
+            790,
+            1260,
+            1220
+          ],
+          [
+            55,
+            1690,
+            1320,
+            2130
+          ],
+          [
+            20,
+            540,
+            1245,
+            955
           ]
         ],
-        "reviewed_features": "Lower unique fragment staves, shaped notes and lyric continuation.",
-        "result": "No added musical or textual ambiguity observed in the compared regions."
+        "reviewed_features": "Upper titles, credits and both music systems; torn-seam text and notes; lower notation and abraded ending.",
+        "result": "No added musical or textual ambiguity observed in the compared regions.",
+        "independent_review": "Separate-agent native-scale comparison against final restored PNGs; source tears and abrasion remain."
       },
       {
         "sequence": 6,

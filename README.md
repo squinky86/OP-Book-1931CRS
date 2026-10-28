@@ -3,8 +3,9 @@
 A preservation and restoration dataset for *Church and Revival Songs*, compiled
 by Will W. Slater, prepared for [OpenPsalm](https://openpsalm.com/). It contains
 the unchanged University of Arkansas scan and **84 ordered AVIF reading views**.
-Two views preserve distinct surviving fragments; 84 is a reading-view count,
-not a claim that 84 complete physical leaves survive.
+Two views retain overlapping leaves, including the upper songs and exposed
+lower fragments. The count of 84 reading views does not imply that 84 complete
+physical leaves survive.
 
 Use [metadata/pages.json](metadata/pages.json) to read the pages in sequence.
 Each entry supplies a stable ID, description, source PDF view, dimensions and
@@ -26,7 +27,7 @@ dimensions.
 The restoration separates page spreads, removes scan borders, corrects measured
 staff curvature and uses documented historical-source pixels to repair selected
 tears. Missing music or words are not invented. Remaining abrasion and the
-limits of the two partial fragments are described in [RESTORATION.md](RESTORATION.md).
+limits of the exposed lower fragments are described in [RESTORATION.md](RESTORATION.md).
 
 Check file integrity with `sha256sum -c checksums/SHA256SUMS`. After installing
 the dependencies described in RESTORATION.md, also verify decoded images:

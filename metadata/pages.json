@@ -53,34 +53,34 @@
   {
     "sequence": 4,
     "id": "p-ec0148267a0c",
-    "description": "Are You Washed in the Blood: surviving lower fragment exposed in PDF view 3.",
-    "kind": "fragment",
+    "description": "PDF view 3, left: Wonderful Jesus (No. 2) above overlapping torn leaves and the exposed Are You Washed in the Blood fragment; all visible source content retained.",
+    "kind": "overlapping-leaves",
     "source_pdf_pages": [
       3
     ],
     "file": "pages/0004.avif",
-    "width": 1308,
-    "height": 1243,
-    "sha256": "a5958606cfa69b3028e5dfdfe5ab3e00737e061930e1806a7d531af0a33c2ea3",
-    "restored_rgb_sha256": "c0a40f5d486c8ecafbd1079808fd1142a91c310678cc3696e801ba07f81862f5",
-    "bytes": 51546,
+    "width": 1456,
+    "height": 2340,
+    "sha256": "838f22396d2db3fdd6263ec30f5a2677bbb2f8c0c7428be9de000b76cb30a9c3",
+    "restored_rgb_sha256": "8f691bfe8000580b1a921a561c8f0ba9949d440f27174c2d76e5ba419edb8321",
+    "bytes": 122664,
     "chroma": "400",
     "quality": 35
   },
   {
     "sequence": 5,
     "id": "p-9396357ed40c",
-    "description": "I'll Be Satisfied: surviving lower fragment exposed in PDF view 3.",
-    "kind": "fragment",
+    "description": "PDF view 3, right: I Will Trade the Old Cross for a Crown (No. 3) above the exposed I’ll Be Satisfied fragment; all visible source content retained.",
+    "kind": "overlapping-leaves",
     "source_pdf_pages": [
       3
     ],
     "file": "pages/0005.avif",
-    "width": 1298,
-    "height": 1164,
-    "sha256": "2dd7103194959eafce055ad69eeeaea9d9928af8abd04c1859a3a434fef86bb3",
-    "restored_rgb_sha256": "eab5b55151af75f41da0d57b0d9ca680bcd1e75d3fd31d80aeb3d875f3c005bc",
-    "bytes": 67429,
+    "width": 1406,
+    "height": 2173,
+    "sha256": "c5c27f733bc59e1a16dcd93cb559764204635395480f026920266d992909e64b",
+    "restored_rgb_sha256": "2d19603c1178ef787687078323d8778e79ebf6a6165eeb5a988eb1fb8aa2522a",
+    "bytes": 135045,
     "chroma": "400",
     "quality": 35
   },

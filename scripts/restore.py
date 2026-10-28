@@ -121,7 +121,9 @@ def restore(root, page, recipe):
             mask = Image.fromarray(polygon_mask(crop.size, boundary['page_polygon']))
             crop = Image.composite(crop, Image.new('RGB', crop.size, 'white'), mask)
         polygon = gutter_polygon(crop.size, spec['side'], boundary.get('gutter_points'), spec['crop'])
-        clean, _ = cleanup(crop, polygon, boundary.get('preserve_regions'), content_bounds=boundary.get('content_bounds'))
+        clean, _ = cleanup(crop, polygon, boundary.get('preserve_regions'),
+                           content_bounds=boundary.get('content_bounds'),
+                           remove_finger=boundary.get('remove_finger', True))
         mx, my, _ = compose_maps(spec['geometry'], spec['horizontal'])
         result = Image.fromarray(cv2.remap(np.asarray(clean), mx, my, cv2.INTER_CUBIC,
                                           borderMode=cv2.BORDER_CONSTANT, borderValue=(255, 255, 255)))

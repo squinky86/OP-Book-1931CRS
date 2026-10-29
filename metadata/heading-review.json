@@ -1,0 +1,424 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-10-28",
+  "reviewer": "Codex",
+  "source_pdf_sha256": "ce9196a21548965345a318e125dc86e30c31432feeeea1a9317db617d060f669",
+  "method": "Visual heading/index recheck; no scan pixels, IDs, memberships, work mappings or rights changed.",
+  "changes": [
+    {
+      "entry_id": "e-watching-you",
+      "before": "Watching You",
+      "after": "Watching You."
+    },
+    {
+      "entry_id": "e-001",
+      "before": "I'll Be Satisfied",
+      "after": "I’ll Be Satisfied"
+    },
+    {
+      "entry_id": "e-002",
+      "before": "Wonderful Jesus",
+      "after": "Wonderful Jesus."
+    },
+    {
+      "entry_id": "e-003",
+      "before": "I Will Trade the Old Cross for a Crown",
+      "after": "I Will Trade the Old Cross For a Crown"
+    },
+    {
+      "entry_id": "e-004",
+      "before": "Sing to Me of Heaven",
+      "after": "Sing To Me Of Heaven"
+    },
+    {
+      "entry_id": "e-005",
+      "before": "Hold to the Saviour's Hand",
+      "after": "Hold To The Saviour’s Hand"
+    },
+    {
+      "entry_id": "e-006",
+      "before": "There Is Sunlight",
+      "after": "THERE IS SUNLIGHT."
+    },
+    {
+      "entry_id": "e-007",
+      "before": "I Am Thine, O Lord",
+      "after": "I AM THINE, O LORD"
+    },
+    {
+      "entry_id": "e-008",
+      "before": "Leaning on the Everlasting Arms",
+      "after": "LEANING ON THE EVERLASTING ARMS."
+    },
+    {
+      "entry_id": "e-009",
+      "before": "Not a Step Without Jesus",
+      "after": "Not a Step Without Jesus."
+    },
+    {
+      "entry_id": "e-010",
+      "before": "For Him, My Lord",
+      "after": "For Him, My Lord."
+    },
+    {
+      "entry_id": "e-011",
+      "before": "The Star of Hope",
+      "after": "The Star Of Hope."
+    },
+    {
+      "entry_id": "e-012",
+      "before": "Will Jesus Find Us Watching",
+      "after": "WILL JESUS FIND US WATCHING"
+    },
+    {
+      "entry_id": "e-013",
+      "before": "Bringing in the Sheaves",
+      "after": "BRINGING IN THE SHEAVES."
+    },
+    {
+      "entry_id": "e-014",
+      "before": "His Picture Is in My Heart",
+      "after": "His Picture is in My Heart"
+    },
+    {
+      "entry_id": "e-015",
+      "before": "God Will Provide",
+      "after": "God Will Provide."
+    },
+    {
+      "entry_id": "e-016",
+      "before": "I'll Be Satisfied Then",
+      "after": "I’ll Be Satisfied Then."
+    },
+    {
+      "entry_id": "e-019",
+      "before": "Take It to Jesus",
+      "after": "Take It To Jesus"
+    },
+    {
+      "entry_id": "e-020",
+      "before": "Looking to Thee",
+      "after": "LOOKING TO THEE."
+    },
+    {
+      "entry_id": "e-021",
+      "before": "I'll Follow",
+      "after": "I’ll Follow"
+    },
+    {
+      "entry_id": "e-022",
+      "before": "Give Jesus a Chance Today",
+      "after": "Give Jesus A Chance Today."
+    },
+    {
+      "entry_id": "e-026",
+      "before": "Jesus Is at Your Door!",
+      "after": "Jesus Is At Your Door!"
+    },
+    {
+      "entry_id": "e-028",
+      "before": "Don't Go Away Unsaved",
+      "after": "Don’t Go Away Unsaved"
+    },
+    {
+      "entry_id": "e-029",
+      "before": "Why Don't You Come In?",
+      "after": "Why Don’t You Come In?"
+    },
+    {
+      "entry_id": "e-033",
+      "before": "The Message of the King",
+      "after": "The Message Of the King."
+    },
+    {
+      "entry_id": "e-034",
+      "before": "I Am Resolved",
+      "after": "I AM RESOLVED"
+    },
+    {
+      "entry_id": "e-036",
+      "before": "There Is no Other Way",
+      "after": "There is no Other Way."
+    },
+    {
+      "entry_id": "e-037",
+      "before": "'Twill Not Be Long",
+      "after": "’Twill Not Be Long."
+    },
+    {
+      "entry_id": "e-038",
+      "before": "You Can't Do Wrong and Get By",
+      "after": "You Can’t Do Wrong And Get By"
+    },
+    {
+      "entry_id": "e-040",
+      "before": "Throw Out the Life-Line",
+      "after": "Throw Out the Life-Line."
+    },
+    {
+      "entry_id": "e-041",
+      "before": "His Way with Thee",
+      "after": "HIS WAY WITH THEE."
+    },
+    {
+      "entry_id": "e-043",
+      "before": "There's a Crown for Your Cross",
+      "after": "THERE’S A CROWN FOR YOUR CROSS."
+    },
+    {
+      "entry_id": "e-044",
+      "before": "There's a Home for the Soul",
+      "after": "THERE’S A HOME FOR THE SOUL"
+    },
+    {
+      "entry_id": "e-046",
+      "before": "In That Home of the Soul",
+      "after": "In that Home of the Soul."
+    },
+    {
+      "entry_id": "e-049",
+      "before": "Wonderful Story of Love",
+      "after": "WONDERFUL STORY OF LOVE."
+    },
+    {
+      "entry_id": "e-051",
+      "before": "In the Service of My King",
+      "after": "In The Service Of My King"
+    },
+    {
+      "entry_id": "e-053",
+      "before": "Jesus Stood on the Shore",
+      "after": "Jesus Stood On The Shore."
+    },
+    {
+      "entry_id": "e-054",
+      "before": "We Pass This Way but Once",
+      "after": "We Pass This Way but Once."
+    },
+    {
+      "entry_id": "e-055",
+      "before": "Lily of the Valley",
+      "after": "LILY OF THE VALLEY."
+    },
+    {
+      "entry_id": "e-056",
+      "before": "I'm Going to Live with Jesus",
+      "after": "I’m Going to Live with Jesus."
+    },
+    {
+      "entry_id": "e-057",
+      "before": "I've Never Loved Him Better",
+      "after": "I’ve Never Loved Him Better"
+    },
+    {
+      "entry_id": "e-058",
+      "before": "To the Work",
+      "after": "To The Work."
+    },
+    {
+      "entry_id": "e-059",
+      "before": "Seeking for Me",
+      "after": "SEEKING FOR ME."
+    },
+    {
+      "entry_id": "e-060",
+      "before": "Standing on the Promises",
+      "after": "STANDING ON THE PROMISES."
+    },
+    {
+      "entry_id": "e-061",
+      "before": "What a Friend We Have",
+      "after": "WHAT A FRIEND WE HAVE."
+    },
+    {
+      "entry_id": "e-062",
+      "before": "Let Your Light Shine Out",
+      "after": "Let Your Light Shine Out."
+    },
+    {
+      "entry_id": "e-063",
+      "before": "When His Body Was Broken for Me",
+      "after": "When His Body Was Broken For Me"
+    },
+    {
+      "entry_id": "e-065",
+      "before": "By and By",
+      "after": "By And By"
+    },
+    {
+      "entry_id": "e-067",
+      "before": "The Rock That Is Higher Than I",
+      "after": "The Rock That is Higher Than I."
+    },
+    {
+      "entry_id": "e-068",
+      "before": "We're Marching to Zion",
+      "after": "We’re Marching to Zion."
+    },
+    {
+      "entry_id": "e-069",
+      "before": "Sheltered by Atoning Grace",
+      "after": "Sheltered by Atoning Grace."
+    },
+    {
+      "entry_id": "e-070",
+      "before": "Remember Me",
+      "after": "“REMEMBER ME.”"
+    },
+    {
+      "entry_id": "e-071",
+      "before": "Work for Jesus",
+      "after": "Work For Jesus."
+    },
+    {
+      "entry_id": "e-072",
+      "before": "The Lord's Supper",
+      "after": "The Lord’s Supper."
+    },
+    {
+      "entry_id": "e-073",
+      "before": "Kneel at the Cross",
+      "after": "Kneel At the Cross."
+    },
+    {
+      "entry_id": "e-074",
+      "before": "I Gave My Life for Thee",
+      "after": "I GAVE MY LIFE FOR THEE."
+    },
+    {
+      "entry_id": "e-075",
+      "before": "Press Along to Glory-Land",
+      "after": "Press Along to Glory-Land."
+    },
+    {
+      "entry_id": "e-076",
+      "before": "The Sweet By and By",
+      "after": "THE SWEET BY AND BY."
+    },
+    {
+      "entry_id": "e-077",
+      "before": "Promised Land",
+      "after": "PROMISED LAND."
+    },
+    {
+      "entry_id": "e-079",
+      "before": "Praise the Lord",
+      "after": "Praise the Lord."
+    },
+    {
+      "entry_id": "e-080",
+      "before": "Who at My Door Is Standing?",
+      "after": "Who at My Door is Standing?"
+    },
+    {
+      "entry_id": "e-081",
+      "before": "Glory to His Name",
+      "after": "Glory to His Name."
+    },
+    {
+      "entry_id": "e-082",
+      "before": "Olive's Brow",
+      "after": "Olive’s Brow."
+    },
+    {
+      "entry_id": "e-083",
+      "before": "Blessed Assurance",
+      "after": "Blessed Assurance."
+    },
+    {
+      "entry_id": "e-084",
+      "before": "He Leadeth Me",
+      "after": "He Leadeth Me."
+    },
+    {
+      "entry_id": "e-085",
+      "before": "O Save Me at the Cross",
+      "after": "O Save Me At the Cross."
+    },
+    {
+      "entry_id": "e-086",
+      "before": "There Is a Fountain",
+      "after": "There Is a Fountain."
+    },
+    {
+      "entry_id": "e-087",
+      "before": "Blessed Be the Name",
+      "after": "Blessed Be the Name."
+    },
+    {
+      "entry_id": "e-088",
+      "before": "Blest Be the Tie That Binds",
+      "after": "Blest Be the Tie That Binds."
+    },
+    {
+      "entry_id": "e-093",
+      "before": "God Will Take Care of You",
+      "after": "God Will Take Care of You."
+    },
+    {
+      "entry_id": "e-094",
+      "before": "Savior, More Than Life",
+      "after": "Savior, More Than Life."
+    },
+    {
+      "entry_id": "e-095",
+      "before": "Pass Me Not",
+      "after": "Pass Me Not."
+    },
+    {
+      "entry_id": "e-096",
+      "before": "I Will Follow Jesus",
+      "after": "I WILL FOLLOW JESUS."
+    },
+    {
+      "entry_id": "e-097",
+      "before": "I Am Coming",
+      "after": "I AM COMING."
+    },
+    {
+      "entry_id": "e-098",
+      "before": "There's a Great Day Coming",
+      "after": "There’s a Great Day Coming"
+    },
+    {
+      "entry_id": "e-099",
+      "before": "Lord, I'm Coming Home",
+      "after": "Lord, I’m Coming Home"
+    },
+    {
+      "entry_id": "e-101",
+      "before": "Nothing but the Blood",
+      "after": "Nothing But the Blood"
+    },
+    {
+      "entry_id": "e-102",
+      "before": "Almost Persuaded",
+      "after": "Almost Persuaded."
+    },
+    {
+      "entry_id": "e-104",
+      "before": "Sweet Hour of Prayer",
+      "after": "Sweet Hour Of Prayer"
+    },
+    {
+      "entry_id": "e-106",
+      "before": "Safe in the Arms of Jesus",
+      "after": "Safe In The Arms Of Jesus"
+    },
+    {
+      "entry_id": "e-108",
+      "before": "Revive Us Again",
+      "after": "Revive Us Again."
+    },
+    {
+      "entry_id": "e-109",
+      "before": "Jesus Shall Reign",
+      "after": "Jesus Shall Reign."
+    },
+    {
+      "entry_id": "e-110",
+      "before": "O Happy Day",
+      "after": "O Happy Day."
+    }
+  ]
+}

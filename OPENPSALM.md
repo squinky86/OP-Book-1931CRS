@@ -35,3 +35,11 @@ original PDF hash. The owner confirmed an earliest instant of January 1, 2027,
 midnight America/Chicago (06:00 UTC). State remains ready, with no release action.
 The website announcement remains draft. Neither the date nor this branch makes
 anything public; final review and explicit manual publication remain required.
+
+## Reader metadata revision 2
+
+The literal-heading audit is in `metadata/heading-review.json`. Entry titles
+now retain visible heading capitalization and punctuation; the previous normalized
+titles remain alternate search terms. Music and images are unchanged. Missing
+headings use the printed index, and the clipped end of No. 12 remains explicit.
+Stable book/page/entry IDs and all memberships are unchanged.

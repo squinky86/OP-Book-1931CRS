@@ -2,7 +2,7 @@
   "schema_version": 1,
   "reviewed_on": "2026-10-28",
   "reviewer": "Codex",
-  "source_revision": "9b4a612",
+  "source_revision": "e0be06b",
   "source_pdf_sha256": "ce9196a21548965345a318e125dc86e30c31432feeeea1a9317db617d060f669",
   "scan_views": 84,
   "numbered_entries": 109,
@@ -12,14 +12,15 @@
   "missing_regions": 8,
   "reviewed_mappings": 0,
   "unmapped_entries": 111,
-  "method": "Read all page-heading contact sheets, full shared/continuation page sheets and native printed index; compare existing preservation page descriptions and fragment review. No automatic work matching.",
+  "method": "Read all page-heading contact sheets, full shared/continuation page sheets and native printed index; compare existing preservation page descriptions and fragment review. No automatic work matching. Literal-heading recheck: all 84 heading views, all 18 shared/continuation views, full native printed index, and native edge checks for Nos. 12 and 77.",
   "exceptions": [
     "Printed index repeats Jesus, Saviour, Pilot Me (No. 91); this is one index entry, not evidence of two appearances.",
     "No. 107 has neither surviving music nor a printed index entry; no title or song is invented.",
     "Are You Washed in the Blood is an additional exposed fragment with unverified physical origin.",
     "Upper songs on views 4/5 repeat on views 6/7; both captures belong to the same appearances.",
-    "Case and terminal heading periods are normalized for display; differing words in the printed index are retained as alternate titles.",
     "Printed page labels have not been confidently identified; song numbers are never used as page labels.",
-    "No OpenPsalm work relationships are claimed; all entries remain explicitly Unmapped."
+    "No OpenPsalm work relationships are claimed; all entries remain explicitly Unmapped.",
+    "Visible title capitalization and punctuation are retained; normalized prior display titles remain alternate search terms. Typographic spacing is collapsed and apostrophes use Unicode right quotes.",
+    "Missing-heading entries use printed-index evidence; the additional exposed fragment has an explicitly supplied identification. No. 12 has a clipped terminal edge; the index question mark remains an alternate, not invented scan content."
   ]
 }

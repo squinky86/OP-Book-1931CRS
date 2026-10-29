@@ -1,10 +1,12 @@
 [
   {
     "id": "e-watching-you",
-    "title": "Watching You",
+    "title": "Watching You.",
     "number": null,
     "first_line": "All along on the road to the soul’s true abode",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "Watching You"
+    ],
     "credits": [
       "J. M. Henson"
     ],
@@ -17,10 +19,12 @@
   },
   {
     "id": "e-001",
-    "title": "I'll Be Satisfied",
+    "title": "I’ll Be Satisfied",
     "number": "1",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "I'll Be Satisfied"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -31,10 +35,12 @@
   },
   {
     "id": "e-002",
-    "title": "Wonderful Jesus",
+    "title": "Wonderful Jesus.",
     "number": "2",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "Wonderful Jesus"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -46,10 +52,12 @@
   },
   {
     "id": "e-003",
-    "title": "I Will Trade the Old Cross for a Crown",
+    "title": "I Will Trade the Old Cross For a Crown",
     "number": "3",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "I Will Trade the Old Cross for a Crown"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -61,38 +69,44 @@
   },
   {
     "id": "e-004",
-    "title": "Sing to Me of Heaven",
+    "title": "Sing To Me Of Heaven",
     "number": "4",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "Sing to Me of Heaven"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
       "p-absent-4-5"
     ],
     "works": [],
-    "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page."
+    "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page. Title follows the surviving printed index because the music heading is unavailable."
   },
   {
     "id": "e-005",
-    "title": "Hold to the Saviour's Hand",
+    "title": "Hold To The Saviour’s Hand",
     "number": "5",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "Hold to the Saviour's Hand"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
       "p-absent-4-5"
     ],
     "works": [],
-    "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page."
+    "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page. Title follows the surviving printed index because the music heading is unavailable."
   },
   {
     "id": "e-006",
-    "title": "There Is Sunlight",
+    "title": "THERE IS SUNLIGHT.",
     "number": "6",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "There Is Sunlight"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -103,10 +117,12 @@
   },
   {
     "id": "e-007",
-    "title": "I Am Thine, O Lord",
+    "title": "I AM THINE, O LORD",
     "number": "7",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "I Am Thine, O Lord"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -117,10 +133,12 @@
   },
   {
     "id": "e-008",
-    "title": "Leaning on the Everlasting Arms",
+    "title": "LEANING ON THE EVERLASTING ARMS.",
     "number": "8",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "Leaning on the Everlasting Arms"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -131,10 +149,12 @@
   },
   {
     "id": "e-009",
-    "title": "Not a Step Without Jesus",
+    "title": "Not a Step Without Jesus.",
     "number": "9",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "Not a Step Without Jesus"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -145,10 +165,12 @@
   },
   {
     "id": "e-010",
-    "title": "For Him, My Lord",
+    "title": "For Him, My Lord.",
     "number": "10",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "For Him, My Lord"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -160,10 +182,12 @@
   },
   {
     "id": "e-011",
-    "title": "The Star of Hope",
+    "title": "The Star Of Hope.",
     "number": "11",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "The Star of Hope"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -174,24 +198,29 @@
   },
   {
     "id": "e-012",
-    "title": "Will Jesus Find Us Watching",
+    "title": "WILL JESUS FIND US WATCHING",
     "number": "12",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "Will Jesus Find Us Watching",
+      "Will Jesus Find Us Watching?"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
       "p-6b816c50583f"
     ],
     "works": [],
-    "notes": ""
+    "notes": " The visible heading ends at the right image edge after WATCHING; the printed index supplies a question mark. No unseen terminal punctuation is invented in the heading transcription."
   },
   {
     "id": "e-013",
-    "title": "Bringing in the Sheaves",
+    "title": "BRINGING IN THE SHEAVES.",
     "number": "13",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "Bringing in the Sheaves"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -202,10 +231,12 @@
   },
   {
     "id": "e-014",
-    "title": "His Picture Is in My Heart",
+    "title": "His Picture is in My Heart",
     "number": "14",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "His Picture Is in My Heart"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -216,10 +247,12 @@
   },
   {
     "id": "e-015",
-    "title": "God Will Provide",
+    "title": "God Will Provide.",
     "number": "15",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "God Will Provide"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -230,10 +263,12 @@
   },
   {
     "id": "e-016",
-    "title": "I'll Be Satisfied Then",
+    "title": "I’ll Be Satisfied Then.",
     "number": "16",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "I'll Be Satisfied Then"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -272,10 +307,12 @@
   },
   {
     "id": "e-019",
-    "title": "Take It to Jesus",
+    "title": "Take It To Jesus",
     "number": "19",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "Take It to Jesus"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -286,10 +323,12 @@
   },
   {
     "id": "e-020",
-    "title": "Looking to Thee",
+    "title": "LOOKING TO THEE.",
     "number": "20",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "Looking to Thee"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -300,10 +339,12 @@
   },
   {
     "id": "e-021",
-    "title": "I'll Follow",
+    "title": "I’ll Follow",
     "number": "21",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "I'll Follow"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -314,10 +355,12 @@
   },
   {
     "id": "e-022",
-    "title": "Give Jesus a Chance Today",
+    "title": "Give Jesus A Chance Today.",
     "number": "22",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "Give Jesus a Chance Today"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -352,7 +395,7 @@
       "p-absent-24-25"
     ],
     "works": [],
-    "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page."
+    "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page. Title follows the surviving printed index because the music heading is unavailable."
   },
   {
     "id": "e-025",
@@ -366,14 +409,16 @@
       "p-absent-24-25"
     ],
     "works": [],
-    "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page."
+    "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page. Title follows the surviving printed index because the music heading is unavailable."
   },
   {
     "id": "e-026",
-    "title": "Jesus Is at Your Door!",
+    "title": "Jesus Is At Your Door!",
     "number": "26",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "Jesus Is at Your Door!"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -398,31 +443,35 @@
   },
   {
     "id": "e-028",
-    "title": "Don't Go Away Unsaved",
+    "title": "Don’t Go Away Unsaved",
     "number": "28",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "Don't Go Away Unsaved"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
       "p-absent-28-29"
     ],
     "works": [],
-    "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page."
+    "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page. Title follows the surviving printed index because the music heading is unavailable."
   },
   {
     "id": "e-029",
-    "title": "Why Don't You Come In?",
+    "title": "Why Don’t You Come In?",
     "number": "29",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "Why Don't You Come In?"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
       "p-absent-28-29"
     ],
     "works": [],
-    "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page."
+    "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page. Title follows the surviving printed index because the music heading is unavailable."
   },
   {
     "id": "e-030",
@@ -468,10 +517,12 @@
   },
   {
     "id": "e-033",
-    "title": "The Message of the King",
+    "title": "The Message Of the King.",
     "number": "33",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "The Message of the King"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -482,10 +533,12 @@
   },
   {
     "id": "e-034",
-    "title": "I Am Resolved",
+    "title": "I AM RESOLVED",
     "number": "34",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "I Am Resolved"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -510,10 +563,12 @@
   },
   {
     "id": "e-036",
-    "title": "There Is no Other Way",
+    "title": "There is no Other Way.",
     "number": "36",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "There Is no Other Way"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -525,10 +580,12 @@
   },
   {
     "id": "e-037",
-    "title": "'Twill Not Be Long",
+    "title": "’Twill Not Be Long.",
     "number": "37",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "'Twill Not Be Long"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -539,17 +596,19 @@
   },
   {
     "id": "e-038",
-    "title": "You Can't Do Wrong and Get By",
+    "title": "You Can’t Do Wrong And Get By",
     "number": "38",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "You Can't Do Wrong and Get By"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
       "p-absent-38-39"
     ],
     "works": [],
-    "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page."
+    "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page. Title follows the surviving printed index because the music heading is unavailable."
   },
   {
     "id": "e-039",
@@ -563,14 +622,16 @@
       "p-absent-38-39"
     ],
     "works": [],
-    "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page."
+    "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page. Title follows the surviving printed index because the music heading is unavailable."
   },
   {
     "id": "e-040",
-    "title": "Throw Out the Life-Line",
+    "title": "Throw Out the Life-Line.",
     "number": "40",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "Throw Out the Life-Line"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -581,10 +642,12 @@
   },
   {
     "id": "e-041",
-    "title": "His Way with Thee",
+    "title": "HIS WAY WITH THEE.",
     "number": "41",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "His Way with Thee"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -609,10 +672,12 @@
   },
   {
     "id": "e-043",
-    "title": "There's a Crown for Your Cross",
+    "title": "THERE’S A CROWN FOR YOUR CROSS.",
     "number": "43",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "There's a Crown for Your Cross"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -623,10 +688,12 @@
   },
   {
     "id": "e-044",
-    "title": "There's a Home for the Soul",
+    "title": "THERE’S A HOME FOR THE SOUL",
     "number": "44",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "There's a Home for the Soul"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -652,10 +719,12 @@
   },
   {
     "id": "e-046",
-    "title": "In That Home of the Soul",
+    "title": "In that Home of the Soul.",
     "number": "46",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "In That Home of the Soul"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -694,10 +763,12 @@
   },
   {
     "id": "e-049",
-    "title": "Wonderful Story of Love",
+    "title": "WONDERFUL STORY OF LOVE.",
     "number": "49",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "Wonderful Story of Love"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -718,21 +789,23 @@
       "p-absent-50-51"
     ],
     "works": [],
-    "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page."
+    "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page. Title follows the surviving printed index because the music heading is unavailable."
   },
   {
     "id": "e-051",
-    "title": "In the Service of My King",
+    "title": "In The Service Of My King",
     "number": "51",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "In the Service of My King"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
       "p-absent-50-51"
     ],
     "works": [],
-    "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page."
+    "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page. Title follows the surviving printed index because the music heading is unavailable."
   },
   {
     "id": "e-052",
@@ -750,10 +823,12 @@
   },
   {
     "id": "e-053",
-    "title": "Jesus Stood on the Shore",
+    "title": "Jesus Stood On The Shore.",
     "number": "53",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "Jesus Stood on the Shore"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -764,10 +839,12 @@
   },
   {
     "id": "e-054",
-    "title": "We Pass This Way but Once",
+    "title": "We Pass This Way but Once.",
     "number": "54",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "We Pass This Way but Once"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -778,11 +855,12 @@
   },
   {
     "id": "e-055",
-    "title": "Lily of the Valley",
+    "title": "LILY OF THE VALLEY.",
     "number": "55",
     "first_line": "",
     "alternate_titles": [
-      "Lilly of the Valley"
+      "Lilly of the Valley",
+      "Lily of the Valley"
     ],
     "credits": [],
     "language": "en",
@@ -794,10 +872,12 @@
   },
   {
     "id": "e-056",
-    "title": "I'm Going to Live with Jesus",
+    "title": "I’m Going to Live with Jesus.",
     "number": "56",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "I'm Going to Live with Jesus"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -808,10 +888,12 @@
   },
   {
     "id": "e-057",
-    "title": "I've Never Loved Him Better",
+    "title": "I’ve Never Loved Him Better",
     "number": "57",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "I've Never Loved Him Better"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -822,10 +904,12 @@
   },
   {
     "id": "e-058",
-    "title": "To the Work",
+    "title": "To The Work.",
     "number": "58",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "To the Work"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -836,10 +920,12 @@
   },
   {
     "id": "e-059",
-    "title": "Seeking for Me",
+    "title": "SEEKING FOR ME.",
     "number": "59",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "Seeking for Me"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -850,10 +936,12 @@
   },
   {
     "id": "e-060",
-    "title": "Standing on the Promises",
+    "title": "STANDING ON THE PROMISES.",
     "number": "60",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "Standing on the Promises"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -865,10 +953,12 @@
   },
   {
     "id": "e-061",
-    "title": "What a Friend We Have",
+    "title": "WHAT A FRIEND WE HAVE.",
     "number": "61",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "What a Friend We Have"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -879,10 +969,12 @@
   },
   {
     "id": "e-062",
-    "title": "Let Your Light Shine Out",
+    "title": "Let Your Light Shine Out.",
     "number": "62",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "Let Your Light Shine Out"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -893,10 +985,12 @@
   },
   {
     "id": "e-063",
-    "title": "When His Body Was Broken for Me",
+    "title": "When His Body Was Broken For Me",
     "number": "63",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "When His Body Was Broken for Me"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -917,21 +1011,23 @@
       "p-absent-64-65"
     ],
     "works": [],
-    "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page."
+    "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page. Title follows the surviving printed index because the music heading is unavailable."
   },
   {
     "id": "e-065",
-    "title": "By and By",
+    "title": "By And By",
     "number": "65",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "By and By"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
       "p-absent-64-65"
     ],
     "works": [],
-    "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page."
+    "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page. Title follows the surviving printed index because the music heading is unavailable."
   },
   {
     "id": "e-066",
@@ -951,10 +1047,12 @@
   },
   {
     "id": "e-067",
-    "title": "The Rock That Is Higher Than I",
+    "title": "The Rock That is Higher Than I.",
     "number": "67",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "The Rock That Is Higher Than I"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -965,10 +1063,12 @@
   },
   {
     "id": "e-068",
-    "title": "We're Marching to Zion",
+    "title": "We’re Marching to Zion.",
     "number": "68",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "We're Marching to Zion"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -979,11 +1079,12 @@
   },
   {
     "id": "e-069",
-    "title": "Sheltered by Atoning Grace",
+    "title": "Sheltered by Atoning Grace.",
     "number": "69",
     "first_line": "",
     "alternate_titles": [
-      "Sheltering by Atoning Grace"
+      "Sheltering by Atoning Grace",
+      "Sheltered by Atoning Grace"
     ],
     "credits": [],
     "language": "en",
@@ -995,10 +1096,12 @@
   },
   {
     "id": "e-070",
-    "title": "Remember Me",
+    "title": "“REMEMBER ME.”",
     "number": "70",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "Remember Me"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -1010,10 +1113,12 @@
   },
   {
     "id": "e-071",
-    "title": "Work for Jesus",
+    "title": "Work For Jesus.",
     "number": "71",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "Work for Jesus"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -1024,10 +1129,12 @@
   },
   {
     "id": "e-072",
-    "title": "The Lord's Supper",
+    "title": "The Lord’s Supper.",
     "number": "72",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "The Lord's Supper"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -1038,10 +1145,12 @@
   },
   {
     "id": "e-073",
-    "title": "Kneel at the Cross",
+    "title": "Kneel At the Cross.",
     "number": "73",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "Kneel at the Cross"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -1052,10 +1161,12 @@
   },
   {
     "id": "e-074",
-    "title": "I Gave My Life for Thee",
+    "title": "I GAVE MY LIFE FOR THEE.",
     "number": "74",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "I Gave My Life for Thee"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -1066,10 +1177,12 @@
   },
   {
     "id": "e-075",
-    "title": "Press Along to Glory-Land",
+    "title": "Press Along to Glory-Land.",
     "number": "75",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "Press Along to Glory-Land"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -1080,10 +1193,12 @@
   },
   {
     "id": "e-076",
-    "title": "The Sweet By and By",
+    "title": "THE SWEET BY AND BY.",
     "number": "76",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "The Sweet By and By"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -1094,10 +1209,12 @@
   },
   {
     "id": "e-077",
-    "title": "Promised Land",
+    "title": "PROMISED LAND.",
     "number": "77",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "Promised Land"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -1122,10 +1239,12 @@
   },
   {
     "id": "e-079",
-    "title": "Praise the Lord",
+    "title": "Praise the Lord.",
     "number": "79",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "Praise the Lord"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -1137,11 +1256,12 @@
   },
   {
     "id": "e-080",
-    "title": "Who at My Door Is Standing?",
+    "title": "Who at My Door is Standing?",
     "number": "80",
     "first_line": "",
     "alternate_titles": [
-      "Who at My Door Is Knocking?"
+      "Who at My Door Is Knocking?",
+      "Who at My Door Is Standing?"
     ],
     "credits": [],
     "language": "en",
@@ -1153,10 +1273,12 @@
   },
   {
     "id": "e-081",
-    "title": "Glory to His Name",
+    "title": "Glory to His Name.",
     "number": "81",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "Glory to His Name"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -1167,10 +1289,12 @@
   },
   {
     "id": "e-082",
-    "title": "Olive's Brow",
+    "title": "Olive’s Brow.",
     "number": "82",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "Olive's Brow"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -1181,10 +1305,12 @@
   },
   {
     "id": "e-083",
-    "title": "Blessed Assurance",
+    "title": "Blessed Assurance.",
     "number": "83",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "Blessed Assurance"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -1195,10 +1321,12 @@
   },
   {
     "id": "e-084",
-    "title": "He Leadeth Me",
+    "title": "He Leadeth Me.",
     "number": "84",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "He Leadeth Me"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -1209,10 +1337,12 @@
   },
   {
     "id": "e-085",
-    "title": "O Save Me at the Cross",
+    "title": "O Save Me At the Cross.",
     "number": "85",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "O Save Me at the Cross"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -1223,10 +1353,12 @@
   },
   {
     "id": "e-086",
-    "title": "There Is a Fountain",
+    "title": "There Is a Fountain.",
     "number": "86",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "There Is a Fountain"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -1237,10 +1369,12 @@
   },
   {
     "id": "e-087",
-    "title": "Blessed Be the Name",
+    "title": "Blessed Be the Name.",
     "number": "87",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "Blessed Be the Name"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -1251,10 +1385,12 @@
   },
   {
     "id": "e-088",
-    "title": "Blest Be the Tie That Binds",
+    "title": "Blest Be the Tie That Binds.",
     "number": "88",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "Blest Be the Tie That Binds"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -1275,7 +1411,7 @@
       "p-absent-89-92"
     ],
     "works": [],
-    "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page."
+    "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page. Title follows the surviving printed index because the music heading is unavailable."
   },
   {
     "id": "e-090",
@@ -1289,7 +1425,7 @@
       "p-absent-89-92"
     ],
     "works": [],
-    "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page."
+    "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page. Title follows the surviving printed index because the music heading is unavailable."
   },
   {
     "id": "e-091",
@@ -1303,7 +1439,7 @@
       "p-absent-89-92"
     ],
     "works": [],
-    "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page."
+    "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page. Title follows the surviving printed index because the music heading is unavailable."
   },
   {
     "id": "e-092",
@@ -1317,14 +1453,16 @@
       "p-absent-89-92"
     ],
     "works": [],
-    "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page."
+    "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page. Title follows the surviving printed index because the music heading is unavailable."
   },
   {
     "id": "e-093",
-    "title": "God Will Take Care of You",
+    "title": "God Will Take Care of You.",
     "number": "93",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "God Will Take Care of You"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -1335,11 +1473,13 @@
   },
   {
     "id": "e-094",
-    "title": "Savior, More Than Life",
+    "title": "Savior, More Than Life.",
     "number": "94",
     "first_line": "",
     "alternate_titles": [
-      "Saviour, More Than Life"
+      "Saviour, More Than Life",
+      "Savior, More Than Life",
+      "Savior, More than Life."
     ],
     "credits": [],
     "language": "en",
@@ -1352,10 +1492,12 @@
   },
   {
     "id": "e-095",
-    "title": "Pass Me Not",
+    "title": "Pass Me Not.",
     "number": "95",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "Pass Me Not"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -1366,11 +1508,12 @@
   },
   {
     "id": "e-096",
-    "title": "I Will Follow Jesus",
+    "title": "I WILL FOLLOW JESUS.",
     "number": "96",
     "first_line": "",
     "alternate_titles": [
-      "I Will Follow"
+      "I Will Follow",
+      "I Will Follow Jesus"
     ],
     "credits": [],
     "language": "en",
@@ -1382,10 +1525,12 @@
   },
   {
     "id": "e-097",
-    "title": "I Am Coming",
+    "title": "I AM COMING.",
     "number": "97",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "I Am Coming"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -1396,10 +1541,12 @@
   },
   {
     "id": "e-098",
-    "title": "There's a Great Day Coming",
+    "title": "There’s a Great Day Coming",
     "number": "98",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "There's a Great Day Coming"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -1410,10 +1557,12 @@
   },
   {
     "id": "e-099",
-    "title": "Lord, I'm Coming Home",
+    "title": "Lord, I’m Coming Home",
     "number": "99",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "Lord, I'm Coming Home"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -1438,10 +1587,12 @@
   },
   {
     "id": "e-101",
-    "title": "Nothing but the Blood",
+    "title": "Nothing But the Blood",
     "number": "101",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "Nothing but the Blood"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -1452,10 +1603,12 @@
   },
   {
     "id": "e-102",
-    "title": "Almost Persuaded",
+    "title": "Almost Persuaded.",
     "number": "102",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "Almost Persuaded"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -1480,17 +1633,19 @@
   },
   {
     "id": "e-104",
-    "title": "Sweet Hour of Prayer",
+    "title": "Sweet Hour Of Prayer",
     "number": "104",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "Sweet Hour of Prayer"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
       "p-absent-104-107"
     ],
     "works": [],
-    "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page."
+    "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page. Title follows the surviving printed index because the music heading is unavailable."
   },
   {
     "id": "e-105",
@@ -1504,28 +1659,32 @@
       "p-absent-104-107"
     ],
     "works": [],
-    "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page."
+    "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page. Title follows the surviving printed index because the music heading is unavailable."
   },
   {
     "id": "e-106",
-    "title": "Safe in the Arms of Jesus",
+    "title": "Safe In The Arms Of Jesus",
     "number": "106",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "Safe in the Arms of Jesus"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
       "p-absent-104-107"
     ],
     "works": [],
-    "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page."
+    "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page. Title follows the surviving printed index because the music heading is unavailable."
   },
   {
     "id": "e-108",
-    "title": "Revive Us Again",
+    "title": "Revive Us Again.",
     "number": "108",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "Revive Us Again"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -1536,10 +1695,12 @@
   },
   {
     "id": "e-109",
-    "title": "Jesus Shall Reign",
+    "title": "Jesus Shall Reign.",
     "number": "109",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "Jesus Shall Reign"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -1550,10 +1711,12 @@
   },
   {
     "id": "e-110",
-    "title": "O Happy Day",
+    "title": "O Happy Day.",
     "number": "110",
     "first_line": "",
-    "alternate_titles": [],
+    "alternate_titles": [
+      "O Happy Day"
+    ],
     "credits": [],
     "language": "en",
     "pages": [
@@ -1574,6 +1737,6 @@
       "p-ec0148267a0c"
     ],
     "works": [],
-    "notes": "Exposed lower fragment in an overlapping-leaf capture. Identification follows surviving words and the preservation review; physical origin within this edition is unverified. No complete text or score is claimed."
+    "notes": "Exposed lower fragment in an overlapping-leaf capture. Identification follows surviving words and the preservation review; physical origin within this edition is unverified. No complete text or score is claimed. No title heading survives in this fragment; this supplied identification is not claimed as a literal surviving heading."
   }
 ]

@@ -1,43 +1,23 @@
 # Church and Revival Songs (1931)
 
-A preservation and restoration dataset for *Church and Revival Songs*, compiled
-by Will W. Slater, prepared for [OpenPsalm](https://openpsalm.com/). It contains
-the unchanged University of Arkansas scan and **84 ordered AVIF reading views**.
-Two views retain overlapping leaves, including the upper songs and exposed
-lower fragments. The count of 84 reading views does not imply that 84 complete
-physical leaves survive.
+This project preserves *Church and Revival Songs*, a 1931 songbook compiled by
+Will W. Slater, for [OpenPsalm](https://openpsalm.com/). It keeps the original
+University of Arkansas scan alongside **84 restored reading views**.
 
-Use [metadata/pages.json](metadata/pages.json) to read the pages in sequence.
-Each entry supplies a stable ID, description, source PDF view, dimensions and
-checksums. The [original PDF](original/M2198.S53_S58_1931.pdf) is the source
-download. The AVIF files are restored reading images at their native restored
-dimensions.
+The restoration separates scanned spreads, cleans borders, straightens curved
+staves and repairs selected tears using documented historical sources. Missing
+music and words are not invented. Some pages remain worn or incomplete, and two
+views include overlapping leaves and partial fragments; 84 views does not mean
+84 complete physical leaves survive.
 
-| Path | Contents |
-| --- | --- |
-| `original/` | Unchanged 43-view source PDF |
-| `pages/0001.avif`–`pages/0084.avif` | Ordered reading images |
-| `metadata/` | Book, page and historical repair-source records |
-| `checksums/` | SHA-256 manifest for distributed binary files |
-| `restoration/recipe.json.gz` | Recorded processing parameters and geometry |
-| `restoration/sources/` | Two historical images used for localized repairs |
-| `scripts/` | Reproduction runner and image-processing helpers |
-| `tests/` | Cleanup and geometry tests |
+- [Original scanned PDF](original/M2198.S53_S58_1931.pdf)
+- [Restored AVIF images](pages/) and [reading order](metadata/pages.json)
+- [Restoration methods and verification](RESTORATION.md)
+- [Song indexes and OpenPsalm metadata](OPENPSALM.md)
 
-The restoration separates page spreads, removes scan borders, corrects measured
-staff curvature and uses documented historical-source pixels to repair selected
-tears. Missing music or words are not invented. Remaining abrasion and the
-limits of the exposed lower fragments are described in [RESTORATION.md](RESTORATION.md).
-
-Check file integrity with `sha256sum -c checksums/SHA256SUMS`. After installing
-the dependencies described in RESTORATION.md, also verify decoded images:
-
-```bash
-python scripts/restore.py --verify
-```
-
-The original PDF SHA-256 is
-`ce9196a21548965345a318e125dc86e30c31432feeeea1a9317db617d060f669`.
+The source files, repair sources, recipe, checksums and scripts are kept here
+so the restoration can be checked and reproduced. Work stays on `main`, with
+ordinary commits instead of release branches, tags or packaged releases.
 
 We gratefully thank **Special Collections, University of Arkansas Libraries,
 Fayetteville**, and especially **Casiday Long, MLIS, Research Services Coordinator**,
@@ -57,6 +37,9 @@ The edition year is owner-confirmed; both publishers appear on the title page.
 The historical edition is public domain in the United States from January 1,
 2027. Contributor-owned restoration work, metadata, documentation and scripts
 are dedicated under CC0; see [LICENSE.md](LICENSE.md).
-The metadata supports the G1 schema work for
-[OpenPsalm 3.0.0](https://github.com/squinky86/OpenPsalm/milestone/1); its consumer
-contract is provisional, and website integration remains separate work.
+
+A short GitHub Pages introduction is planned for a separate request on
+January 1, 2027; Pages remains disabled for now. It will point readers to
+[the project story on OpenPsalm](https://openpsalm.com/blog/20270101-church-and-revival-songs),
+scheduled to become available that day. The [page brief](AGENTS.md#future-github-pages-request--january-1-2027)
+records the intended scope.

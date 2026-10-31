@@ -27,11 +27,21 @@
     ],
     "credits": [],
     "language": "en",
-    "pages": [
-      "p-9396357ed40c"
-    ],
+    "pages": [],
     "works": [],
-    "notes": "Only an exposed lower fragment survives in view 5. Number 1 and title are corroborated by the printed index; the heading is obscured in the fragment. Distinct from No. 16, I’ll Be Satisfied Then."
+    "notes": "Only an exposed lower fragment survives in the supporting overlapping-leaf capture. Number 1 and title are corroborated by the printed index; the heading is obscured in the fragment. Distinct from No. 16, I’ll Be Satisfied Then.",
+    "source_fragments": [
+      {
+        "source_id": "crs-overlapping-leaves",
+        "region": [
+          1396,
+          930,
+          2720,
+          2130
+        ],
+        "supporting_view_id": "p-9396357ed40c"
+      }
+    ]
   },
   {
     "id": "e-002",
@@ -44,11 +54,10 @@
     "credits": [],
     "language": "en",
     "pages": [
-      "p-ec0148267a0c",
       "p-63363c5efb1a"
     ],
     "works": [],
-    "notes": "The overlapping-leaf capture and separate reading view contain repeated material from this same printed appearance, not two different appearances."
+    "notes": ""
   },
   {
     "id": "e-003",
@@ -61,43 +70,51 @@
     "credits": [],
     "language": "en",
     "pages": [
-      "p-9396357ed40c",
       "p-faa10fe2578d"
     ],
     "works": [],
-    "notes": "The overlapping-leaf capture and separate reading view contain repeated material from this same printed appearance, not two different appearances."
+    "notes": ""
   },
   {
     "id": "e-004",
-    "title": "Sing To Me Of Heaven",
+    "title": "Sing to Me of Heaven.",
     "number": "4",
-    "first_line": "",
+    "first_line": "Sing to me of heaven, sing that song of peace",
     "alternate_titles": [
-      "Sing to Me of Heaven"
+      "Sing to Me of Heaven",
+      "Sing To Me Of Heaven"
     ],
-    "credits": [],
+    "credits": [
+      "Ada Powell",
+      "B. B. Beall"
+    ],
     "language": "en",
     "pages": [
-      "p-absent-4-5"
+      "p-9862147a82ee",
+      "p-3463e200ec73"
     ],
     "works": [],
-    "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page. Title follows the surviving printed index because the music heading is unavailable."
+    "notes": "Begins in reading view 6 and concludes above No. 5 in view 7. Heading, credits and opening words transcribed from the music scan."
   },
   {
     "id": "e-005",
-    "title": "Hold To The Saviour’s Hand",
+    "title": "Hold to the Saviour’s Hand.",
     "number": "5",
-    "first_line": "",
+    "first_line": "If you choose to walk in light",
     "alternate_titles": [
-      "Hold to the Saviour's Hand"
+      "Hold to the Saviour's Hand",
+      "Hold To The Saviour’s Hand"
     ],
-    "credits": [],
+    "credits": [
+      "A. T.",
+      "Austin Taylor"
+    ],
     "language": "en",
     "pages": [
-      "p-absent-4-5"
+      "p-3463e200ec73"
     ],
     "works": [],
-    "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page. Title follows the surviving printed index because the music heading is unavailable."
+    "notes": "Appears below the conclusion of No. 4 in reading view 7. Heading, printed credits and opening words transcribed from the music scan; the lyric says “Savior’s” while the heading says “Saviour’s”."
   },
   {
     "id": "e-006",
@@ -1733,10 +1750,20 @@
     "alternate_titles": [],
     "credits": [],
     "language": "en",
-    "pages": [
-      "p-ec0148267a0c"
-    ],
+    "pages": [],
     "works": [],
-    "notes": "Exposed lower fragment in an overlapping-leaf capture. Identification follows surviving words and the preservation review; physical origin within this edition is unverified. No complete text or score is claimed. No title heading survives in this fragment; this supplied identification is not claimed as a literal surviving heading."
+    "notes": "Exposed lower fragment in the supporting overlapping-leaf capture. Identification follows surviving words and the preservation review; physical origin within this edition is unverified. No complete text or score is claimed. No title heading survives in this fragment; this supplied identification is not claimed as a literal surviving heading.",
+    "source_fragments": [
+      {
+        "source_id": "crs-overlapping-leaves",
+        "region": [
+          0,
+          1135,
+          1396,
+          2240
+        ],
+        "supporting_view_id": "p-ec0148267a0c"
+      }
+    ]
   }
 ]

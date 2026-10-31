@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "status": "visual-review-complete",
-  "original_pdf_sha256": "ce9196a21548965345a318e125dc86e30c31432feeeea1a9317db617d060f669",
+  "original_pdf_sha256": "2d1f7ed47f8071acd5bbbb4ca7dbd0fd7400f8088adc3c22b2fa9caaa345f973",
   "restored_rgb_index": {
     "pages_file": "metadata/pages.json",
-    "sha256": "76751a2ae748b10972dfb4d888afc5cecd9862f6c839414e369c883b3e0440a5",
+    "sha256": "0d58b0c86b8dbebfbc63dde9664d76f884ac29c07a132e1599ebe967dae28dbd",
     "serialization": "UTF-8 compact JSON array [[id,restored_rgb_sha256],...] in pages.json order; separators comma and colon, no whitespace or trailing newline"
   },
   "scope": {
     "full_page_views": 84,
-    "native_ordinary_views": 12,
+    "native_ordinary_views": 14,
     "native_ordinary_ids": [
       "p-5380f5bcc2a2",
       "p-106820a51136",
@@ -22,26 +22,31 @@
       "p-ca739c25b57b",
       "p-ed3029abffba",
       "p-a88754765642",
-      "p-4cef13152bf1"
+      "p-4cef13152bf1",
+      "p-9862147a82ee",
+      "p-3463e200ec73"
     ],
-    "independently_reviewed_special_views": 5,
+    "independently_reviewed_special_views": 3,
     "special_ids": [
-      "p-ec0148267a0c",
-      "p-9396357ed40c",
       "p-63363c5efb1a",
       "p-faa10fe2578d",
       "p-685e4708c675"
     ],
     "checks": [
       "Page extent, headings, credits, lyrics and visible staff coverage compared with source images.",
-      "Twelve ordinary views additionally compared at native pixel scale, including gutter notation, short staves, page edges, title and index.",
+      "Fourteen ordinary views additionally compared at native pixel scale, including gutter notation, short staves, page edges, title and index.",
       "Local donor music and words compared with surviving source print and donor regions; source-only assemblies checked for unrelated-song contamination.",
-      "PDF capture 3: full upper songs, exposed lower music, torn-seam verses, handwriting and permission footer retained; independent source comparisons and 18 source-ink regression landmarks checked.",
+      "Supporting overlapping-leaf capture: full upper songs, exposed lower music, torn-seam verses, handwriting and permission footer retained in the source; 18 source-ink regression landmarks checked against retained selection recipes.",
+      "Views 6 and 7: all twenty staff bands, song headings, credits, all verses, No. 4 continuation and final bass staves compared with the supplied source; native AVIF decoding reviewed separately.",
       "All 84 RGB fingerprints match the reviewed restoration masters."
     ],
     "excludes": [
       "Exhaustive symbolic verification of every note and letter.",
       "AVIF encoding fidelity and browser behavior; assessed separately."
+    ],
+    "supporting_view_ids": [
+      "p-ec0148267a0c",
+      "p-9396357ed40c"
     ]
   },
   "local_repairs": [
@@ -91,7 +96,7 @@
     }
   ],
   "limitations": [
-    "PDF capture 3 contains overlapping torn leaves from different songs. All visible content is retained; genuinely covered or missing notes and words remain unavailable.",
+    "The supporting capture contains overlapping torn leaves from different songs. All visible content is retained there; genuinely covered or missing notes and words remain unavailable.",
     "Donor correspondence is local; the complete arrangements, engraving and lyric wording are not asserted identical.",
     "Worn donor strokes, source abrasions, faint print, handwriting and some fold marks remain visible.",
     "Measured flattening preserves sampled source pixels; it does not recover unknown three-dimensional page geometry."

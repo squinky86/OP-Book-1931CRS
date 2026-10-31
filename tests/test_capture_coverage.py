@@ -1,4 +1,4 @@
-"""Visible ink in both layers of PDF capture 3 must survive source selection.
+"""Visible ink in both layers of the supporting capture must survive selection.
 
 These landmarks were read directly from the immutable scan, independently of
 the restoration's crop or geometric controls. In particular, partial verses at
@@ -97,29 +97,23 @@ def source_selection(source, spec, recipe, page_id):
     return np.asarray(selection) > 0, np.asarray(pixels.convert('L'))
 
 
-@unittest.skipUnless(shutil.which('pdfimages'), 'Poppler pdfimages is required')
 class CaptureCoverageTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         book = json.loads((ROOT / 'metadata/book.json').read_text())
         cls.recipe = json.loads(gzip.decompress((ROOT / book['restoration']['recipe']).read_bytes()))
-        cls.temporary = tempfile.TemporaryDirectory()
-        cls.addClassCleanup(cls.temporary.cleanup)
-        prefix = Path(cls.temporary.name) / 'capture'
-        subprocess.run(['pdfimages', '-f', '3', '-l', '3', '-j',
-                        str(ROOT / book['original']['file']), str(prefix)],
-                       check=True, capture_output=True)
-        images = sorted(Path(cls.temporary.name).glob('capture-*.jpg'))
-        if len(images) != 1:
-            raise AssertionError('PDF view 3 must contain one native source image')
-        with Image.open(images[0]) as image:
+        source = next(s for s in book['supporting_sources'] if s['id'] == 'crs-overlapping-leaves')
+        path = ROOT / source['file']
+        if hashlib.sha256(path.read_bytes()).hexdigest() != source['sha256']:
+            raise AssertionError('Supporting source pixels have changed')
+        with Image.open(path) as image:
             cls.source = image.convert('RGB')
         cls.source_gray = np.asarray(cls.source.convert('L'))
 
     def test_upper_lower_and_torn_verse_ink_survives_masks_and_cleanup(self):
         for page_id, landmarks in LANDMARKS.items():
-            spec = self.recipe['pages'][page_id]
-            self.assertEqual(spec['source_id'], 'scan-0003')
+            spec = self.recipe['supporting_views'][page_id]
+            self.assertEqual(spec['source_id'], 'crs-overlapping-leaves')
             selection, cleaned = source_selection(self.source, spec, self.recipe, page_id)
             for label, (left, top, right, bottom) in landmarks.items():
                 with self.subTest(page=page_id, source_landmark=label):
@@ -129,6 +123,64 @@ class CaptureCoverageTests(unittest.TestCase):
                     self.assertTrue(retained.all(), f'{label}: crop/paper/gutter mask discards visible print')
                     self.assertTrue((cleaned[top:bottom, left:right][ink] < 200).all(),
                                     f'{label}: cleanup erases selected dark source print')
+
+
+@unittest.skipUnless(shutil.which('pdfimages'), 'Poppler pdfimages is required')
+class SongsFourAndFiveTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.book = json.loads((ROOT / 'metadata/book.json').read_text())
+        cls.pages = json.loads((ROOT / 'metadata/pages.json').read_text())
+        cls.recipe = json.loads(gzip.decompress((ROOT / cls.book['restoration']['recipe']).read_bytes()))
+        cls.temporary = tempfile.TemporaryDirectory()
+        cls.addClassCleanup(cls.temporary.cleanup)
+        prefix = Path(cls.temporary.name) / 'capture'
+        subprocess.run(['pdfimages', '-f', '4', '-l', '4', '-j',
+                        str(ROOT / cls.book['original']['file']), str(prefix)],
+                       check=True, capture_output=True)
+        images = sorted(Path(cls.temporary.name).glob('capture-*.jpg'))
+        if len(images) != 1:
+            raise AssertionError('PDF view 4 must contain one native source image')
+        # Independently bind the integrated PDF to the supplied scan stream.
+        if hashlib.sha256(images[0].read_bytes()).hexdigest() != '5c698224c0276cb10079c176ad6ea3c09855292ab23060f796d5e72f92f4264f':
+            raise AssertionError('PDF view 4 differs from the supplied native scan')
+        with Image.open(images[0]) as image:
+            cls.source = image.convert('RGB').transpose(Image.Transpose.ROTATE_270)
+
+    def test_all_ten_staves_on_each_leaf_survive_source_selection(self):
+        # Full systems in upright native-source coordinates, including the
+        # continuation above No. 5, the verse endings and the final bass staves.
+        regions = {
+            6: [(1635, 140, 2420, 375), (1625, 415, 2415, 660),
+                (1615, 700, 2410, 940), (1610, 978, 2405, 1200),
+                (1605, 1215, 2400, 1450)],
+            7: [(2470, 110, 3280, 345), (2470, 420, 3280, 690),
+                (2470, 720, 3280, 980), (2470, 1010, 3280, 1220),
+                (2470, 1245, 3280, 1460)],
+        }
+        gray = np.asarray(self.source.convert('L'))
+        for sequence, boxes in regions.items():
+            page = self.pages[sequence - 1]
+            spec = self.recipe['pages'][page['id']]
+            self.assertEqual(spec['rotate_clockwise'], 90)
+            self.assertEqual(spec['geometry']['staff_count'], 10)
+            selected, cleaned = source_selection(self.source, spec, self.recipe, page['id'])
+            for box in boxes:
+                with self.subTest(sequence=sequence, region=box):
+                    x0, y0, x1, y1 = box
+                    ink = gray[y0:y1, x0:x1] < 120
+                    self.assertGreater(int(ink.sum()), 1000)
+                    self.assertTrue(selected[y0:y1, x0:x1][ink].all())
+                    self.assertTrue((cleaned[y0:y1, x0:x1][ink] < 200).all())
+
+    def test_music_membership_includes_song_four_continuation(self):
+        entries = {e['id']: e for e in json.loads((ROOT / 'metadata/entries.json').read_text())}
+        self.assertEqual(entries['e-002']['pages'], [self.pages[3]['id']])
+        self.assertEqual(entries['e-003']['pages'], [self.pages[4]['id']])
+        self.assertEqual(entries['e-004']['pages'], [p['id'] for p in self.pages[5:7]])
+        self.assertEqual(entries['e-005']['pages'], [self.pages[6]['id']])
+        self.assertEqual(self.pages[3]['sha256'], 'a8fea18c3f2bba722fb79843b915a1e48a20219a6865e10f3e965fc2d04145e0')
+        self.assertEqual(self.pages[4]['sha256'], '56c5ecad156dc31f5130a4dd2c36b719d78b13eab078ab59f88fd52e324d278f')
 
 
 class ReviewBindingTests(unittest.TestCase):

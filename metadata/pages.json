@@ -52,47 +52,13 @@
   },
   {
     "sequence": 4,
-    "id": "p-ec0148267a0c",
-    "description": "PDF view 3, left: Wonderful Jesus (No. 2) above overlapping torn leaves and the exposed Are You Washed in the Blood fragment; all visible source content retained.",
-    "kind": "overlapping-leaves",
-    "source_pdf_pages": [
-      3
-    ],
-    "file": "pages/0004.avif",
-    "width": 1456,
-    "height": 2340,
-    "sha256": "838f22396d2db3fdd6263ec30f5a2677bbb2f8c0c7428be9de000b76cb30a9c3",
-    "restored_rgb_sha256": "8f691bfe8000580b1a921a561c8f0ba9949d440f27174c2d76e5ba419edb8321",
-    "bytes": 122664,
-    "chroma": "400",
-    "quality": 35
-  },
-  {
-    "sequence": 5,
-    "id": "p-9396357ed40c",
-    "description": "PDF view 3, right: I Will Trade the Old Cross for a Crown (No. 3) above the exposed I’ll Be Satisfied fragment; all visible source content retained.",
-    "kind": "overlapping-leaves",
-    "source_pdf_pages": [
-      3
-    ],
-    "file": "pages/0005.avif",
-    "width": 1406,
-    "height": 2173,
-    "sha256": "c5c27f733bc59e1a16dcd93cb559764204635395480f026920266d992909e64b",
-    "restored_rgb_sha256": "2d19603c1178ef787687078323d8778e79ebf6a6165eeb5a988eb1fb8aa2522a",
-    "bytes": 135045,
-    "chroma": "400",
-    "quality": 35
-  },
-  {
-    "sequence": 6,
     "id": "p-63363c5efb1a",
     "description": "Wonderful Jesus, No. 2: source fragments with documented local repairs from a matching historical printing.",
     "kind": "music",
     "source_pdf_pages": [
-      4
+      3
     ],
-    "file": "pages/0006.avif",
+    "file": "pages/0004.avif",
     "width": 1258,
     "height": 2304,
     "sha256": "a8fea18c3f2bba722fb79843b915a1e48a20219a6865e10f3e965fc2d04145e0",
@@ -102,19 +68,53 @@
     "quality": 35
   },
   {
-    "sequence": 7,
+    "sequence": 5,
     "id": "p-faa10fe2578d",
     "description": "I Will Trade the Old Cross for a Crown, No. 3: complete surviving source-side capture.",
     "kind": "music",
     "source_pdf_pages": [
-      4
+      3
     ],
-    "file": "pages/0007.avif",
+    "file": "pages/0005.avif",
     "width": 1312,
     "height": 2103,
     "sha256": "56c5ecad156dc31f5130a4dd2c36b719d78b13eab078ab59f88fd52e324d278f",
     "restored_rgb_sha256": "e8cd9ecc8e8d3ab67f67274a0faba1ff32deb69184168248e8c14ff22bd7ddd5",
     "bytes": 141094,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 6,
+    "id": "p-9862147a82ee",
+    "description": "Sing to Me of Heaven, No. 4; continued in view 7.",
+    "kind": "music",
+    "source_pdf_pages": [
+      4
+    ],
+    "file": "pages/0006.avif",
+    "width": 928,
+    "height": 1560,
+    "sha256": "28575e48d49b623acefc39245c0f9d91893f98ef4041deb97370032896537dfc",
+    "restored_rgb_sha256": "aa71e67d753dc70c543656556016d91b3027244ffbb2bc492e9a347416df1881",
+    "bytes": 90002,
+    "chroma": "400",
+    "quality": 35
+  },
+  {
+    "sequence": 7,
+    "id": "p-3463e200ec73",
+    "description": "Sing to Me of Heaven, No. 4, concluded; Hold to the Saviour’s Hand, No. 5.",
+    "kind": "music",
+    "source_pdf_pages": [
+      4
+    ],
+    "file": "pages/0007.avif",
+    "width": 941,
+    "height": 1528,
+    "sha256": "dd6e9efc84467ce2baa0645f1b21bf97466dc9dcf282b130554f9f5046c1e516",
+    "restored_rgb_sha256": "bf5307902b549c7b5278f9ac819e5d9126e2b0ff0fcb6396b24ac30e8417333d",
+    "bytes": 88287,
     "chroma": "400",
     "quality": 35
   },

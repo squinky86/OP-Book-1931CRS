@@ -4,7 +4,9 @@ We gratefully thank **Special Collections, University of Arkansas Libraries,
 Fayetteville**, for preserving this songbook and providing the scans. Special
 thanks to **Casiday Long, MLIS, Research Services Coordinator**, and the Special
 Collections staff for their generous assistance with Jonathan Hood’s request.
-The scans were delivered on October 27, 2026, under transaction **50948**.
+We deeply appreciate the care and time they devoted to making these pages
+available. The scans were delivered on October 27 and 30, 2026, under
+transaction **50948**.
 
 Library credit:
 

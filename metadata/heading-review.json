@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "reviewed_on": "2026-10-28",
+  "reviewed_on": "2026-10-30",
   "reviewer": "Codex",
-  "source_pdf_sha256": "ce9196a21548965345a318e125dc86e30c31432feeeea1a9317db617d060f669",
-  "method": "Visual heading/index recheck; no scan pixels, IDs, memberships, work mappings or rights changed.",
+  "source_pdf_sha256": "2d1f7ed47f8071acd5bbbb4ca7dbd0fd7400f8088adc3c22b2fa9caaa345f973",
+  "method": "Visual heading/index recheck. Titles follow surviving music headings where available; source-only fragment identifications and printed-index evidence remain qualified.",
   "changes": [
     {
       "entry_id": "e-watching-you",
@@ -28,12 +28,12 @@
     {
       "entry_id": "e-004",
       "before": "Sing to Me of Heaven",
-      "after": "Sing To Me Of Heaven"
+      "after": "Sing to Me of Heaven."
     },
     {
       "entry_id": "e-005",
       "before": "Hold to the Saviour's Hand",
-      "after": "Hold To The Saviour’s Hand"
+      "after": "Hold to the Saviour’s Hand."
     },
     {
       "entry_id": "e-006",

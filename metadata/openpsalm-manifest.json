@@ -2,7 +2,7 @@
   "schema_version": 1,
   "book": {
     "id": "church-and-revival-songs-1931",
-    "revision": "reader-v2",
+    "revision": "reader-2026-10-30",
     "title": "Church and Revival Songs",
     "subtitle": "A Superior Collection of Gospel Songs for Use in Sunday Schools, Church Worship and Revival Meetings",
     "creators": [
@@ -21,7 +21,7 @@
     ],
     "citation": "Slater, Will W., compiler. Church and Revival Songs. Fort Smith, Arkansas: The Slater Music Company; Wichita, Kansas: The Christian Worker Publishing Company, 1931.",
     "catalog_url": "https://onesearch.uark.edu/permalink/01UARK_INST/mf9901/alma991025444849707336",
-    "provenance": "43-capture PDF supplied October 27, 2026, under University of Arkansas Libraries transaction 50948. Original SHA-256: ce9196a21548965345a318e125dc86e30c31432feeeea1a9317db617d060f669",
+    "provenance": "University of Arkansas Libraries scans supplied October 27 and 30, 2026, under transaction 50948; 43 PDF captures in reading order. Source PDF SHA-256: 2d1f7ed47f8071acd5bbbb4ca7dbd0fd7400f8088adc3c22b2fa9caaa345f973",
     "credits": [
       "Special Collections, University of Arkansas Libraries, Fayetteville.",
       "Casiday Long, MLIS, Research Services Coordinator, and the Special Collections staff, University of Arkansas Libraries.",
@@ -30,14 +30,14 @@
       "PrimitiveBaptist.net: John R. and J. Harvey Daily’s Primitive Baptist Hymn and Tune Book (1907 preface), hymn 171, used for a documented local repair.",
       "Acknowledgment does not imply endorsement of this restoration or OpenPsalm."
     ],
-    "completeness": "84 restored scan views and 8 explicit absence markers. Nineteen numbered songs in the printed index lack surviving music scans. No. 107 is absent from both surviving music and the printed index; its identity is unverified. Two overlapping-leaf views retain incomplete fragments. Repeated captures and documented local repairs remain explicit.",
+    "completeness": "84 restored scan views and 7 explicit absence markers. Seventeen numbered songs in the printed index lack surviving music scans. No. 107 is absent from both surviving music and the printed index; its identity is unverified. Two partial fragments are retained in a supporting source capture with explicit regions. Documented local repairs remain identified.",
     "rights": {
       "reviewed": true,
       "jurisdiction": "US",
       "basis": "Owner-confirmed 1931 edition; maximum U.S. 95-year term ends December 31, 2026. Contributor-owned restoration is CC0-1.0; no worldwide public-domain claim.",
-      "evidence": "OpenPsalm issues 1 and 11: owner edition confirmation and whole-book song review, 2026-10-27; latest song Open the Portals, No. 31. Attached to the exact original PDF digest.",
+      "evidence": "OpenPsalm issues 1 and 11: owner edition confirmation and whole-book song review, 2026-10-27; latest song Open the Portals, No. 31. Songs 4 and 5 supplied October 30 from the same University copy. Source PDF digest identifies the assembled scans.",
       "revision": "rights-2026-10-27",
-      "original_sha256": "ce9196a21548965345a318e125dc86e30c31432feeeea1a9317db617d060f669",
+      "original_sha256": "2d1f7ed47f8071acd5bbbb4ca7dbd0fd7400f8088adc3c22b2fa9caaa345f973",
       "not_before": "2027-01-01T00:00:00-06:00"
     },
     "publication": {
@@ -47,7 +47,7 @@
       "reviewed_by": "Private development candidate; owner final release review required"
     },
     "original_pdf": "original-pdf",
-    "cleaned_pdf": "cleaned-pdf",
+    "cleaned_pdf": null,
     "cover_page": "p-2ae39d65869e",
     "previous_ids": []
   },
@@ -77,7 +77,7 @@
         "width": 1605,
         "height": 2329,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-2ae39d65869e-thumbnail-avif",
@@ -114,7 +114,7 @@
         "width": 1346,
         "height": 2315,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-5380f5bcc2a2-thumbnail-avif",
@@ -151,7 +151,7 @@
         "width": 1457,
         "height": 2228,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-106820a51136-thumbnail-avif",
@@ -164,89 +164,15 @@
       "notes": "Preservation reading view 3. "
     },
     {
-      "id": "p-ec0148267a0c",
-      "sequence": 4,
-      "label": null,
-      "kind": "overlapping-leaves",
-      "description": "PDF view 3, left: Wonderful Jesus (No. 2) above overlapping torn leaves and the exposed Are You Washed in the Blood fragment; all visible source content retained.",
-      "missing_reason": null,
-      "sources": [
-        {
-          "pdf_page": 3,
-          "region": [
-            0,
-            0,
-            1410,
-            2370
-          ]
-        }
-      ],
-      "master": {
-        "path": "masters/0004.png",
-        "sha256": "65e866c567e91c69b7be5898d45c7dea752714f1e25b5cf1f91df0760cb97ed1",
-        "rgb_sha256": "8f691bfe8000580b1a921a561c8f0ba9949d440f27174c2d76e5ba419edb8321",
-        "width": 1456,
-        "height": 2340,
-        "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
-      },
-      "images": [
-        "p-ec0148267a0c-thumbnail-avif",
-        "p-ec0148267a0c-thumbnail-jpg",
-        "p-ec0148267a0c-reading-avif",
-        "p-ec0148267a0c-reading-jpg",
-        "p-ec0148267a0c-native-avif",
-        "p-ec0148267a0c-native-jpg"
-      ],
-      "notes": "Preservation reading view 4. Overlapping torn leaves and exposed lower fragments; covered passages remain unavailable."
-    },
-    {
-      "id": "p-9396357ed40c",
-      "sequence": 5,
-      "label": null,
-      "kind": "overlapping-leaves",
-      "description": "PDF view 3, right: I Will Trade the Old Cross for a Crown (No. 3) above the exposed I’ll Be Satisfied fragment; all visible source content retained.",
-      "missing_reason": null,
-      "sources": [
-        {
-          "pdf_page": 3,
-          "region": [
-            1350,
-            0,
-            2777,
-            2240
-          ]
-        }
-      ],
-      "master": {
-        "path": "masters/0005.png",
-        "sha256": "bb69fdcc1df184232717e5d664e0792da59da4d1064f4b9f469464e3559da149",
-        "rgb_sha256": "2d19603c1178ef787687078323d8778e79ebf6a6165eeb5a988eb1fb8aa2522a",
-        "width": 1406,
-        "height": 2173,
-        "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
-      },
-      "images": [
-        "p-9396357ed40c-thumbnail-avif",
-        "p-9396357ed40c-thumbnail-jpg",
-        "p-9396357ed40c-reading-avif",
-        "p-9396357ed40c-reading-jpg",
-        "p-9396357ed40c-native-avif",
-        "p-9396357ed40c-native-jpg"
-      ],
-      "notes": "Preservation reading view 5. Overlapping torn leaves and exposed lower fragments; covered passages remain unavailable."
-    },
-    {
       "id": "p-63363c5efb1a",
-      "sequence": 6,
+      "sequence": 4,
       "label": null,
       "kind": "music",
       "description": "Wonderful Jesus, No. 2: source fragments with documented local repairs from a matching historical printing.",
       "missing_reason": null,
       "sources": [
         {
-          "pdf_page": 4,
+          "pdf_page": 3,
           "region": [
             150,
             25,
@@ -256,13 +182,13 @@
         }
       ],
       "master": {
-        "path": "masters/0006.png",
+        "path": "masters/0004.png",
         "sha256": "8b1b7e1a982557bbccc67c3f7e3b15acc8a108a43faa66d964624b062b8d47ea",
         "rgb_sha256": "8af7834802530b3c30c3bc7b7d2fa264f792b4f00bb0c0a54bc0b7b4a78067c8",
         "width": 1258,
         "height": 2304,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-63363c5efb1a-thumbnail-avif",
@@ -272,18 +198,18 @@
         "p-63363c5efb1a-native-avif",
         "p-63363c5efb1a-native-jpg"
       ],
-      "notes": "Preservation reading view 6. "
+      "notes": "Preservation reading view 4."
     },
     {
       "id": "p-faa10fe2578d",
-      "sequence": 7,
+      "sequence": 5,
       "label": null,
       "kind": "music",
       "description": "I Will Trade the Old Cross for a Crown, No. 3: complete surviving source-side capture.",
       "missing_reason": null,
       "sources": [
         {
-          "pdf_page": 4,
+          "pdf_page": 3,
           "region": [
             1360,
             25,
@@ -293,13 +219,13 @@
         }
       ],
       "master": {
-        "path": "masters/0007.png",
+        "path": "masters/0005.png",
         "sha256": "bafe4ec33f9e748aabbc36e046a4aaa96dcc00db81179b480238056d0e40f8f1",
         "rgb_sha256": "e8cd9ecc8e8d3ab67f67274a0faba1ff32deb69184168248e8c14ff22bd7ddd5",
         "width": 1312,
         "height": 2103,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-faa10fe2578d-thumbnail-avif",
@@ -309,23 +235,77 @@
         "p-faa10fe2578d-native-avif",
         "p-faa10fe2578d-native-jpg"
       ],
-      "notes": "Preservation reading view 7. "
+      "notes": "Preservation reading view 5."
     },
     {
-      "id": "p-absent-4-5",
-      "sequence": 8,
+      "id": "p-9862147a82ee",
       "label": null,
-      "kind": "missing-content",
-      "description": "Absent source content between printed songs 3 and 6",
-      "missing_reason": "No surviving music scan for printed song numbers 4–5. This is an absence marker, not an assertion of the number of lost physical leaves.",
-      "sources": [],
-      "master": null,
-      "images": [],
-      "notes": "The physical leaf count is unknown. This record has no image and is omitted from the cleaned PDF."
+      "kind": "music",
+      "missing_reason": null,
+      "images": [
+        "p-9862147a82ee-native-avif"
+      ],
+      "master": {
+        "sha256": "e24be74ef7ed31d55a038b7dbf2a5171070ca027b4c07eb394dc45dd8971522d",
+        "color": "sRGB 8-bit; grayscale paper cleanup",
+        "path": "masters/0006.png",
+        "rgb_sha256": "aa71e67d753dc70c543656556016d91b3027244ffbb2bc492e9a347416df1881",
+        "width": 928,
+        "height": 1560,
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
+      },
+      "sequence": 6,
+      "description": "Sing to Me of Heaven, No. 4; continued in view 7.",
+      "sources": [
+        {
+          "pdf_page": 4,
+          "region": [
+            1585,
+            25,
+            2460,
+            1485
+          ],
+          "rotate_clockwise": 90
+        }
+      ],
+      "notes": "Preservation reading view 6."
+    },
+    {
+      "id": "p-3463e200ec73",
+      "label": null,
+      "kind": "music",
+      "missing_reason": null,
+      "images": [
+        "p-3463e200ec73-native-avif"
+      ],
+      "master": {
+        "sha256": "37a0a0f797f30de1767144f88a5094d04684c3e10d051596b5493e7a4665fdcd",
+        "color": "sRGB 8-bit; grayscale paper cleanup",
+        "path": "masters/0007.png",
+        "rgb_sha256": "bf5307902b549c7b5278f9ac819e5d9126e2b0ff0fcb6396b24ac30e8417333d",
+        "width": 941,
+        "height": 1528,
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
+      },
+      "sequence": 7,
+      "description": "Sing to Me of Heaven, No. 4, concluded; Hold to the Saviour’s Hand, No. 5.",
+      "sources": [
+        {
+          "pdf_page": 4,
+          "region": [
+            2420,
+            45,
+            3320,
+            1485
+          ],
+          "rotate_clockwise": 90
+        }
+      ],
+      "notes": "Preservation reading view 7."
     },
     {
       "id": "p-90b65ff02f59",
-      "sequence": 9,
+      "sequence": 8,
       "label": null,
       "kind": "music",
       "description": "There Is Sunlight.",
@@ -348,7 +328,7 @@
         "width": 1423,
         "height": 2185,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-90b65ff02f59-thumbnail-avif",
@@ -362,7 +342,7 @@
     },
     {
       "id": "p-26d45b90b27b",
-      "sequence": 10,
+      "sequence": 9,
       "label": null,
       "kind": "music",
       "description": "I Am Thine, O Lord.",
@@ -385,7 +365,7 @@
         "width": 1428,
         "height": 2191,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-26d45b90b27b-thumbnail-avif",
@@ -399,7 +379,7 @@
     },
     {
       "id": "p-8f631e93f75d",
-      "sequence": 11,
+      "sequence": 10,
       "label": null,
       "kind": "music",
       "description": "Leaning on the Everlasting Arms.",
@@ -422,7 +402,7 @@
         "width": 1402,
         "height": 2203,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-8f631e93f75d-thumbnail-avif",
@@ -436,7 +416,7 @@
     },
     {
       "id": "p-a759da659c01",
-      "sequence": 12,
+      "sequence": 11,
       "label": null,
       "kind": "music",
       "description": "Not a Step Without Jesus.",
@@ -459,7 +439,7 @@
         "width": 1389,
         "height": 2187,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-a759da659c01-thumbnail-avif",
@@ -473,7 +453,7 @@
     },
     {
       "id": "p-745c0509a7f1",
-      "sequence": 13,
+      "sequence": 12,
       "label": null,
       "kind": "music",
       "description": "For Him, My Lord.",
@@ -496,7 +476,7 @@
         "width": 1402,
         "height": 2198,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-745c0509a7f1-thumbnail-avif",
@@ -510,7 +490,7 @@
     },
     {
       "id": "p-ea3ad947c2cc",
-      "sequence": 14,
+      "sequence": 13,
       "label": null,
       "kind": "music",
       "description": "For Him, My Lord, concluded; The Star of Hope.",
@@ -533,7 +513,7 @@
         "width": 1404,
         "height": 2195,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-ea3ad947c2cc-thumbnail-avif",
@@ -547,7 +527,7 @@
     },
     {
       "id": "p-6b816c50583f",
-      "sequence": 15,
+      "sequence": 14,
       "label": null,
       "kind": "music",
       "description": "Will Jesus Find Us Watching.",
@@ -570,7 +550,7 @@
         "width": 1396,
         "height": 2195,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-6b816c50583f-thumbnail-avif",
@@ -584,7 +564,7 @@
     },
     {
       "id": "p-199f234597a1",
-      "sequence": 16,
+      "sequence": 15,
       "label": null,
       "kind": "music",
       "description": "Bringing in the Sheaves.",
@@ -607,7 +587,7 @@
         "width": 1391,
         "height": 2208,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-199f234597a1-thumbnail-avif",
@@ -621,7 +601,7 @@
     },
     {
       "id": "p-52fac837eeaf",
-      "sequence": 17,
+      "sequence": 16,
       "label": null,
       "kind": "music",
       "description": "His Picture Is in My Heart.",
@@ -644,7 +624,7 @@
         "width": 1413,
         "height": 2200,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-52fac837eeaf-thumbnail-avif",
@@ -658,7 +638,7 @@
     },
     {
       "id": "p-5c637f9ea781",
-      "sequence": 18,
+      "sequence": 17,
       "label": null,
       "kind": "music",
       "description": "God Will Provide.",
@@ -681,7 +661,7 @@
         "width": 1397,
         "height": 2169,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-5c637f9ea781-thumbnail-avif",
@@ -695,7 +675,7 @@
     },
     {
       "id": "p-6f5aa7f22b03",
-      "sequence": 19,
+      "sequence": 18,
       "label": null,
       "kind": "music",
       "description": "I'll Be Satisfied Then.",
@@ -718,7 +698,7 @@
         "width": 1413,
         "height": 2168,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-6f5aa7f22b03-thumbnail-avif",
@@ -732,7 +712,7 @@
     },
     {
       "id": "p-a20c77085d59",
-      "sequence": 20,
+      "sequence": 19,
       "label": null,
       "kind": "music",
       "description": "The Best Friend of All.",
@@ -755,7 +735,7 @@
         "width": 1466,
         "height": 2141,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-a20c77085d59-thumbnail-avif",
@@ -769,7 +749,7 @@
     },
     {
       "id": "p-8e84213fce75",
-      "sequence": 21,
+      "sequence": 20,
       "label": null,
       "kind": "music",
       "description": "Nearer to Thee.",
@@ -792,7 +772,7 @@
         "width": 1423,
         "height": 2187,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-8e84213fce75-thumbnail-avif",
@@ -806,7 +786,7 @@
     },
     {
       "id": "p-0a07cd264f8d",
-      "sequence": 22,
+      "sequence": 21,
       "label": null,
       "kind": "music",
       "description": "Take It to Jesus.",
@@ -829,7 +809,7 @@
         "width": 1400,
         "height": 2158,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-0a07cd264f8d-thumbnail-avif",
@@ -843,7 +823,7 @@
     },
     {
       "id": "p-059a81db8cce",
-      "sequence": 23,
+      "sequence": 22,
       "label": null,
       "kind": "music",
       "description": "Looking to Thee.",
@@ -866,7 +846,7 @@
         "width": 1373,
         "height": 2193,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-059a81db8cce-thumbnail-avif",
@@ -880,7 +860,7 @@
     },
     {
       "id": "p-014480458055",
-      "sequence": 24,
+      "sequence": 23,
       "label": null,
       "kind": "music",
       "description": "I'll Follow.",
@@ -903,7 +883,7 @@
         "width": 1409,
         "height": 2171,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-014480458055-thumbnail-avif",
@@ -917,7 +897,7 @@
     },
     {
       "id": "p-13ecf82814cd",
-      "sequence": 25,
+      "sequence": 24,
       "label": null,
       "kind": "music",
       "description": "Give Jesus a Chance Today.",
@@ -940,7 +920,7 @@
         "width": 1395,
         "height": 2192,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-13ecf82814cd-thumbnail-avif",
@@ -954,7 +934,7 @@
     },
     {
       "id": "p-0ee23bd0b82c",
-      "sequence": 26,
+      "sequence": 25,
       "label": null,
       "kind": "music",
       "description": "In the Morning of Joy.",
@@ -977,7 +957,7 @@
         "width": 1413,
         "height": 2174,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-0ee23bd0b82c-thumbnail-avif",
@@ -991,7 +971,7 @@
     },
     {
       "id": "p-absent-24-25",
-      "sequence": 27,
+      "sequence": 26,
       "label": null,
       "kind": "missing-content",
       "description": "Absent source content between printed songs 23 and 26",
@@ -1003,7 +983,7 @@
     },
     {
       "id": "p-eafa21aec998",
-      "sequence": 28,
+      "sequence": 27,
       "label": null,
       "kind": "music",
       "description": "Jesus Is at Your Door!",
@@ -1026,7 +1006,7 @@
         "width": 1401,
         "height": 2192,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-eafa21aec998-thumbnail-avif",
@@ -1040,7 +1020,7 @@
     },
     {
       "id": "p-0a39330730a4",
-      "sequence": 29,
+      "sequence": 28,
       "label": null,
       "kind": "music",
       "description": "Why Not You?",
@@ -1063,7 +1043,7 @@
         "width": 1405,
         "height": 2157,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-0a39330730a4-thumbnail-avif",
@@ -1077,7 +1057,7 @@
     },
     {
       "id": "p-absent-28-29",
-      "sequence": 30,
+      "sequence": 29,
       "label": null,
       "kind": "missing-content",
       "description": "Absent source content between printed songs 27 and 30",
@@ -1089,7 +1069,7 @@
     },
     {
       "id": "p-457c90c3bf31",
-      "sequence": 31,
+      "sequence": 30,
       "label": null,
       "kind": "music",
       "description": "O Why Not To-night?",
@@ -1112,7 +1092,7 @@
         "width": 1461,
         "height": 2200,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-457c90c3bf31-thumbnail-avif",
@@ -1126,7 +1106,7 @@
     },
     {
       "id": "p-0ed98f394fb4",
-      "sequence": 32,
+      "sequence": 31,
       "label": null,
       "kind": "music",
       "description": "Open the Portals.",
@@ -1149,7 +1129,7 @@
         "width": 1432,
         "height": 2150,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-0ed98f394fb4-thumbnail-avif",
@@ -1163,7 +1143,7 @@
     },
     {
       "id": "p-10b0464ba860",
-      "sequence": 33,
+      "sequence": 32,
       "label": null,
       "kind": "music",
       "description": "Give Your Best to Jesus.",
@@ -1186,7 +1166,7 @@
         "width": 1421,
         "height": 2173,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-10b0464ba860-thumbnail-avif",
@@ -1200,7 +1180,7 @@
     },
     {
       "id": "p-f0c251c679ed",
-      "sequence": 34,
+      "sequence": 33,
       "label": null,
       "kind": "music",
       "description": "The Message of the King.",
@@ -1223,7 +1203,7 @@
         "width": 1414,
         "height": 2145,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-f0c251c679ed-thumbnail-avif",
@@ -1237,7 +1217,7 @@
     },
     {
       "id": "p-548eaa3cb02d",
-      "sequence": 35,
+      "sequence": 34,
       "label": null,
       "kind": "music",
       "description": "I Am Resolved.",
@@ -1260,7 +1240,7 @@
         "width": 1416,
         "height": 2174,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-548eaa3cb02d-thumbnail-avif",
@@ -1274,7 +1254,7 @@
     },
     {
       "id": "p-dee110eafbe4",
-      "sequence": 36,
+      "sequence": 35,
       "label": null,
       "kind": "music",
       "description": "Is Thy Heart Right with God?",
@@ -1297,7 +1277,7 @@
         "width": 1417,
         "height": 2139,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-dee110eafbe4-thumbnail-avif",
@@ -1311,7 +1291,7 @@
     },
     {
       "id": "p-8b9d398c3915",
-      "sequence": 37,
+      "sequence": 36,
       "label": null,
       "kind": "music",
       "description": "There Is No Other Way.",
@@ -1334,7 +1314,7 @@
         "width": 1451,
         "height": 2171,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-8b9d398c3915-thumbnail-avif",
@@ -1348,7 +1328,7 @@
     },
     {
       "id": "p-24393133e450",
-      "sequence": 38,
+      "sequence": 37,
       "label": null,
       "kind": "music",
       "description": "There Is No Other Way, continuation; Twill Not Be Long.",
@@ -1371,7 +1351,7 @@
         "width": 1419,
         "height": 2160,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-24393133e450-thumbnail-avif",
@@ -1385,7 +1365,7 @@
     },
     {
       "id": "p-absent-38-39",
-      "sequence": 39,
+      "sequence": 38,
       "label": null,
       "kind": "missing-content",
       "description": "Absent source content between printed songs 37 and 40",
@@ -1397,7 +1377,7 @@
     },
     {
       "id": "p-fd0d5791f13c",
-      "sequence": 40,
+      "sequence": 39,
       "label": null,
       "kind": "music",
       "description": "Throw Out the Life-Line.",
@@ -1420,7 +1400,7 @@
         "width": 1417,
         "height": 2176,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-fd0d5791f13c-thumbnail-avif",
@@ -1434,7 +1414,7 @@
     },
     {
       "id": "p-9ba80582419b",
-      "sequence": 41,
+      "sequence": 40,
       "label": null,
       "kind": "music",
       "description": "His Way with Thee.",
@@ -1457,7 +1437,7 @@
         "width": 1420,
         "height": 2184,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-9ba80582419b-thumbnail-avif",
@@ -1471,7 +1451,7 @@
     },
     {
       "id": "p-95c30a08828b",
-      "sequence": 42,
+      "sequence": 41,
       "label": null,
       "kind": "music",
       "description": "When We All Get to Heaven.",
@@ -1494,7 +1474,7 @@
         "width": 1267,
         "height": 2246,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-95c30a08828b-thumbnail-avif",
@@ -1508,7 +1488,7 @@
     },
     {
       "id": "p-3f12be8fe0c0",
-      "sequence": 43,
+      "sequence": 42,
       "label": null,
       "kind": "music",
       "description": "There's a Crown for Your Cross.",
@@ -1531,7 +1511,7 @@
         "width": 1461,
         "height": 2222,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-3f12be8fe0c0-thumbnail-avif",
@@ -1545,7 +1525,7 @@
     },
     {
       "id": "p-65b7601a9584",
-      "sequence": 44,
+      "sequence": 43,
       "label": null,
       "kind": "music",
       "description": "There's a Home for the Soul.",
@@ -1568,7 +1548,7 @@
         "width": 1418,
         "height": 2193,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-65b7601a9584-thumbnail-avif",
@@ -1582,7 +1562,7 @@
     },
     {
       "id": "p-237df902ff4e",
-      "sequence": 45,
+      "sequence": 44,
       "label": null,
       "kind": "music",
       "description": "There's a Home for the Soul, continuation; Everything to Me.",
@@ -1605,7 +1585,7 @@
         "width": 1420,
         "height": 2187,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-237df902ff4e-thumbnail-avif",
@@ -1619,7 +1599,7 @@
     },
     {
       "id": "p-eb9c75e12a4a",
-      "sequence": 46,
+      "sequence": 45,
       "label": null,
       "kind": "music",
       "description": "In That Home of the Soul.",
@@ -1642,7 +1622,7 @@
         "width": 1413,
         "height": 2181,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-eb9c75e12a4a-thumbnail-avif",
@@ -1656,7 +1636,7 @@
     },
     {
       "id": "p-ba391313f21d",
-      "sequence": 47,
+      "sequence": 46,
       "label": null,
       "kind": "music",
       "description": "Still Outside.",
@@ -1679,7 +1659,7 @@
         "width": 1435,
         "height": 2173,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-ba391313f21d-thumbnail-avif",
@@ -1693,7 +1673,7 @@
     },
     {
       "id": "p-e754a244653b",
-      "sequence": 48,
+      "sequence": 47,
       "label": null,
       "kind": "music",
       "description": "Saved and Satisfied.",
@@ -1716,7 +1696,7 @@
         "width": 1328,
         "height": 2138,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-e754a244653b-thumbnail-avif",
@@ -1730,7 +1710,7 @@
     },
     {
       "id": "p-0973d7309ebd",
-      "sequence": 49,
+      "sequence": 48,
       "label": null,
       "kind": "music",
       "description": "Wonderful Story of Love.",
@@ -1753,7 +1733,7 @@
         "width": 1435,
         "height": 2119,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-0973d7309ebd-thumbnail-avif",
@@ -1767,7 +1747,7 @@
     },
     {
       "id": "p-absent-50-51",
-      "sequence": 50,
+      "sequence": 49,
       "label": null,
       "kind": "missing-content",
       "description": "Absent source content between printed songs 49 and 52",
@@ -1779,7 +1759,7 @@
     },
     {
       "id": "p-0ed5f11a6c1d",
-      "sequence": 51,
+      "sequence": 50,
       "label": null,
       "kind": "music",
       "description": "When They Ring the Golden Bells.",
@@ -1802,7 +1782,7 @@
         "width": 1363,
         "height": 2116,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-0ed5f11a6c1d-thumbnail-avif",
@@ -1816,7 +1796,7 @@
     },
     {
       "id": "p-9ae8ca7e6f32",
-      "sequence": 52,
+      "sequence": 51,
       "label": null,
       "kind": "music",
       "description": "Jesus Stood on the Shore.",
@@ -1839,7 +1819,7 @@
         "width": 1429,
         "height": 2067,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-9ae8ca7e6f32-thumbnail-avif",
@@ -1853,7 +1833,7 @@
     },
     {
       "id": "p-93e142a7cd54",
-      "sequence": 53,
+      "sequence": 52,
       "label": null,
       "kind": "music",
       "description": "We Pass This Way but Once.",
@@ -1876,7 +1856,7 @@
         "width": 1420,
         "height": 2202,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-93e142a7cd54-thumbnail-avif",
@@ -1890,7 +1870,7 @@
     },
     {
       "id": "p-9e3b93494afb",
-      "sequence": 54,
+      "sequence": 53,
       "label": null,
       "kind": "music",
       "description": "Lily of the Valley.",
@@ -1913,7 +1893,7 @@
         "width": 1436,
         "height": 2197,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-9e3b93494afb-thumbnail-avif",
@@ -1927,7 +1907,7 @@
     },
     {
       "id": "p-0c4a832ebfcb",
-      "sequence": 55,
+      "sequence": 54,
       "label": null,
       "kind": "music",
       "description": "I'm Going to Live with Jesus.",
@@ -1950,7 +1930,7 @@
         "width": 1264,
         "height": 2274,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-0c4a832ebfcb-thumbnail-avif",
@@ -1964,7 +1944,7 @@
     },
     {
       "id": "p-668edc85a015",
-      "sequence": 56,
+      "sequence": 55,
       "label": null,
       "kind": "music",
       "description": "I've Never Loved Him Better; handwritten marking above title.",
@@ -1987,7 +1967,7 @@
         "width": 1492,
         "height": 2293,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-668edc85a015-thumbnail-avif",
@@ -2001,7 +1981,7 @@
     },
     {
       "id": "p-2b7a5a247d3b",
-      "sequence": 57,
+      "sequence": 56,
       "label": null,
       "kind": "music",
       "description": "To the Work.",
@@ -2024,7 +2004,7 @@
         "width": 1353,
         "height": 2150,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-2b7a5a247d3b-thumbnail-avif",
@@ -2038,7 +2018,7 @@
     },
     {
       "id": "p-69c4897b0f9f",
-      "sequence": 58,
+      "sequence": 57,
       "label": null,
       "kind": "music",
       "description": "Seeking for Me.",
@@ -2061,7 +2041,7 @@
         "width": 1488,
         "height": 2222,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-69c4897b0f9f-thumbnail-avif",
@@ -2075,7 +2055,7 @@
     },
     {
       "id": "p-13fc745fc47a",
-      "sequence": 59,
+      "sequence": 58,
       "label": null,
       "kind": "music",
       "description": "Standing on the Promises.",
@@ -2098,7 +2078,7 @@
         "width": 1491,
         "height": 2225,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-13fc745fc47a-thumbnail-avif",
@@ -2112,7 +2092,7 @@
     },
     {
       "id": "p-aae5a13030ae",
-      "sequence": 60,
+      "sequence": 59,
       "label": null,
       "kind": "music",
       "description": "Standing on the Promises, concluded; What a Friend We Have.",
@@ -2135,7 +2115,7 @@
         "width": 1536,
         "height": 2210,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-aae5a13030ae-thumbnail-avif",
@@ -2149,7 +2129,7 @@
     },
     {
       "id": "p-72c27ed717c6",
-      "sequence": 61,
+      "sequence": 60,
       "label": null,
       "kind": "music",
       "description": "Let Your Light Shine Out.",
@@ -2172,7 +2152,7 @@
         "width": 1473,
         "height": 2228,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-72c27ed717c6-thumbnail-avif",
@@ -2186,7 +2166,7 @@
     },
     {
       "id": "p-77ed380c8ec5",
-      "sequence": 62,
+      "sequence": 61,
       "label": null,
       "kind": "music",
       "description": "When His Body Was Broken for Me.",
@@ -2209,7 +2189,7 @@
         "width": 1533,
         "height": 2258,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-77ed380c8ec5-thumbnail-avif",
@@ -2223,7 +2203,7 @@
     },
     {
       "id": "p-absent-64-65",
-      "sequence": 63,
+      "sequence": 62,
       "label": null,
       "kind": "missing-content",
       "description": "Absent source content between printed songs 63 and 66",
@@ -2235,7 +2215,7 @@
     },
     {
       "id": "p-a53b32dd9b9c",
-      "sequence": 64,
+      "sequence": 63,
       "label": null,
       "kind": "music",
       "description": "What Shall Our Answers Be?",
@@ -2258,7 +2238,7 @@
         "width": 1361,
         "height": 2206,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-a53b32dd9b9c-thumbnail-avif",
@@ -2272,7 +2252,7 @@
     },
     {
       "id": "p-2404a27ea87d",
-      "sequence": 65,
+      "sequence": 64,
       "label": null,
       "kind": "music",
       "description": "The Rock That Is Higher Than I.",
@@ -2295,7 +2275,7 @@
         "width": 1461,
         "height": 2268,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-2404a27ea87d-thumbnail-avif",
@@ -2309,7 +2289,7 @@
     },
     {
       "id": "p-6ed69d621262",
-      "sequence": 66,
+      "sequence": 65,
       "label": null,
       "kind": "music",
       "description": "We're Marching to Zion.",
@@ -2332,7 +2312,7 @@
         "width": 1478,
         "height": 2242,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-6ed69d621262-thumbnail-avif",
@@ -2346,7 +2326,7 @@
     },
     {
       "id": "p-c9a485c48330",
-      "sequence": 67,
+      "sequence": 66,
       "label": null,
       "kind": "music",
       "description": "Sheltered by Atoning Grace.",
@@ -2369,7 +2349,7 @@
         "width": 1503,
         "height": 2254,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-c9a485c48330-thumbnail-avif",
@@ -2383,7 +2363,7 @@
     },
     {
       "id": "p-c663c0405491",
-      "sequence": 68,
+      "sequence": 67,
       "label": null,
       "kind": "music",
       "description": "Remember Me.",
@@ -2406,7 +2386,7 @@
         "width": 1476,
         "height": 2224,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-c663c0405491-thumbnail-avif",
@@ -2420,7 +2400,7 @@
     },
     {
       "id": "p-71fb9814240a",
-      "sequence": 69,
+      "sequence": 68,
       "label": null,
       "kind": "music",
       "description": "Remember Me, concluded.",
@@ -2443,7 +2423,7 @@
         "width": 1437,
         "height": 2108,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-71fb9814240a-thumbnail-avif",
@@ -2457,7 +2437,7 @@
     },
     {
       "id": "p-685e4708c675",
-      "sequence": 70,
+      "sequence": 69,
       "label": null,
       "kind": "music",
       "description": "Work for Jesus; The Lord's Supper, with documented local source repairs to the folded bass passage.",
@@ -2480,7 +2460,7 @@
         "width": 1284,
         "height": 2057,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-685e4708c675-thumbnail-avif",
@@ -2494,7 +2474,7 @@
     },
     {
       "id": "p-ca739c25b57b",
-      "sequence": 71,
+      "sequence": 70,
       "label": null,
       "kind": "music",
       "description": "Kneel at the Cross.",
@@ -2517,7 +2497,7 @@
         "width": 1309,
         "height": 2262,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-ca739c25b57b-thumbnail-avif",
@@ -2531,7 +2511,7 @@
     },
     {
       "id": "p-28be6a209775",
-      "sequence": 72,
+      "sequence": 71,
       "label": null,
       "kind": "music",
       "description": "I Gave My Life for Thee.",
@@ -2554,7 +2534,7 @@
         "width": 1402,
         "height": 2191,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-28be6a209775-thumbnail-avif",
@@ -2568,7 +2548,7 @@
     },
     {
       "id": "p-f62bbd5dc129",
-      "sequence": 73,
+      "sequence": 72,
       "label": null,
       "kind": "music",
       "description": "Press Along to Glory-Land.",
@@ -2591,7 +2571,7 @@
         "width": 1434,
         "height": 2190,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-f62bbd5dc129-thumbnail-avif",
@@ -2605,7 +2585,7 @@
     },
     {
       "id": "p-583d18bd1672",
-      "sequence": 74,
+      "sequence": 73,
       "label": null,
       "kind": "music",
       "description": "The Sweet By and By.",
@@ -2628,7 +2608,7 @@
         "width": 1443,
         "height": 2173,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-583d18bd1672-thumbnail-avif",
@@ -2642,7 +2622,7 @@
     },
     {
       "id": "p-70b4f873e509",
-      "sequence": 75,
+      "sequence": 74,
       "label": null,
       "kind": "music",
       "description": "Promised Land.",
@@ -2665,7 +2645,7 @@
         "width": 1456,
         "height": 2198,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-70b4f873e509-thumbnail-avif",
@@ -2679,7 +2659,7 @@
     },
     {
       "id": "p-f74ae3fb63aa",
-      "sequence": 76,
+      "sequence": 75,
       "label": null,
       "kind": "music",
       "description": "Why Do You Wait; Praise the Lord.",
@@ -2702,7 +2682,7 @@
         "width": 1469,
         "height": 2239,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-f74ae3fb63aa-thumbnail-avif",
@@ -2716,7 +2696,7 @@
     },
     {
       "id": "p-ed3029abffba",
-      "sequence": 77,
+      "sequence": 76,
       "label": null,
       "kind": "music",
       "description": "Praise the Lord, concluded; Who at My Door Is Standing?",
@@ -2739,7 +2719,7 @@
         "width": 1479,
         "height": 2149,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-ed3029abffba-thumbnail-avif",
@@ -2753,7 +2733,7 @@
     },
     {
       "id": "p-e9e528e2ca59",
-      "sequence": 78,
+      "sequence": 77,
       "label": null,
       "kind": "music",
       "description": "Glory to His Name; Olive's Brow.",
@@ -2776,7 +2756,7 @@
         "width": 1466,
         "height": 2243,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-e9e528e2ca59-thumbnail-avif",
@@ -2790,7 +2770,7 @@
     },
     {
       "id": "p-b8146482f6b8",
-      "sequence": 79,
+      "sequence": 78,
       "label": null,
       "kind": "music",
       "description": "Blessed Assurance; He Leadeth Me.",
@@ -2813,7 +2793,7 @@
         "width": 1449,
         "height": 2234,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-b8146482f6b8-thumbnail-avif",
@@ -2827,7 +2807,7 @@
     },
     {
       "id": "p-521079c49cd2",
-      "sequence": 80,
+      "sequence": 79,
       "label": null,
       "kind": "music",
       "description": "O Save Me at the Cross; There Is a Fountain.",
@@ -2850,7 +2830,7 @@
         "width": 1456,
         "height": 2154,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-521079c49cd2-thumbnail-avif",
@@ -2864,7 +2844,7 @@
     },
     {
       "id": "p-f67022ab3ca1",
-      "sequence": 81,
+      "sequence": 80,
       "label": null,
       "kind": "music",
       "description": "Blessed Be the Name; Blest Be the Tie That Binds.",
@@ -2887,7 +2867,7 @@
         "width": 1435,
         "height": 2159,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-f67022ab3ca1-thumbnail-avif",
@@ -2901,7 +2881,7 @@
     },
     {
       "id": "p-absent-89-92",
-      "sequence": 82,
+      "sequence": 81,
       "label": null,
       "kind": "missing-content",
       "description": "Absent source content between printed songs 88 and 93",
@@ -2913,7 +2893,7 @@
     },
     {
       "id": "p-88d8f68a04f3",
-      "sequence": 83,
+      "sequence": 82,
       "label": null,
       "kind": "music",
       "description": "God Will Take Care of You; Savior, More Than Life.",
@@ -2936,7 +2916,7 @@
         "width": 1478,
         "height": 2266,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-88d8f68a04f3-thumbnail-avif",
@@ -2950,7 +2930,7 @@
     },
     {
       "id": "p-dbfd16eeaeda",
-      "sequence": 84,
+      "sequence": 83,
       "label": null,
       "kind": "music",
       "description": "Savior, More Than Life, continuation; Pass Me Not.",
@@ -2973,7 +2953,7 @@
         "width": 1458,
         "height": 2190,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-dbfd16eeaeda-thumbnail-avif",
@@ -2987,7 +2967,7 @@
     },
     {
       "id": "p-1b665e1c7d4b",
-      "sequence": 85,
+      "sequence": 84,
       "label": null,
       "kind": "music",
       "description": "I Will Follow Jesus; I Am Coming.",
@@ -3010,7 +2990,7 @@
         "width": 1489,
         "height": 2173,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-1b665e1c7d4b-thumbnail-avif",
@@ -3024,7 +3004,7 @@
     },
     {
       "id": "p-4e3a9d48237c",
-      "sequence": 86,
+      "sequence": 85,
       "label": null,
       "kind": "music",
       "description": "There's a Great Day Coming; Lord, I'm Coming Home.",
@@ -3047,7 +3027,7 @@
         "width": 1433,
         "height": 2155,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-4e3a9d48237c-thumbnail-avif",
@@ -3061,7 +3041,7 @@
     },
     {
       "id": "p-0762fc34c7e6",
-      "sequence": 87,
+      "sequence": 86,
       "label": null,
       "kind": "music",
       "description": "Near the Cross; Nothing but the Blood.",
@@ -3084,7 +3064,7 @@
         "width": 1458,
         "height": 2115,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-0762fc34c7e6-thumbnail-avif",
@@ -3098,7 +3078,7 @@
     },
     {
       "id": "p-8a7f9d19310a",
-      "sequence": 88,
+      "sequence": 87,
       "label": null,
       "kind": "music",
       "description": "Almost Persuaded; Why Keep Jesus Waiting?",
@@ -3121,7 +3101,7 @@
         "width": 1402,
         "height": 2137,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-8a7f9d19310a-thumbnail-avif",
@@ -3135,7 +3115,7 @@
     },
     {
       "id": "p-absent-104-107",
-      "sequence": 89,
+      "sequence": 88,
       "label": null,
       "kind": "missing-content",
       "description": "Absent source content between printed songs 103 and 108",
@@ -3147,7 +3127,7 @@
     },
     {
       "id": "p-a88754765642",
-      "sequence": 90,
+      "sequence": 89,
       "label": null,
       "kind": "music",
       "description": "Revive Us Again; Jesus Shall Reign; O Happy Day.",
@@ -3170,7 +3150,7 @@
         "width": 1501,
         "height": 2156,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-a88754765642-thumbnail-avif",
@@ -3184,7 +3164,7 @@
     },
     {
       "id": "p-4cef13152bf1",
-      "sequence": 91,
+      "sequence": 90,
       "label": null,
       "kind": "index",
       "description": "Printed index; preserve handwritten markings and discoloration.",
@@ -3207,7 +3187,7 @@
         "width": 1426,
         "height": 2227,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-4cef13152bf1-thumbnail-avif",
@@ -3221,7 +3201,7 @@
     },
     {
       "id": "p-c88851ff7b1c",
-      "sequence": 92,
+      "sequence": 91,
       "label": null,
       "kind": "back-cover",
       "description": "Back cover; preserve surface wear and all markings.",
@@ -3244,7 +3224,7 @@
         "width": 1602,
         "height": 2288,
         "color": "sRGB 8-bit; source color retained",
-        "recipe": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
+        "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
       },
       "images": [
         "p-c88851ff7b1c-thumbnail-avif",
@@ -3286,11 +3266,21 @@
       ],
       "credits": [],
       "language": "en",
-      "pages": [
-        "p-9396357ed40c"
-      ],
+      "pages": [],
       "works": [],
-      "notes": "Only an exposed lower fragment survives in view 5. Number 1 and title are corroborated by the printed index; the heading is obscured in the fragment. Distinct from No. 16, I’ll Be Satisfied Then."
+      "notes": "Only an exposed lower fragment survives in the supporting overlapping-leaf capture. Number 1 and title are corroborated by the printed index; the heading is obscured in the fragment. Distinct from No. 16, I’ll Be Satisfied Then.",
+      "source_fragments": [
+        {
+          "source_id": "crs-overlapping-leaves",
+          "region": [
+            1396,
+            930,
+            2720,
+            2130
+          ],
+          "supporting_view_id": "p-9396357ed40c"
+        }
+      ]
     },
     {
       "id": "e-002",
@@ -3303,11 +3293,10 @@
       "credits": [],
       "language": "en",
       "pages": [
-        "p-ec0148267a0c",
         "p-63363c5efb1a"
       ],
       "works": [],
-      "notes": "The overlapping-leaf capture and separate reading view contain repeated material from this same printed appearance, not two different appearances."
+      "notes": ""
     },
     {
       "id": "e-003",
@@ -3320,43 +3309,51 @@
       "credits": [],
       "language": "en",
       "pages": [
-        "p-9396357ed40c",
         "p-faa10fe2578d"
       ],
       "works": [],
-      "notes": "The overlapping-leaf capture and separate reading view contain repeated material from this same printed appearance, not two different appearances."
+      "notes": ""
     },
     {
       "id": "e-004",
-      "title": "Sing To Me Of Heaven",
+      "title": "Sing to Me of Heaven.",
       "number": "4",
-      "first_line": "",
+      "first_line": "Sing to me of heaven, sing that song of peace",
       "alternate_titles": [
-        "Sing to Me of Heaven"
+        "Sing to Me of Heaven",
+        "Sing To Me Of Heaven"
       ],
-      "credits": [],
+      "credits": [
+        "Ada Powell",
+        "B. B. Beall"
+      ],
       "language": "en",
       "pages": [
-        "p-absent-4-5"
+        "p-9862147a82ee",
+        "p-3463e200ec73"
       ],
       "works": [],
-      "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page. Title follows the surviving printed index because the music heading is unavailable."
+      "notes": "Begins in reading view 6 and concludes above No. 5 in view 7. Heading, credits and opening words transcribed from the music scan."
     },
     {
       "id": "e-005",
-      "title": "Hold To The Saviour’s Hand",
+      "title": "Hold to the Saviour’s Hand.",
       "number": "5",
-      "first_line": "",
+      "first_line": "If you choose to walk in light",
       "alternate_titles": [
-        "Hold to the Saviour's Hand"
+        "Hold to the Saviour's Hand",
+        "Hold To The Saviour’s Hand"
       ],
-      "credits": [],
+      "credits": [
+        "A. T.",
+        "Austin Taylor"
+      ],
       "language": "en",
       "pages": [
-        "p-absent-4-5"
+        "p-3463e200ec73"
       ],
       "works": [],
-      "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page. Title follows the surviving printed index because the music heading is unavailable."
+      "notes": "Appears below the conclusion of No. 4 in reading view 7. Heading, printed credits and opening words transcribed from the music scan; the lyric says “Savior’s” while the heading says “Saviour’s”."
     },
     {
       "id": "e-006",
@@ -4992,11 +4989,21 @@
       "alternate_titles": [],
       "credits": [],
       "language": "en",
-      "pages": [
-        "p-ec0148267a0c"
-      ],
+      "pages": [],
       "works": [],
-      "notes": "Exposed lower fragment in an overlapping-leaf capture. Identification follows surviving words and the preservation review; physical origin within this edition is unverified. No complete text or score is claimed. No title heading survives in this fragment; this supplied identification is not claimed as a literal surviving heading."
+      "notes": "Exposed lower fragment in the supporting overlapping-leaf capture. Identification follows surviving words and the preservation review; physical origin within this edition is unverified. No complete text or score is claimed. No title heading survives in this fragment; this supplied identification is not claimed as a literal surviving heading.",
+      "source_fragments": [
+        {
+          "source_id": "crs-overlapping-leaves",
+          "region": [
+            0,
+            1135,
+            1396,
+            2240
+          ],
+          "supporting_view_id": "p-ec0148267a0c"
+        }
+      ]
     }
   ],
   "assets": [
@@ -5005,24 +5012,12 @@
       "role": "original_pdf",
       "path": "original.pdf",
       "media_type": "application/pdf",
-      "bytes": 32157562,
-      "sha256": "ce9196a21548965345a318e125dc86e30c31432feeeea1a9317db617d060f669",
+      "bytes": 32029570,
+      "sha256": "2d1f7ed47f8071acd5bbbb4ca7dbd0fd7400f8088adc3c22b2fa9caaa345f973",
       "width": null,
       "height": null,
-      "source_sha256": "ce9196a21548965345a318e125dc86e30c31432feeeea1a9317db617d060f669",
-      "recipe": "byte-preserved-original"
-    },
-    {
-      "id": "cleaned-pdf",
-      "role": "cleaned_pdf",
-      "path": "cleaned.pdf",
-      "media_type": "application/pdf",
-      "bytes": 147204614,
-      "sha256": "efac4a7851155f8bbbf52bf4b4a30d01f337ad2ebb054961e00a83360c839426",
-      "width": null,
-      "height": null,
-      "source_sha256": "76751a2ae748b10972dfb4d888afc5cecd9862f6c839414e369c883b3e0440a5",
-      "recipe": "crs-reader-v1-ordered-master-rgb-set"
+      "source_sha256": "2d1f7ed47f8071acd5bbbb4ca7dbd0fd7400f8088adc3c22b2fa9caaa345f973",
+      "recipe": "native-jpeg-stream-preserving-assembly"
     },
     {
       "id": "p-2ae39d65869e-thumbnail-avif",
@@ -5238,150 +5233,6 @@
       "width": 1457,
       "height": 2228,
       "source_sha256": "5b24559664f5429f2a372debacef16ac4427bfe95594d33d41ca904658c98133",
-      "recipe": "crs-reader-v1"
-    },
-    {
-      "id": "p-ec0148267a0c-thumbnail-avif",
-      "role": "thumbnail",
-      "path": "images/p-ec0148267a0c-thumbnail-avif.avif",
-      "media_type": "image/avif",
-      "bytes": 16983,
-      "sha256": "bd64dc19f2effa4e96656a7a5d202eb7946cf6280391f24626f36c8df9ae3fea",
-      "width": 240,
-      "height": 386,
-      "source_sha256": "8f691bfe8000580b1a921a561c8f0ba9949d440f27174c2d76e5ba419edb8321",
-      "recipe": "crs-reader-v1"
-    },
-    {
-      "id": "p-ec0148267a0c-thumbnail-jpg",
-      "role": "thumbnail",
-      "path": "images/p-ec0148267a0c-thumbnail-jpg.jpg",
-      "media_type": "image/jpeg",
-      "bytes": 50260,
-      "sha256": "c428906de36a2b79bba538a68f8b187599749d3f09a0cc49b699510d5aebeaba",
-      "width": 240,
-      "height": 386,
-      "source_sha256": "8f691bfe8000580b1a921a561c8f0ba9949d440f27174c2d76e5ba419edb8321",
-      "recipe": "crs-reader-v1"
-    },
-    {
-      "id": "p-ec0148267a0c-reading-avif",
-      "role": "reading",
-      "path": "images/p-ec0148267a0c-reading-avif.avif",
-      "media_type": "image/avif",
-      "bytes": 168895,
-      "sha256": "803bc376242ba5a141e8369d4c3d1f121a753fada98ae07331007b996a13da93",
-      "width": 1280,
-      "height": 2057,
-      "source_sha256": "8f691bfe8000580b1a921a561c8f0ba9949d440f27174c2d76e5ba419edb8321",
-      "recipe": "crs-reader-v1"
-    },
-    {
-      "id": "p-ec0148267a0c-reading-jpg",
-      "role": "reading",
-      "path": "images/p-ec0148267a0c-reading-jpg.jpg",
-      "media_type": "image/jpeg",
-      "bytes": 723736,
-      "sha256": "c1a43006caef44e39a2a4e0e5d8f6ef58e7e7cd8cd14fc3739feeda0cfa343be",
-      "width": 1280,
-      "height": 2057,
-      "source_sha256": "8f691bfe8000580b1a921a561c8f0ba9949d440f27174c2d76e5ba419edb8321",
-      "recipe": "crs-reader-v1"
-    },
-    {
-      "id": "p-ec0148267a0c-native-avif",
-      "role": "native",
-      "path": "images/p-ec0148267a0c-native-avif.avif",
-      "media_type": "image/avif",
-      "bytes": 122664,
-      "sha256": "838f22396d2db3fdd6263ec30f5a2677bbb2f8c0c7428be9de000b76cb30a9c3",
-      "width": 1456,
-      "height": 2340,
-      "source_sha256": "8f691bfe8000580b1a921a561c8f0ba9949d440f27174c2d76e5ba419edb8321",
-      "recipe": "preservation-native-f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
-    },
-    {
-      "id": "p-ec0148267a0c-native-jpg",
-      "role": "native",
-      "path": "images/p-ec0148267a0c-native-jpg.jpg",
-      "media_type": "image/jpeg",
-      "bytes": 863210,
-      "sha256": "a078787c6369eaa6f36f34717b2efa7d8be5ec95838e961941bcb42ccef7af0c",
-      "width": 1456,
-      "height": 2340,
-      "source_sha256": "8f691bfe8000580b1a921a561c8f0ba9949d440f27174c2d76e5ba419edb8321",
-      "recipe": "crs-reader-v1"
-    },
-    {
-      "id": "p-9396357ed40c-thumbnail-avif",
-      "role": "thumbnail",
-      "path": "images/p-9396357ed40c-thumbnail-avif.avif",
-      "media_type": "image/avif",
-      "bytes": 19016,
-      "sha256": "6c84290b988e355b3d5ec5fc706ec96ea09c40f68601d184a162844e7f56b7fd",
-      "width": 240,
-      "height": 371,
-      "source_sha256": "2d19603c1178ef787687078323d8778e79ebf6a6165eeb5a988eb1fb8aa2522a",
-      "recipe": "crs-reader-v1"
-    },
-    {
-      "id": "p-9396357ed40c-thumbnail-jpg",
-      "role": "thumbnail",
-      "path": "images/p-9396357ed40c-thumbnail-jpg.jpg",
-      "media_type": "image/jpeg",
-      "bytes": 51061,
-      "sha256": "b80c9ef512d6b7804ac8b868c21f1eb4965b9f7542ae6cb1763da9d77931728a",
-      "width": 240,
-      "height": 371,
-      "source_sha256": "2d19603c1178ef787687078323d8778e79ebf6a6165eeb5a988eb1fb8aa2522a",
-      "recipe": "crs-reader-v1"
-    },
-    {
-      "id": "p-9396357ed40c-reading-avif",
-      "role": "reading",
-      "path": "images/p-9396357ed40c-reading-avif.avif",
-      "media_type": "image/avif",
-      "bytes": 189393,
-      "sha256": "0c9dcd5d4d856f93b9d2da1a5a605dd622201111425eceaf27f4d73d5ee9e2bc",
-      "width": 1280,
-      "height": 1978,
-      "source_sha256": "2d19603c1178ef787687078323d8778e79ebf6a6165eeb5a988eb1fb8aa2522a",
-      "recipe": "crs-reader-v1"
-    },
-    {
-      "id": "p-9396357ed40c-reading-jpg",
-      "role": "reading",
-      "path": "images/p-9396357ed40c-reading-jpg.jpg",
-      "media_type": "image/jpeg",
-      "bytes": 744582,
-      "sha256": "3a6a83ac0286db8d0d2510fc90ac562d2a6109031e99d96205f58f15fcb43405",
-      "width": 1280,
-      "height": 1978,
-      "source_sha256": "2d19603c1178ef787687078323d8778e79ebf6a6165eeb5a988eb1fb8aa2522a",
-      "recipe": "crs-reader-v1"
-    },
-    {
-      "id": "p-9396357ed40c-native-avif",
-      "role": "native",
-      "path": "images/p-9396357ed40c-native-avif.avif",
-      "media_type": "image/avif",
-      "bytes": 135045,
-      "sha256": "c5c27f733bc59e1a16dcd93cb559764204635395480f026920266d992909e64b",
-      "width": 1406,
-      "height": 2173,
-      "source_sha256": "2d19603c1178ef787687078323d8778e79ebf6a6165eeb5a988eb1fb8aa2522a",
-      "recipe": "preservation-native-f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f"
-    },
-    {
-      "id": "p-9396357ed40c-native-jpg",
-      "role": "native",
-      "path": "images/p-9396357ed40c-native-jpg.jpg",
-      "media_type": "image/jpeg",
-      "bytes": 838491,
-      "sha256": "970cd753768a556ff86c2cf28d7d5bf90e93261f9b91306737c35a0792fac5c4",
-      "width": 1406,
-      "height": 2173,
-      "source_sha256": "2d19603c1178ef787687078323d8778e79ebf6a6165eeb5a988eb1fb8aa2522a",
       "recipe": "crs-reader-v1"
     },
     {
@@ -11071,6 +10922,42 @@
       "height": 2288,
       "source_sha256": "4de5011beb0f1a1b587b8b67b6c488a59b89b03b4de6e143ae2744cbb9ee03d6",
       "recipe": "crs-reader-v1"
+    },
+    {
+      "id": "p-9862147a82ee-native-avif",
+      "role": "native",
+      "path": "pages/0006.avif",
+      "media_type": "image/avif",
+      "bytes": 90002,
+      "sha256": "28575e48d49b623acefc39245c0f9d91893f98ef4041deb97370032896537dfc",
+      "width": 928,
+      "height": 1560,
+      "source_sha256": "aa71e67d753dc70c543656556016d91b3027244ffbb2bc492e9a347416df1881",
+      "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
+    },
+    {
+      "id": "p-3463e200ec73-native-avif",
+      "role": "native",
+      "path": "pages/0007.avif",
+      "media_type": "image/avif",
+      "bytes": 88287,
+      "sha256": "dd6e9efc84467ce2baa0645f1b21bf97466dc9dcf282b130554f9f5046c1e516",
+      "width": 941,
+      "height": 1528,
+      "source_sha256": "bf5307902b549c7b5278f9ac819e5d9126e2b0ff0fcb6396b24ac30e8417333d",
+      "recipe": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2"
+    },
+    {
+      "id": "crs-overlapping-leaves",
+      "role": "supporting_source",
+      "path": "restoration/sources/crs-overlapping-leaves.jpg",
+      "media_type": "image/jpeg",
+      "bytes": 914700,
+      "sha256": "5b468019d066efa08004cb5245b81232cbe59e8322845095a56c2ddbb4b34fb0",
+      "width": 2777,
+      "height": 3064,
+      "source_sha256": "5b468019d066efa08004cb5245b81232cbe59e8322845095a56c2ddbb4b34fb0",
+      "recipe": "native-jpeg-stream"
     }
   ]
 }

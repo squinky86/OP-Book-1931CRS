@@ -19,11 +19,12 @@
   "language": "en",
   "original": {
     "file": "original/M2198.S53_S58_1931.pdf",
-    "sha256": "ce9196a21548965345a318e125dc86e30c31432feeeea1a9317db617d060f669",
-    "bytes": 32157562,
+    "sha256": "2d1f7ed47f8071acd5bbbb4ca7dbd0fd7400f8088adc3c22b2fa9caaa345f973",
+    "bytes": 32029570,
     "pdf_views": 43,
     "received_on": "2026-10-27",
-    "transaction_number": "50948"
+    "transaction_number": "50948",
+    "additional_scan_received_on": "2026-10-30"
   },
   "source": {
     "institution": "University of Arkansas Libraries, Special Collections",
@@ -54,17 +55,18 @@
   },
   "restoration": {
     "recipe": "restoration/recipe.json.gz",
-    "recipe_sha256": "f64046960301ed7f286aff3f90d391b0e87806a4b0c641607b8b8c4a23a35a1f",
+    "recipe_sha256": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2",
     "reading_views": 84,
     "method": "Source-pixel cleanup, measured staff rectification, and documented local historical-source repairs. No generated notation or lyrics.",
-    "validation": "All-page source/contact review, native checks on twelve difficult ordinary pages, independent local donor checks, and reproducible RGB fingerprints.",
+    "validation": "All-page source/contact review, native checks on fourteen ordinary pages, local donor checks, and reproducible RGB fingerprints.",
     "environment": {
       "python": "3.14.4",
       "architecture": "x86_64",
       "dependencies": "requirements.txt",
       "resampling": "OpenCV cubic; one composed geometric sampling for ordinary music pages"
     },
-    "views_with_overlapping_leaves": 2
+    "views_with_overlapping_leaves": 0,
+    "supporting_views_with_overlapping_leaves": 2
   },
   "encoding": {
     "codec": "AV1 in AVIF",
@@ -84,5 +86,26 @@
     "size": "native restored dimensions",
     "imagemagick": "7.1.2-18",
     "libheif": "1.21.2"
-  }
+  },
+  "supporting_sources": [
+    {
+      "id": "crs-overlapping-leaves",
+      "file": "restoration/sources/crs-overlapping-leaves.jpg",
+      "sha256": "5b468019d066efa08004cb5245b81232cbe59e8322845095a56c2ddbb4b34fb0",
+      "bytes": 914700,
+      "width": 2777,
+      "height": 3064,
+      "description": "Native scan of overlapping leaves, retaining the exposed Are You Washed in the Blood and I’ll Be Satisfied fragments.",
+      "credit": "Special Collections, University of Arkansas Libraries, Fayetteville."
+    },
+    {
+      "id": "crs-songs-4-5",
+      "file": "restoration/sources/M2198.S53_S58_1931_Page4-5.pdf",
+      "sha256": "02bda4d755c8232bcea83c3151c8e746d40f86f81e3744c48a4120013898bfa8",
+      "bytes": 795092,
+      "received_on": "2026-10-30",
+      "description": "University scan of songs 4 and 5; its native JPEG is embedded in PDF view 4.",
+      "credit": "Special Collections, University of Arkansas Libraries, Fayetteville."
+    }
+  ]
 }

@@ -1,11 +1,5 @@
 [
   {
-    "id": "p-absent-4-5",
-    "after_page_id": "p-faa10fe2578d",
-    "description": "Absent source content between printed songs 3 and 6",
-    "missing_reason": "No surviving music scan for printed song numbers 4–5. This is an absence marker, not an assertion of the number of lost physical leaves."
-  },
-  {
     "id": "p-absent-24-25",
     "after_page_id": "p-0ee23bd0b82c",
     "description": "Absent source content between printed songs 23 and 26",

@@ -52,6 +52,8 @@ def load(root):
             and {p['id'] for p in pages} == set(recipe['pages']), 'Duplicate or mismatched page identity')
     original = book['original']
     checked(root, original['file'], original['sha256'])
+    for source in book.get('supporting_sources', []):
+        checked(root, source['file'], source['sha256'])
     for donor in json.loads((root / 'metadata/donors.json').read_text()):
         if 'file' in donor:
             checked(root, donor['file'], donor['source_sha256'])
@@ -98,7 +100,14 @@ def restore(root, page, recipe):
     spec = recipe['pages'][page['id']]
     source = root / '.build/extracted' / (spec['source_id'] + '.jpg')
     with Image.open(source) as image:
-        crop = image.convert('RGB').crop(spec['crop'])
+        image = image.convert('RGB')
+        rotation = spec.get('rotate_clockwise', 0)
+        require(rotation in (0, 90, 180, 270), 'Expected a quarter-turn source rotation')
+        if rotation:
+            image = image.transpose({90: Image.Transpose.ROTATE_270,
+                                     180: Image.Transpose.ROTATE_180,
+                                     270: Image.Transpose.ROTATE_90}[rotation])
+        crop = image.crop(spec['crop'])
     if spec['method'] == 'fragment':
         result, _ = repair_page(root, page['id'], recipe['fragment_plan'])
     elif spec['method'] == 'cover':

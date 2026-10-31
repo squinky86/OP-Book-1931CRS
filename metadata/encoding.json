@@ -50,7 +50,7 @@
   },
   "verification": {
     "files": 84,
-    "bytes": 9715690,
+    "bytes": 9636270,
     "checks": [
       "All source/restoration lineage and recorded donor-region approvals verified",
       "All final file digests and dimensions verified",
@@ -108,78 +108,8 @@
       },
       {
         "sequence": 4,
-        "page_id": "p-ec0148267a0c",
-        "file": "pages/0004.avif",
-        "sha256": "838f22396d2db3fdd6263ec30f5a2677bbb2f8c0c7428be9de000b76cb30a9c3",
-        "native_regions": [
-          [
-            15,
-            50,
-            1425,
-            550
-          ],
-          [
-            180,
-            960,
-            1420,
-            1450
-          ],
-          [
-            220,
-            1850,
-            1425,
-            2260
-          ],
-          [
-            225,
-            550,
-            1415,
-            985
-          ]
-        ],
-        "reviewed_features": "Upper titles, credits and both music systems; torn-seam text and notes; lower notation and permission footer.",
-        "result": "No added musical or textual ambiguity observed in the compared regions.",
-        "independent_review": "Separate-agent native-scale comparison against final restored PNGs; source tears and abrasion remain."
-      },
-      {
-        "sequence": 5,
-        "page_id": "p-9396357ed40c",
-        "file": "pages/0005.avif",
-        "sha256": "c5c27f733bc59e1a16dcd93cb559764204635395480f026920266d992909e64b",
-        "native_regions": [
-          [
-            20,
-            50,
-            1270,
-            545
-          ],
-          [
-            25,
-            790,
-            1260,
-            1220
-          ],
-          [
-            55,
-            1690,
-            1320,
-            2130
-          ],
-          [
-            20,
-            540,
-            1245,
-            955
-          ]
-        ],
-        "reviewed_features": "Upper titles, credits and both music systems; torn-seam text and notes; lower notation and abraded ending.",
-        "result": "No added musical or textual ambiguity observed in the compared regions.",
-        "independent_review": "Separate-agent native-scale comparison against final restored PNGs; source tears and abrasion remain."
-      },
-      {
-        "sequence": 6,
         "page_id": "p-63363c5efb1a",
-        "file": "pages/0006.avif",
+        "file": "pages/0004.avif",
         "sha256": "a8fea18c3f2bba722fb79843b915a1e48a20219a6865e10f3e965fc2d04145e0",
         "native_regions": [
           [
@@ -196,6 +126,56 @@
           ]
         ],
         "reviewed_features": "Donor-repaired closing music systems, sharps, slurs and lyric word divisions.",
+        "result": "No added musical or textual ambiguity observed in the compared regions."
+      },
+      {
+        "sequence": 6,
+        "page_id": "p-9862147a82ee",
+        "file": "pages/0006.avif",
+        "sha256": "28575e48d49b623acefc39245c0f9d91893f98ef4041deb97370032896537dfc",
+        "native_regions": [
+          [
+            65,
+            75,
+            905,
+            420
+          ],
+          [
+            35,
+            1250,
+            885,
+            1500
+          ]
+        ],
+        "reviewed_features": "Title and credits, three verses, shape notes, rests, accidentals and final bass staff.",
+        "result": "No added musical or textual ambiguity observed in the compared regions."
+      },
+      {
+        "sequence": 7,
+        "page_id": "p-3463e200ec73",
+        "file": "pages/0007.avif",
+        "sha256": "dd6e9efc84467ce2baa0645f1b21bf97466dc9dcf282b130554f9f5046c1e516",
+        "native_regions": [
+          [
+            45,
+            70,
+            890,
+            350
+          ],
+          [
+            45,
+            370,
+            890,
+            720
+          ],
+          [
+            45,
+            1260,
+            890,
+            1490
+          ]
+        ],
+        "reviewed_features": "No. 4 conclusion, No. 5 heading and five verses, chorus, accidentals and final bass staff.",
         "result": "No added musical or textual ambiguity observed in the compared regions."
       },
       {

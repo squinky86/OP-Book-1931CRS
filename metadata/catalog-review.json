@@ -1,0 +1,1377 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-11-04",
+  "reviewer": "Codex",
+  "corpus": {
+    "repository": "squinky86/OP-songs",
+    "commit": "3c44982d7dca114e4bf5aa7b8413e57f4804a094",
+    "plain_base_songs": 760,
+    "encrypted_base_songs": 2,
+    "revision_check": "GitHub main commit read through GitHub connector and matched local HEAD; tracked files only, excluding 17 untracked local song directories."
+  },
+  "prior_links": {
+    "repository": "squinky86/OpenPsalm",
+    "commit": "83d4c92dfdab595c569d25e3514fa5fde0939eee",
+    "file": "books/registry.json",
+    "sha256": "39ca610ed24ad1b4115733cac6f6b44b93a293f26758130d102870c16fbbb694"
+  },
+  "method": "Reconcile prior reviewed registry links; inspect current tracked TOML titles, subtitles, credits and lyrics. Visually compare added matches against book headings/credits/incipits; inspect all eight new music scans. Reject title collisions. Active links identify catalog works, not identical editions or publicly deployed song-page availability.",
+  "counts": {
+    "reviewed": 96,
+    "fragment": 2,
+    "needs-indexing": 2,
+    "index-only": 8,
+    "encrypted-pending": 2,
+    "unverified": 1
+  },
+  "entries": [
+    {
+      "entry_id": "e-watching-you",
+      "status": "reviewed",
+      "work_id": 753,
+      "evidence": [
+        "Music heading and printed credits visually compared with corpus: J. M. Henson."
+      ],
+      "corpus_path": "753/song.toml",
+      "corpus_sha256": "d82d900dcb31f33d189f01545ef5c944f20cba568a12f2f4dd1053f92d2e437e",
+      "corpus_title": "Watching You",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/753/song.toml"
+    },
+    {
+      "entry_id": "e-001",
+      "status": "fragment",
+      "work_id": 648,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus.",
+        "Book appearance is a partial source fragment; no claim of a complete score."
+      ],
+      "corpus_path": "648/song.toml",
+      "corpus_sha256": "8bee38cd9cc5046093a22f402e7eedcc21c8d7707b0fb57186c5beb8441031b1",
+      "corpus_title": "I’ll Be Satisfied",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/648/song.toml"
+    },
+    {
+      "entry_id": "e-002",
+      "status": "reviewed",
+      "work_id": 2044,
+      "evidence": [
+        "Music heading and printed credits visually compared with corpus: James Rowe; J. P. Denton.",
+        "The Rowe/Denton work; OP-songs 221 is the different Russell/Sellers song."
+      ],
+      "corpus_path": "2044/song.toml",
+      "corpus_sha256": "7e53e7fb511d399448c271c7064d9950fc794e458ec999aeee93bfedff7a1a3e",
+      "corpus_title": "Wonderful Jesus",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/2044/song.toml"
+    },
+    {
+      "entry_id": "e-003",
+      "status": "reviewed",
+      "work_id": 2045,
+      "evidence": [
+        "Music heading and printed credits visually compared with corpus: Rev. Johnson Oatman, Jr.; J. M. Henson."
+      ],
+      "corpus_path": "2045/song.toml",
+      "corpus_sha256": "c691398ad2a3440ed83bc97f87c33516cc737f907cddee5d8ca6ecae1afb3a6c",
+      "corpus_title": "I Will Trade the Old Cross for a Crown",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/2045/song.toml"
+    },
+    {
+      "entry_id": "e-004",
+      "status": "reviewed",
+      "work_id": 2046,
+      "evidence": [
+        "Music heading and printed credits visually compared with corpus: Ada Powell; B. B. Beall."
+      ],
+      "corpus_path": "2046/song.toml",
+      "corpus_sha256": "0bf4793131748b2db58b86882eb5a15fd34f0c7a35b6f2bb1fa67bfa248abe8b",
+      "corpus_title": "Sing to Me of Heaven",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/2046/song.toml"
+    },
+    {
+      "entry_id": "e-005",
+      "status": "reviewed",
+      "work_id": 1210,
+      "evidence": [
+        "Music heading and printed credits visually compared with corpus: A. T.; Austin Taylor."
+      ],
+      "corpus_path": "1210/song.toml",
+      "corpus_sha256": "c43223c59bd4e4352cb0e1e924f34be6aef1e54e95bc6ecb545771c5e7adaf0d",
+      "corpus_title": "Hold to the Saviour’s Hand",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/1210/song.toml"
+    },
+    {
+      "entry_id": "e-006",
+      "status": "reviewed",
+      "work_id": 581,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus."
+      ],
+      "corpus_path": "581/song.toml",
+      "corpus_sha256": "f8cf79dcfff47aa2cdfdd12ad82f723e539fc9639829eedfb16273f9076f356d",
+      "corpus_title": "There Is Sunlight",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/581/song.toml"
+    },
+    {
+      "entry_id": "e-007",
+      "status": "reviewed",
+      "work_id": 385,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus."
+      ],
+      "corpus_path": "385/song.toml",
+      "corpus_sha256": "56badbb84cfba029786ee40fe8510708c5608a33a77ae42ba20fb8a1ee32db70",
+      "corpus_title": "I Am Thine, O Lord",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/385/song.toml"
+    },
+    {
+      "entry_id": "e-008",
+      "status": "reviewed",
+      "work_id": 1445,
+      "evidence": [
+        "Music heading and printed credits visually compared with corpus: Rev. E. A. Hoffman; A. J. Showalter."
+      ],
+      "corpus_path": "1445/song.toml",
+      "corpus_sha256": "8afb31730b034a70cbb38ddfe1c4fac36f6c05ba08ca4036ac87b17da57fd7fc",
+      "corpus_title": "Leaning on the Everlasting Arms",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/1445/song.toml"
+    },
+    {
+      "entry_id": "e-009",
+      "status": "reviewed",
+      "work_id": 507,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus."
+      ],
+      "corpus_path": "507/song.toml",
+      "corpus_sha256": "21e1824450f24346ce63ed12c8956d7d2f080cd7c6d49857190552a9caf66a8a",
+      "corpus_title": "Not a Step Without Jesus",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/507/song.toml"
+    },
+    {
+      "entry_id": "e-010",
+      "status": "reviewed",
+      "work_id": 2047,
+      "evidence": [
+        "Music heading and printed credits visually compared with corpus: F. L. Eiland; J. W. Gaines."
+      ],
+      "corpus_path": "2047/song.toml",
+      "corpus_sha256": "90f9de4c85b4caba8c4876503b6d65f9ac30be171d532afe7502d6b794533e26",
+      "corpus_title": "For Him, My Lord",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/2047/song.toml"
+    },
+    {
+      "entry_id": "e-011",
+      "status": "reviewed",
+      "work_id": 2048,
+      "evidence": [
+        "Music heading and printed credits visually compared with corpus: Mrs. R. D. George; Mavin T. Baird."
+      ],
+      "corpus_path": "2048/song.toml",
+      "corpus_sha256": "fdb1b4c488050aab135a14133ca3cde269e47afffaeb940e074a37f1d757678e",
+      "corpus_title": "The Star of Hope",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/2048/song.toml"
+    },
+    {
+      "entry_id": "e-012",
+      "status": "reviewed",
+      "work_id": 2014,
+      "evidence": [
+        "Music heading and printed credits visually compared with corpus: Fanny J. Crosby; W. H. Doane."
+      ],
+      "corpus_path": "2014/song.toml",
+      "corpus_sha256": "a0d830744dc9b6a4b49fd2d18f9bde019892f14b082ab4c12f41c6fc714bdcc6",
+      "corpus_title": "When Jesus Comes",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/2014/song.toml"
+    },
+    {
+      "entry_id": "e-013",
+      "status": "reviewed",
+      "work_id": 135,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus."
+      ],
+      "corpus_path": "135/song.toml",
+      "corpus_sha256": "8ee0571d60d6e7f097caad3093d5cacb5232c7135bb903c422336d76af3d3106",
+      "corpus_title": "Bringing in the Sheaves",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/135/song.toml"
+    },
+    {
+      "entry_id": "e-014",
+      "status": "reviewed",
+      "work_id": 2049,
+      "evidence": [
+        "Music heading and printed credits visually compared with corpus: Rev. Alfred Barratt; J. M. Henson."
+      ],
+      "corpus_path": "2049/song.toml",
+      "corpus_sha256": "c6c61c7c6fdb22dce551835dc1bcbf3ef32e2d277ab7fd3f66ba2c441c51e8f4",
+      "corpus_title": "His Picture is in My Heart",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/2049/song.toml"
+    },
+    {
+      "entry_id": "e-015",
+      "status": "reviewed",
+      "work_id": 2050,
+      "evidence": [
+        "Music heading and printed credits visually compared with corpus: Words and Melody by N. B. Herrell; Arr. by H. F. Morris."
+      ],
+      "corpus_path": "2050/song.toml",
+      "corpus_sha256": "e7e67ed8c62c23de248cedcec3c3f3d4369b342290b99c02878aeafc8c1003b0",
+      "corpus_title": "God Will Provide",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/2050/song.toml"
+    },
+    {
+      "entry_id": "e-016",
+      "status": "reviewed",
+      "work_id": 552,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus."
+      ],
+      "corpus_path": "552/song.toml",
+      "corpus_sha256": "1936aed92d142e0c428ce6ca0488cf11026177a0059dedf706d5f6f83207165a",
+      "corpus_title": "I’ll Be Satisfied Then",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/552/song.toml"
+    },
+    {
+      "entry_id": "e-017",
+      "status": "reviewed",
+      "work_id": 2051,
+      "evidence": [
+        "Music heading and printed credits visually compared with corpus: James Rowe; Homer F. Morris."
+      ],
+      "corpus_path": "2051/song.toml",
+      "corpus_sha256": "b2c8e652999b975b96bc1cb63819f4438bfb1a27ff625d279c54cef3f3d82221",
+      "corpus_title": "The Best Friend of All",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/2051/song.toml"
+    },
+    {
+      "entry_id": "e-018",
+      "status": "reviewed",
+      "work_id": 2052,
+      "evidence": [
+        "Music heading and printed credits visually compared with corpus: James Rowe; Homer F. Morris."
+      ],
+      "corpus_path": "2052/song.toml",
+      "corpus_sha256": "281b5a94be24c8821547a74e0b41543cc22f8475333682d22803bf9d19a34a81",
+      "corpus_title": "Nearer to Thee",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/2052/song.toml"
+    },
+    {
+      "entry_id": "e-019",
+      "status": "reviewed",
+      "work_id": 2053,
+      "evidence": [
+        "Music heading and printed credits visually compared with corpus: James Rowe; Homer F. Morris."
+      ],
+      "corpus_path": "2053/song.toml",
+      "corpus_sha256": "b4c5dcbd4186d81f67f91509b32efa14c2cca73d2253bfd4c25a6a211e1d30de",
+      "corpus_title": "Take It to Jesus",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/2053/song.toml"
+    },
+    {
+      "entry_id": "e-020",
+      "status": "reviewed",
+      "work_id": 2054,
+      "evidence": [
+        "Music heading and printed credits visually compared with corpus: G. L. L.; G. L. Lindsey."
+      ],
+      "corpus_path": "2054/song.toml",
+      "corpus_sha256": "4e94cb18bc38f0c25a8635aca5f75bd1728472b416673b977818e8320b792c63",
+      "corpus_title": "Looking to Thee",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/2054/song.toml"
+    },
+    {
+      "entry_id": "e-021",
+      "status": "reviewed",
+      "work_id": 2055,
+      "evidence": [
+        "Music heading and printed credits visually compared with corpus: Rev. Johnson Stokes; Jas. C. Moore."
+      ],
+      "corpus_path": "2055/song.toml",
+      "corpus_sha256": "eefb0204da80b882e9f92167d1aaf657bcac869a6ed43cd91de79e915b3a9d9b",
+      "corpus_title": "I’ll Follow",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/2055/song.toml"
+    },
+    {
+      "entry_id": "e-022",
+      "status": "reviewed",
+      "work_id": 2056,
+      "evidence": [
+        "Music heading and printed credits visually compared with corpus: James Rowe; Will W. Slater."
+      ],
+      "corpus_path": "2056/song.toml",
+      "corpus_sha256": "0a25f3c37243dbfc0be070e8c8d885c90d9e8965ce4d4e4a59e88cebf32e21fa",
+      "corpus_title": "Give Jesus a Chance Today",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/2056/song.toml"
+    },
+    {
+      "entry_id": "e-023",
+      "status": "reviewed",
+      "work_id": 1243,
+      "evidence": [
+        "Music heading and printed credits visually compared with corpus: Mrs. R. A. Evilsizer; A. J. Showalter.",
+        "Opening words “When the trumpet shall sound” and Showalter credit agree; the printed lyric credit uses Mrs. R. A. Evilsizer."
+      ],
+      "corpus_path": "1243/song.toml",
+      "corpus_sha256": "613913df945458e0c8490ea0e88787b02e78781836ec15cc2ad21725d476d900",
+      "corpus_title": "In the Morning of Joy",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/1243/song.toml"
+    },
+    {
+      "entry_id": "e-024",
+      "status": "needs-indexing",
+      "work_id": null,
+      "evidence": [
+        "No match: OP-songs 2057 is E. May Grimes/H. Green, beginning “Consider Him, let Christ thy pattern be”. CRS is T. O. Chisholm/T. B. Mosley, beginning “Are the burdens very heavy You must bear?”, copyright 1927. Queued for indexing as task 2077."
+      ],
+      "indexing_task": 2077
+    },
+    {
+      "entry_id": "e-025",
+      "status": "reviewed",
+      "work_id": 172,
+      "evidence": [
+        "Music heading and printed credits visually compared with corpus: Mrs. E. Greer Floyd; adapted by F. L. E.; Jas. B. Franklin."
+      ],
+      "corpus_path": "172/song.toml",
+      "corpus_sha256": "925051a77eff085fed202dd9b608b7f9e11ca18725b467a2a1ad44af757bff0e",
+      "corpus_title": "Follow On",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/172/song.toml"
+    },
+    {
+      "entry_id": "e-026",
+      "status": "reviewed",
+      "work_id": 2058,
+      "evidence": [
+        "Music heading and printed credits visually compared with corpus: J. W. G.; J. W. Gaines."
+      ],
+      "corpus_path": "2058/song.toml",
+      "corpus_sha256": "b79d56eedea735a9751a273c037395c435b943c17cc3f87734552a3a6b196a76",
+      "corpus_title": "Jesus Is At Your Door",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/2058/song.toml"
+    },
+    {
+      "entry_id": "e-027",
+      "status": "reviewed",
+      "work_id": 2012,
+      "evidence": [
+        "Music heading and printed credits visually compared with corpus: James Rowe; Tillit S. Teddlie."
+      ],
+      "corpus_path": "2012/song.toml",
+      "corpus_sha256": "09d921dee8a8c4f0a39cf228399361de2fa395d89ea7434ec57dd09a63b42a06",
+      "corpus_title": "Why Not You?",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/2012/song.toml"
+    },
+    {
+      "entry_id": "e-028",
+      "status": "index-only",
+      "work_id": 651,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus.",
+        "Current book evidence is the printed index only. Missing music prevents independent confirmation of the tune, translation and arrangement."
+      ],
+      "corpus_path": "651/song.toml",
+      "corpus_sha256": "f807e8b59d717e05d6ffb20adef216939d027c36fcf69a6587dd6eebbf889318",
+      "corpus_title": "Don’t Go Away Unsaved",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/651/song.toml"
+    },
+    {
+      "entry_id": "e-029",
+      "status": "index-only",
+      "work_id": 657,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus.",
+        "Current book evidence is the printed index only. Missing music prevents independent confirmation of the tune, translation and arrangement."
+      ],
+      "corpus_path": "657/song.toml",
+      "corpus_sha256": "7d5156a03da73585f882671f839690b20e669e56515f50d90dbda1323ada9514",
+      "corpus_title": "Why Don’t You Come In?",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/657/song.toml"
+    },
+    {
+      "entry_id": "e-030",
+      "status": "reviewed",
+      "work_id": 569,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus."
+      ],
+      "corpus_path": "569/song.toml",
+      "corpus_sha256": "3c2fe86333eb3c6b2a33382513a78b19fc029c54260ff00f3df3bfad3df2acd7",
+      "corpus_title": "O Why Not Tonight?",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/569/song.toml"
+    },
+    {
+      "entry_id": "e-031",
+      "status": "encrypted-pending",
+      "work_id": null,
+      "evidence": [
+        "An encrypted corpus file exists at 2059/song.toml.age. Plaintext identity has not been verified; no active work link. Recheck when available. The scan credits Alfred Barratt and Homer F. Morris and prints copyright 1931."
+      ],
+      "pending_work_id": 2059,
+      "corpus_path": "2059/song.toml.age",
+      "corpus_sha256": "97309465d45c9883d53ab53486dc5ea7c9928f4b1c992b5d380aa0b9db210a9e",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/2059/song.toml.age"
+    },
+    {
+      "entry_id": "e-032",
+      "status": "reviewed",
+      "work_id": 2060,
+      "evidence": [
+        "Music heading and printed credits visually compared with corpus: Mrs. C. D. Martin; J. M. Henson."
+      ],
+      "corpus_path": "2060/song.toml",
+      "corpus_sha256": "dced0736b25d82d8951ce69458149992cb8568638d961527f2c0eabab8415ded",
+      "corpus_title": "Give Your Best to Jesus",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/2060/song.toml"
+    },
+    {
+      "entry_id": "e-033",
+      "status": "reviewed",
+      "work_id": 549,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus."
+      ],
+      "corpus_path": "549/song.toml",
+      "corpus_sha256": "a2730acfa4c9055d84d1f4552125ad86c3d1ba2c0ebf6ae93e6cf5d7d3d89903",
+      "corpus_title": "The Message of the King",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/549/song.toml"
+    },
+    {
+      "entry_id": "e-034",
+      "status": "reviewed",
+      "work_id": 415,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus."
+      ],
+      "corpus_path": "415/song.toml",
+      "corpus_sha256": "2e2946d2e48a917c14a2b4c985f7e75b67a55b789f92915d511ac287be9a7766",
+      "corpus_title": "I Am Resolved",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/415/song.toml"
+    },
+    {
+      "entry_id": "e-035",
+      "status": "reviewed",
+      "work_id": 1066,
+      "evidence": [
+        "Music heading and printed credits visually compared with corpus: Rev. Elisha A. Hoffman."
+      ],
+      "corpus_path": "1066/song.toml",
+      "corpus_sha256": "12310d8eaeede175ff650c152ead3cd4f175ac20671b64080ece5e6e809b4e5f",
+      "corpus_title": "Have Thine Affections Been Nailed to the Cross",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/1066/song.toml"
+    },
+    {
+      "entry_id": "e-036",
+      "status": "reviewed",
+      "work_id": 655,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus."
+      ],
+      "corpus_path": "655/song.toml",
+      "corpus_sha256": "54164a554659a13bddff2176b777ab159e816c9fdeaf220f67e8275182df8c6f",
+      "corpus_title": "There is no Other Way",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/655/song.toml"
+    },
+    {
+      "entry_id": "e-037",
+      "status": "reviewed",
+      "work_id": 656,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus."
+      ],
+      "corpus_path": "656/song.toml",
+      "corpus_sha256": "afa47b0453429390bab04ae7bea323285173ce080baa0229c87a6f46b99b8c9e",
+      "corpus_title": "’Twill Not Be Long",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/656/song.toml"
+    },
+    {
+      "entry_id": "e-038",
+      "status": "reviewed",
+      "work_id": 2061,
+      "evidence": [
+        "Music heading and printed credits visually compared with corpus: L. A. E.; Lethal A. Ellis."
+      ],
+      "corpus_path": "2061/song.toml",
+      "corpus_sha256": "a02c2bb1bee04610954214b162ab0ee563c4e71cdedc21fef858e5d18242fbfd",
+      "corpus_title": "You Can’t Do Wrong and Get By",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/2061/song.toml"
+    },
+    {
+      "entry_id": "e-039",
+      "status": "reviewed",
+      "work_id": 573,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus.",
+        "Music heading and printed credits visually compared with corpus: J. G. D.; J. G. Dailey."
+      ],
+      "corpus_path": "573/song.toml",
+      "corpus_sha256": "187e991501a99ba9a0782ae819b2572f03ea8fd70d336792a0ec8c54856f25ee",
+      "corpus_title": "Because He Loved Me So",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/573/song.toml"
+    },
+    {
+      "entry_id": "e-040",
+      "status": "reviewed",
+      "work_id": 725,
+      "evidence": [
+        "Music heading and printed credits visually compared with corpus: Rev. E. S. Ufford; Ar. by Geo. C. Stebbins."
+      ],
+      "corpus_path": "725/song.toml",
+      "corpus_sha256": "422c37aa98047a4860939b4ccb2053bcbc227ee4dc6ecd43339c5f7d9a34c1bd",
+      "corpus_title": "Throw Out the Life-Line",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/725/song.toml"
+    },
+    {
+      "entry_id": "e-041",
+      "status": "reviewed",
+      "work_id": 2033,
+      "evidence": [
+        "Music heading and printed credits visually compared with corpus: Rev. Cyrus S. Nusbaum."
+      ],
+      "corpus_path": "2033/song.toml",
+      "corpus_sha256": "3b3fab00fc9ff8c8dd03996a8d1084e2dc905b4ae6f18a74bce1ea1d41fbcd10",
+      "corpus_title": "Would You Live for Jesus?",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/2033/song.toml"
+    },
+    {
+      "entry_id": "e-042",
+      "status": "reviewed",
+      "work_id": 488,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus."
+      ],
+      "corpus_path": "488/song.toml",
+      "corpus_sha256": "0b24dd1c266b96b3e42dec2e041251f46a93cb3f4d2598e16fa4cfbb06812161",
+      "corpus_title": "When We All Get to Heaven",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/488/song.toml"
+    },
+    {
+      "entry_id": "e-043",
+      "status": "reviewed",
+      "work_id": 2062,
+      "evidence": [
+        "Music heading and printed credits visually compared with corpus: Miss Ada Powell; Austin Hazelwood."
+      ],
+      "corpus_path": "2062/song.toml",
+      "corpus_sha256": "1094651f14951131d1e3e0edeebbb2bed049d180095621c98246e203d9bbdc56",
+      "corpus_title": "There’s a Crown for Your Cross",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/2062/song.toml"
+    },
+    {
+      "entry_id": "e-044",
+      "status": "reviewed",
+      "work_id": 544,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus."
+      ],
+      "corpus_path": "544/song.toml",
+      "corpus_sha256": "955cc39f3a6fc32e2790614a65156200e0a4edda41cdb25ca72347c8e2879ebc",
+      "corpus_title": "There’s a Home for the Soul",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/544/song.toml"
+    },
+    {
+      "entry_id": "e-045",
+      "status": "reviewed",
+      "work_id": 991,
+      "evidence": [
+        "Source lyric incipit compared: Whatever my employment, Wherever I may be."
+      ],
+      "corpus_path": "991/song.toml",
+      "corpus_sha256": "672cd683b1fb137bc325442e5f1d2fe964cd6b3af5cb9a937d66606795e1c82c",
+      "corpus_title": "Everything to Me",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/991/song.toml"
+    },
+    {
+      "entry_id": "e-046",
+      "status": "reviewed",
+      "work_id": 567,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus."
+      ],
+      "corpus_path": "567/song.toml",
+      "corpus_sha256": "c01b0994dc8243b22e0570e5c17a462cf53ba57154f9ba55020f108931599c3e",
+      "corpus_title": "In that Home of the Soul",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/567/song.toml"
+    },
+    {
+      "entry_id": "e-047",
+      "status": "reviewed",
+      "work_id": 2063,
+      "evidence": [
+        "Music heading and printed credits visually compared with corpus: James Rowe; J. M. Henson."
+      ],
+      "corpus_path": "2063/song.toml",
+      "corpus_sha256": "00611b89e712ce55f89a3ae1702387670d130ce3c20224a1e2b9243bb53feca2",
+      "corpus_title": "Still Outside",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/2063/song.toml"
+    },
+    {
+      "entry_id": "e-048",
+      "status": "reviewed",
+      "work_id": 2064,
+      "evidence": [
+        "Music heading and printed credits visually compared with corpus: Avis B. Christiansen; Harry Dixon Loes."
+      ],
+      "corpus_path": "2064/song.toml",
+      "corpus_sha256": "a55f5c2cbc9d2517bc7e01514470c552e626e81edcf7729f07bf2b6be1130d99",
+      "corpus_title": "Saved and Satisfied",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/2064/song.toml"
+    },
+    {
+      "entry_id": "e-049",
+      "status": "reviewed",
+      "work_id": 127,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus."
+      ],
+      "corpus_path": "127/song.toml",
+      "corpus_sha256": "cdf6b275671013e0ba2ad44b97e215b4f95dfae63ef6af1f01206521c44e393e",
+      "corpus_title": "Wonderful Story of Love",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/127/song.toml"
+    },
+    {
+      "entry_id": "e-050",
+      "status": "reviewed",
+      "work_id": 2065,
+      "evidence": [
+        "Music heading and printed credits visually compared with corpus: T. S. T.; Tillit S. Teddlie.",
+        "Source lyric incipit compared: Worthy of praise is Christ our Redeemer.",
+        "Same work; source prints copyright 1929 while the corpus says 1930. Record the discrepancy for catalog review."
+      ],
+      "corpus_path": "2065/song.toml",
+      "corpus_sha256": "e4f200365121d8eb0a570d006693c3ecc33781c7ee2f6633a47c552b801ed33d",
+      "corpus_title": "Worthy Art Thou!",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/2065/song.toml"
+    },
+    {
+      "entry_id": "e-051",
+      "status": "reviewed",
+      "work_id": 491,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus.",
+        "Music heading and printed credits visually compared with corpus: T. S. T.; Tillit S. Teddlie."
+      ],
+      "corpus_path": "491/song.toml",
+      "corpus_sha256": "8536245ddbac6fd9bc6dcc99a5079bc3e479faa23030ce03dff1d137f349047a",
+      "corpus_title": "In the Service of My King!",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/491/song.toml"
+    },
+    {
+      "entry_id": "e-052",
+      "status": "reviewed",
+      "work_id": 2066,
+      "evidence": [
+        "Music heading and printed credits visually compared with corpus: Dion DeMarbelle; Arr. by R. H. Cornelius."
+      ],
+      "corpus_path": "2066/song.toml",
+      "corpus_sha256": "92825d52ac3b6b0d53c433adafaf4e2d0f9bc1c3e05cd165f42dd8d17635f021",
+      "corpus_title": "When They Ring the Golden Bells",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/2066/song.toml"
+    },
+    {
+      "entry_id": "e-053",
+      "status": "reviewed",
+      "work_id": 2067,
+      "evidence": [
+        "Music heading and printed credits visually compared with corpus: H. L. G.; H. L. Gilmour."
+      ],
+      "corpus_path": "2067/song.toml",
+      "corpus_sha256": "7cb2100e38f9b171c1a2b997dccc2166dfee548ed42cf095a0033b57897cf6d0",
+      "corpus_title": "Jesus Stood on the Shore",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/2067/song.toml"
+    },
+    {
+      "entry_id": "e-054",
+      "status": "reviewed",
+      "work_id": 2068,
+      "evidence": [
+        "Music heading and printed credits visually compared with corpus: B. M. T.; B. M. Taylor."
+      ],
+      "corpus_path": "2068/song.toml",
+      "corpus_sha256": "94a18dbc7a79112c9fec39e597ca162ae90d09169a736f415e977fe4e4046c7f",
+      "corpus_title": "We Pass This Way but Once",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/2068/song.toml"
+    },
+    {
+      "entry_id": "e-055",
+      "status": "reviewed",
+      "work_id": 470,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus."
+      ],
+      "corpus_path": "470/song.toml",
+      "corpus_sha256": "3ca5f9e10138533c4280de68be050afb1d6b2b80081a1699de59de9e924a164a",
+      "corpus_title": "I've Found a Friend in Jesus",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/470/song.toml"
+    },
+    {
+      "entry_id": "e-056",
+      "status": "reviewed",
+      "work_id": 2069,
+      "evidence": [
+        "Music heading and printed credits visually compared with corpus: J. W. G.; J. W. Gaines."
+      ],
+      "corpus_path": "2069/song.toml",
+      "corpus_sha256": "1bacd7ba38e6927ccbbd2994c5d1ae2f46904c9ffd1528ee8ed967364c4a85f8",
+      "corpus_title": "I’m Going to Live with Jesus",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/2069/song.toml"
+    },
+    {
+      "entry_id": "e-057",
+      "status": "reviewed",
+      "work_id": 2070,
+      "evidence": [
+        "Music heading and printed credits visually compared with corpus: James Rowe; Jas. C. Moore."
+      ],
+      "corpus_path": "2070/song.toml",
+      "corpus_sha256": "fbf34341b1219f69731058b40695daa8db15b3482fd6e633f5995d5d36c1256f",
+      "corpus_title": "I’ve Never Loved Him Better",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/2070/song.toml"
+    },
+    {
+      "entry_id": "e-058",
+      "status": "reviewed",
+      "work_id": 299,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus."
+      ],
+      "corpus_path": "299/song.toml",
+      "corpus_sha256": "203ca3d48dc16083cda4695b4adf6baf2848a7c495c6721b02efe3d1357c23d4",
+      "corpus_title": "To the Work!",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/299/song.toml"
+    },
+    {
+      "entry_id": "e-059",
+      "status": "reviewed",
+      "work_id": 1302,
+      "evidence": [
+        "Music heading and printed credits visually compared with corpus: E. E. H.; E. E. Hasty.",
+        "Cataloged by the first line “Jesus, My Savior, to Bethlehem Came”; E. E. Hasty credit agrees. Corpus lyric attribution is anonymous; scan prints E. E. H."
+      ],
+      "corpus_path": "1302/song.toml",
+      "corpus_sha256": "964d4a15ddfd6a0d4fe45f223057425ce2df7c5da6099819e3ccc6cfa97b43b6",
+      "corpus_title": "Jesus, My Savior, to Bethlehem Came",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/1302/song.toml"
+    },
+    {
+      "entry_id": "e-060",
+      "status": "reviewed",
+      "work_id": 620,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus."
+      ],
+      "corpus_path": "620/song.toml",
+      "corpus_sha256": "5f3c4cd4cedb45b5a7f2314b0e3b913e36be3dcdcc03da60716bf115c704230f",
+      "corpus_title": "Standing On the Promises",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/620/song.toml"
+    },
+    {
+      "entry_id": "e-061",
+      "status": "reviewed",
+      "work_id": 336,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus."
+      ],
+      "corpus_path": "336/song.toml",
+      "corpus_sha256": "5cd441800a6a1a1774cd3ef024571d597e2bb07d9f6a1abe5fed7976c86fbd0f",
+      "corpus_title": "What a Friend We Have in Jesus",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/336/song.toml"
+    },
+    {
+      "entry_id": "e-062",
+      "status": "reviewed",
+      "work_id": 2071,
+      "evidence": [
+        "Music heading and printed credits visually compared with corpus: L. E. F.; Loy E. Foust."
+      ],
+      "corpus_path": "2071/song.toml",
+      "corpus_sha256": "7236e121ae1a635ac087c983b780dae14693696522423fa25c5aad92646fb780",
+      "corpus_title": "Let Your Light Shine Out",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/2071/song.toml"
+    },
+    {
+      "entry_id": "e-063",
+      "status": "reviewed",
+      "work_id": 748,
+      "evidence": [
+        "Music heading and printed credits visually compared with corpus: Rev. Johnson Oatman; R. H. Cornelius."
+      ],
+      "corpus_path": "748/song.toml",
+      "corpus_sha256": "f82971620ac28b32ffb86101af2c13999203ec342d3aba69ac04e0c7243742e2",
+      "corpus_title": "When His Body Was Broken for Me",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/748/song.toml"
+    },
+    {
+      "entry_id": "e-064",
+      "status": "needs-indexing",
+      "work_id": null,
+      "evidence": [
+        "No matching tracked corpus song found by title, first line or credits. James Rowe/Homer F. Morris; printed owner date 1926. Existing reserved task 2072 updated with this scan. Distinct from OP-songs 236, Somebody Cares (Stafford/Rodeheaver)."
+      ],
+      "indexing_task": 2072
+    },
+    {
+      "entry_id": "e-065",
+      "status": "reviewed",
+      "work_id": 137,
+      "evidence": [
+        "Music heading and printed credits visually compared with corpus: R. M. McIntosh.",
+        "Source lyric incipit compared: It may be far, it may be near, There is a hope, there is a fear.",
+        "Same work as OP-songs 137: four verses, refrain, McIntosh credit and melodic opening agree, with rhythmic notation changed from 3/2 to 6/8. The corpus title is literally “The Glorious  and By” and needs editorial correction. OP-songs 1551 is a different W. T. Dale work."
+      ],
+      "corpus_path": "137/song.toml",
+      "corpus_sha256": "a38d3b12c3406cf91beda2dfdd305675ced01d4a9fc8102b57ee7329073a34c0",
+      "corpus_title": "The Glorious  and By",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/137/song.toml"
+    },
+    {
+      "entry_id": "e-066",
+      "status": "reviewed",
+      "work_id": 484,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus."
+      ],
+      "corpus_path": "484/song.toml",
+      "corpus_sha256": "d715f2a83e0db0fe12919f91cc31937a6194f50e6f82b28369ab285ff56d3881",
+      "corpus_title": "What Shall Our Answers Be?",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/484/song.toml"
+    },
+    {
+      "entry_id": "e-067",
+      "status": "reviewed",
+      "work_id": 300,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus."
+      ],
+      "corpus_path": "300/song.toml",
+      "corpus_sha256": "2741b41f95e6bbcb6657c90e6e8a71032fecd55353a9772d65b8ffcca73bbc0c",
+      "corpus_title": "The Rock That Is Higher Than I",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/300/song.toml"
+    },
+    {
+      "entry_id": "e-068",
+      "status": "reviewed",
+      "work_id": 124,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus."
+      ],
+      "corpus_path": "124/song.toml",
+      "corpus_sha256": "51107870280f7cc758904af895763429d9e0147114f0777a79fb7174c8024816",
+      "corpus_title": "We're Marching to Zion",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/124/song.toml"
+    },
+    {
+      "entry_id": "e-069",
+      "status": "reviewed",
+      "work_id": 2073,
+      "evidence": [
+        "Music heading and printed credits visually compared with corpus: H. L.; Haldor Lillenas."
+      ],
+      "corpus_path": "2073/song.toml",
+      "corpus_sha256": "67d4e1d5f9bcdcb76da479849e4cd10c2a2d6c37f5516df191eec843ecb09799",
+      "corpus_title": "Sheltered by Atoning Grace",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/2073/song.toml"
+    },
+    {
+      "entry_id": "e-070",
+      "status": "encrypted-pending",
+      "work_id": null,
+      "evidence": [
+        "An encrypted corpus file exists at 2074/song.toml.age. The owner’s local 2074.toml matches the scan’s Floyd/Corley credits and opening “Remember me, the Savior said”; the encrypted file was not decrypted or treated as a published catalog target. Recheck before enabling the work link."
+      ],
+      "pending_work_id": 2074,
+      "corpus_path": "2074/song.toml.age",
+      "corpus_sha256": "e709618e2dfd0607f5375cef8421dfc6fd415765e11c4d13cd4f7b41de91bf67",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/2074/song.toml.age"
+    },
+    {
+      "entry_id": "e-071",
+      "status": "reviewed",
+      "work_id": 732,
+      "evidence": [
+        "Music heading and printed credits visually compared with corpus: J. H. Martin; R. M. McIntosh."
+      ],
+      "corpus_path": "732/song.toml",
+      "corpus_sha256": "26ce1582045149a8494e20b4d69518082e1bd7587369cb32527a5c5e1a78b337",
+      "corpus_title": "Work for Jesus",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/732/song.toml"
+    },
+    {
+      "entry_id": "e-072",
+      "status": "reviewed",
+      "work_id": 498,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus.",
+        "Retain existing relationship to the Hart/Wilson work 498; do not substitute the Teddlie song 169 with the same title. Donor repairs remain local, not evidence of identical complete arrangements."
+      ],
+      "corpus_path": "498/song.toml",
+      "corpus_sha256": "94c65ffb79b90bd404e750092539d3d45dc57300079df8ac33f8f7eb763df661",
+      "corpus_title": "The Lord's Supper",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/498/song.toml"
+    },
+    {
+      "entry_id": "e-073",
+      "status": "reviewed",
+      "work_id": 120,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus."
+      ],
+      "corpus_path": "120/song.toml",
+      "corpus_sha256": "acf0e0764b5496e81ec645cff47d3eae591e1a09fb721640a8e58f780b50d4b5",
+      "corpus_title": "Kneel at the Cross",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/120/song.toml"
+    },
+    {
+      "entry_id": "e-074",
+      "status": "reviewed",
+      "work_id": 205,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus."
+      ],
+      "corpus_path": "205/song.toml",
+      "corpus_sha256": "9899ef380be5ab0fb5b6b166b486ffc3fd72ab25e37f4c8cd8cc032bf434b45d",
+      "corpus_title": "I Gave My Life for Thee",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/205/song.toml"
+    },
+    {
+      "entry_id": "e-075",
+      "status": "reviewed",
+      "work_id": 751,
+      "evidence": [
+        "Music heading and printed credits visually compared with corpus: James Rowe; Emmett S. Dean."
+      ],
+      "corpus_path": "751/song.toml",
+      "corpus_sha256": "f9dfe443063330c778941f62bc88d3b2f37f8c5e78a2e280ae93c3de2ba2983e",
+      "corpus_title": "Press Along to Glory-Land",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/751/song.toml"
+    },
+    {
+      "entry_id": "e-076",
+      "status": "reviewed",
+      "work_id": 453,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus."
+      ],
+      "corpus_path": "453/song.toml",
+      "corpus_sha256": "58155fc01e2c3c2efdc4c28349a7a726be6d2b0410667b7e881f743c26d939bc",
+      "corpus_title": "Sweet By-and-By",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/453/song.toml"
+    },
+    {
+      "entry_id": "e-077",
+      "status": "reviewed",
+      "work_id": 334,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus."
+      ],
+      "corpus_path": "334/song.toml",
+      "corpus_sha256": "632b0f31d04e8b98950a051bad1bdc1223cc2ddc2b7374dbb0e0e2ad9aaaf0fc",
+      "corpus_title": "On Jordan's Stormy Banks I Stand",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/334/song.toml"
+    },
+    {
+      "entry_id": "e-078",
+      "status": "reviewed",
+      "work_id": 2011,
+      "evidence": [
+        "Music heading and printed credits visually compared with corpus: G. F. R.; Geo. F. Root."
+      ],
+      "corpus_path": "2011/song.toml",
+      "corpus_sha256": "6bd56690b576f618ec024fe9ce6fa4d85dd4eb5ccd4582ddbcefa4e07f15545d",
+      "corpus_title": "Why Do You Wait?",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/2011/song.toml"
+    },
+    {
+      "entry_id": "e-079",
+      "status": "reviewed",
+      "work_id": 2075,
+      "evidence": [
+        "Music heading and printed credits visually compared with corpus: M. D. U.; M. D. Ussery."
+      ],
+      "corpus_path": "2075/song.toml",
+      "corpus_sha256": "d7104ead40669982941fe4cb7022268a821764410e89a23954744e9f8b44b1d3",
+      "corpus_title": "Praise the Lord",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/2075/song.toml"
+    },
+    {
+      "entry_id": "e-080",
+      "status": "reviewed",
+      "work_id": 2002,
+      "evidence": [
+        "Music heading and printed credits visually compared with corpus: Mrs. M. B. C. Slade; Dr. A. B. Everett.",
+        "Source lyric incipit compared: Who at my door is standing, Patiently drawing near.",
+        "Same Slade/Everett work; scan says “Who at my door”, corpus says “Who at the door”. Wording and arrangements are not asserted identical."
+      ],
+      "corpus_path": "2002/song.toml",
+      "corpus_sha256": "f16c79ca64b273ad3890da9fb46772b7e03112aa26891854c92ae26398596fc2",
+      "corpus_title": "Who at the Door Is Standing?",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/2002/song.toml"
+    },
+    {
+      "entry_id": "e-081",
+      "status": "reviewed",
+      "work_id": 485,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus."
+      ],
+      "corpus_path": "485/song.toml",
+      "corpus_sha256": "b4f38efb85701f818fcf3c2bde2b71faff86f971e21552dfa2dfb2d28e413d7d",
+      "corpus_title": "Glory to His Name",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/485/song.toml"
+    },
+    {
+      "entry_id": "e-082",
+      "status": "reviewed",
+      "work_id": 335,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus."
+      ],
+      "corpus_path": "335/song.toml",
+      "corpus_sha256": "f2dd2fc6afb83ac026436aff8e52b1d245e0fd5dc9b040586c38941d5d2902e7",
+      "corpus_title": "'Tis Midnight; And on Olive's Brow",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/335/song.toml"
+    },
+    {
+      "entry_id": "e-083",
+      "status": "reviewed",
+      "work_id": 76,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus."
+      ],
+      "corpus_path": "76/song.toml",
+      "corpus_sha256": "6950cfa483a3cc549d9c50f561cd0ec1b2b5518678e364f4d790caca014b636b",
+      "corpus_title": "Blessed Assurance, Jesus Is Mine",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/76/song.toml"
+    },
+    {
+      "entry_id": "e-084",
+      "status": "reviewed",
+      "work_id": 204,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus."
+      ],
+      "corpus_path": "204/song.toml",
+      "corpus_sha256": "887dd9b715ec29c1c448fd930f14c74bce61fd850bf036d2480e6a01c98a1071",
+      "corpus_title": "He Leadeth Me",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/204/song.toml"
+    },
+    {
+      "entry_id": "e-085",
+      "status": "reviewed",
+      "work_id": 2076,
+      "evidence": [
+        "Music heading and printed credits visually compared with corpus: Fanny J. Crosby; Arr..",
+        "Source lyric incipit compared: Loving Saviour, hear my cry."
+      ],
+      "corpus_path": "2076/song.toml",
+      "corpus_sha256": "21e37d847c792bc877e1571d51e0fa22e8dd74e101bd19005086db47960a4521",
+      "corpus_title": "O Save Me at the Cross",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/2076/song.toml"
+    },
+    {
+      "entry_id": "e-086",
+      "status": "reviewed",
+      "work_id": 611,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus."
+      ],
+      "corpus_path": "611/song.toml",
+      "corpus_sha256": "46fd25514ceaf11d9b66f11448be071f92b5c97a7742687ec03896cfb1b8b08a",
+      "corpus_title": "There Is a Fountain",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/611/song.toml"
+    },
+    {
+      "entry_id": "e-087",
+      "status": "reviewed",
+      "work_id": 82,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus."
+      ],
+      "corpus_path": "82/song.toml",
+      "corpus_sha256": "41beae57dfac6d3a457f71c7c3dc152f55c3b8a1d05e279299e9e30ef9bbcdae",
+      "corpus_title": "Blessed Be the Name",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/82/song.toml"
+    },
+    {
+      "entry_id": "e-088",
+      "status": "reviewed",
+      "work_id": 78,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus."
+      ],
+      "corpus_path": "78/song.toml",
+      "corpus_sha256": "1c7a422234037c3240cd906bf6e787c7aee5a0ff447f9925cb6a295386e8d8c3",
+      "corpus_title": "Blest Be the Tie That Binds",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/78/song.toml"
+    },
+    {
+      "entry_id": "e-089",
+      "status": "index-only",
+      "work_id": 387,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus.",
+        "Current book evidence is the printed index only. Missing music prevents independent confirmation of the tune, translation and arrangement."
+      ],
+      "corpus_path": "387/song.toml",
+      "corpus_sha256": "1a8a18f86dd099db6381013422919077fc5000b898fca2085cb9484e1fbcb1fc",
+      "corpus_title": "I Need Thee Every Hour",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/387/song.toml"
+    },
+    {
+      "entry_id": "e-090",
+      "status": "unverified",
+      "work_id": null,
+      "evidence": [
+        "Current book evidence is the printed index only. Missing music prevents independent confirmation of the tune, translation and arrangement.",
+        "Only the printed-index title “Silent Night! Hallowed Night!” survives. OP-songs 1631 uses the Young translation “Silent night, holy night”. The absent CRS words/tune prevent an edition-level translation check; leave unmapped."
+      ]
+    },
+    {
+      "entry_id": "e-091",
+      "status": "index-only",
+      "work_id": 281,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus.",
+        "Current book evidence is the printed index only. Missing music prevents independent confirmation of the tune, translation and arrangement."
+      ],
+      "corpus_path": "281/song.toml",
+      "corpus_sha256": "9851b48d78e949b8f5a5500a0114c438dcad438592b6d0be7b9eb556de557d1d",
+      "corpus_title": "Jesus, Savior, Pilot Me",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/281/song.toml"
+    },
+    {
+      "entry_id": "e-092",
+      "status": "index-only",
+      "work_id": 605,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus.",
+        "Current book evidence is the printed index only. Missing music prevents independent confirmation of the tune, translation and arrangement."
+      ],
+      "corpus_path": "605/song.toml",
+      "corpus_sha256": "37a8ff8452086805177dd6d9f8b93ba87f3b0420643e9b8b4989b39f8ffad7b7",
+      "corpus_title": "O Love, Surpassing Knowledge",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/605/song.toml"
+    },
+    {
+      "entry_id": "e-093",
+      "status": "reviewed",
+      "work_id": 90,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus."
+      ],
+      "corpus_path": "90/song.toml",
+      "corpus_sha256": "62da9df27f3196c1c32e2a9913229ca721a13c548562cdbd279653f8cb2c7905",
+      "corpus_title": "God Will Take Care of You",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/90/song.toml"
+    },
+    {
+      "entry_id": "e-094",
+      "status": "reviewed",
+      "work_id": 268,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus."
+      ],
+      "corpus_path": "268/song.toml",
+      "corpus_sha256": "c73cb9715c858da1d9fe7e9b83d69a41bddab8c6eed32cc22d944970ec0369f5",
+      "corpus_title": "Savior, More than Life to Me",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/268/song.toml"
+    },
+    {
+      "entry_id": "e-095",
+      "status": "reviewed",
+      "work_id": 396,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus."
+      ],
+      "corpus_path": "396/song.toml",
+      "corpus_sha256": "9dbeea98052f9392a9f0ea1e8527b9048444ba51cd87abe86dc085e42a9a1720",
+      "corpus_title": "Pass Me Not",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/396/song.toml"
+    },
+    {
+      "entry_id": "e-096",
+      "status": "reviewed",
+      "work_id": 392,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus."
+      ],
+      "corpus_path": "392/song.toml",
+      "corpus_sha256": "a4f4c130efec9c64cea86ec5a00d6953a1a339a23ca539bd2b73e03c09cb651a",
+      "corpus_title": "Where He Leads Me",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/392/song.toml"
+    },
+    {
+      "entry_id": "e-097",
+      "status": "reviewed",
+      "work_id": 722,
+      "evidence": [
+        "Music heading and printed credits visually compared with corpus: W. G. Fischer.",
+        "Source lyric incipit compared: I am coming to the cross; I am poor and weak and blind."
+      ],
+      "corpus_path": "722/song.toml",
+      "corpus_sha256": "a85f36649a6c45e6f2c07107cafba1796ad6631d98c7ef886d6bde0239f13ffa",
+      "corpus_title": "I Am Coming",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/722/song.toml"
+    },
+    {
+      "entry_id": "e-098",
+      "status": "reviewed",
+      "work_id": 490,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus."
+      ],
+      "corpus_path": "490/song.toml",
+      "corpus_sha256": "ccf5fc4ceaed88e6becdff6e6a1d5a22c67083ef4e098c311b0cc0834748fdf1",
+      "corpus_title": "There’s a Great Day Coming",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/490/song.toml"
+    },
+    {
+      "entry_id": "e-099",
+      "status": "reviewed",
+      "work_id": 699,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus."
+      ],
+      "corpus_path": "699/song.toml",
+      "corpus_sha256": "bdc3395c6bb08acfdbb2a86d93f18efa2794d066f3ee18da8d707647ac6d599e",
+      "corpus_title": "Lord, I’m Coming Home",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/699/song.toml"
+    },
+    {
+      "entry_id": "e-100",
+      "status": "reviewed",
+      "work_id": 243,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus."
+      ],
+      "corpus_path": "243/song.toml",
+      "corpus_sha256": "f439b262eed20afe9e3b7c72fb1fc48538414ac997ecda9e8b18fc9954873f17",
+      "corpus_title": "Near the Cross",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/243/song.toml"
+    },
+    {
+      "entry_id": "e-101",
+      "status": "reviewed",
+      "work_id": 121,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus."
+      ],
+      "corpus_path": "121/song.toml",
+      "corpus_sha256": "9d1feb611ac17567ccfebb39e32c8bcb732070e7f5e62a499cc8c53207a45416",
+      "corpus_title": "Nothing But the Blood of Jesus",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/121/song.toml"
+    },
+    {
+      "entry_id": "e-102",
+      "status": "reviewed",
+      "work_id": 47,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus."
+      ],
+      "corpus_path": "47/song.toml",
+      "corpus_sha256": "e3ac9687384d81b92063839483281952e693d6929e57ee7b9442e3f3e0088349",
+      "corpus_title": "Almost Persuaded",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/47/song.toml"
+    },
+    {
+      "entry_id": "e-103",
+      "status": "reviewed",
+      "work_id": 2010,
+      "evidence": [
+        "Music heading and printed credits visually compared with corpus: C. C. C.; C. C. Cline.",
+        "Source lyric incipit compared: Why keep Jesus waiting, Waiting in the cold?."
+      ],
+      "corpus_path": "2010/song.toml",
+      "corpus_sha256": "745f28f9fdb90b3d63437e68a73609c2873b819c2f0a150a426cfc3c3c1b0d53",
+      "corpus_title": "Why Keep Jesus Waiting?",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/2010/song.toml"
+    },
+    {
+      "entry_id": "e-104",
+      "status": "index-only",
+      "work_id": 252,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus.",
+        "Current book evidence is the printed index only. Missing music prevents independent confirmation of the tune, translation and arrangement."
+      ],
+      "corpus_path": "252/song.toml",
+      "corpus_sha256": "bb4e8e9ddca5ae7cc108cfcd9204718827e64f8865a75085b92bacdf3207682b",
+      "corpus_title": "Sweet Hour of Prayer",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/252/song.toml"
+    },
+    {
+      "entry_id": "e-105",
+      "status": "index-only",
+      "work_id": 105,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus.",
+        "Current book evidence is the printed index only. Missing music prevents independent confirmation of the tune, translation and arrangement."
+      ],
+      "corpus_path": "105/song.toml",
+      "corpus_sha256": "7ead9386261fb8b3fd0fb4da576803967a1df19a2af947007ca436ce432ae8e3",
+      "corpus_title": "The Great Physician",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/105/song.toml"
+    },
+    {
+      "entry_id": "e-106",
+      "status": "index-only",
+      "work_id": 604,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus.",
+        "Current book evidence is the printed index only. Missing music prevents independent confirmation of the tune, translation and arrangement."
+      ],
+      "corpus_path": "604/song.toml",
+      "corpus_sha256": "a8e792b54a33901d452135302c3c9ac5c394d0df7fb5c9443651f1251dbf4797",
+      "corpus_title": "Safe in the Arms of Jesus",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/604/song.toml"
+    },
+    {
+      "entry_id": "e-108",
+      "status": "reviewed",
+      "work_id": 206,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus."
+      ],
+      "corpus_path": "206/song.toml",
+      "corpus_sha256": "df9360b046ed9e30a544a9f408d9363694e64309ce83e3db0deca5b0d1247177",
+      "corpus_title": "Revive Us Again",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/206/song.toml"
+    },
+    {
+      "entry_id": "e-109",
+      "status": "reviewed",
+      "work_id": 362,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus."
+      ],
+      "corpus_path": "362/song.toml",
+      "corpus_sha256": "19c11d118010e9ac2777c34ac27fb2f16bf306e4a8c412a5cb6eaf9cb49f48eb",
+      "corpus_title": "Jesus Shall Reign",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/362/song.toml"
+    },
+    {
+      "entry_id": "e-110",
+      "status": "reviewed",
+      "work_id": 400,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus."
+      ],
+      "corpus_path": "400/song.toml",
+      "corpus_sha256": "48adfef524a844e5ce7c85db856873a121d7e0bac1741ead8fa7c04ae35947a7",
+      "corpus_title": "O, Happy Day",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/400/song.toml"
+    },
+    {
+      "entry_id": "e-washed-fragment",
+      "status": "fragment",
+      "work_id": 582,
+      "evidence": [
+        "Existing reviewed relationship from OpenPsalm books/registry.json; target file and metadata rechecked against the pinned OP-songs corpus.",
+        "Book appearance is a partial source fragment; no claim of a complete score."
+      ],
+      "corpus_path": "582/song.toml",
+      "corpus_sha256": "118e782ca26e9508a60cccc9e11ca0ea9f4de05aa7f3c8fed6245e694f65330d",
+      "corpus_title": "Are You Washed in the Blood?",
+      "corpus_url": "https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/582/song.toml"
+    }
+  ]
+}

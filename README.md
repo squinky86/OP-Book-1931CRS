@@ -2,18 +2,19 @@
 
 This project preserves *Church and Revival Songs*, a 1931 songbook compiled by
 Will W. Slater, for [OpenPsalm](https://openpsalm.com/). It keeps the original
-University of Arkansas scans alongside **84 restored reading views**.
+University of Arkansas scans alongside **92 restored reading views**.
 
 The restoration separates scanned spreads, cleans borders, straightens curved
 staves and repairs selected tears using documented historical sources. Missing
 music and words are not invented. Some pages remain worn or incomplete.
 An additional source capture preserves overlapping leaves and partial fragments;
-84 reading views does not mean 84 complete physical leaves survive.
+92 reading views does not mean 92 complete physical leaves survive.
 
 - [Original scanned PDF](original/M2198.S53_S58_1931.pdf)
 - [Restored AVIF images](pages/) and [reading order](metadata/pages.json)
 - [Restoration methods and verification](RESTORATION.md)
 - [Song indexes and OpenPsalm metadata](OPENPSALM.md)
+- [Reviewed OP-songs links and remaining indexing work](CATALOG.md)
 
 The source files, repair sources, recipe, checksums and scripts are kept here
 so the restoration can be checked and reproduced. Work stays on `main`, with
@@ -22,8 +23,8 @@ ordinary commits instead of release branches, tags or packaged releases.
 We gratefully thank **Special Collections, University of Arkansas Libraries,
 Fayetteville**, and especially **Casiday Long, MLIS, Research Services Coordinator**,
 for preserving the book and generously providing these scans on
-October 27 and 30, 2026, under transaction 50948. Further source credits appear in
-[ACKNOWLEDGMENTS.md](ACKNOWLEDGMENTS.md).
+October 27 and 30 and November 3, 2026, under transaction 50948. Further source
+credits appear in [ACKNOWLEDGMENTS.md](ACKNOWLEDGMENTS.md).
 
 Suggested historical citation: Slater, Will W., compiler. *Church and Revival
 Songs: A Superior Collection of Gospel Songs for Use in Sunday Schools, Church

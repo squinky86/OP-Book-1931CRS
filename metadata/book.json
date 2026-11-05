@@ -19,12 +19,14 @@
   "language": "en",
   "original": {
     "file": "original/M2198.S53_S58_1931.pdf",
-    "sha256": "2d1f7ed47f8071acd5bbbb4ca7dbd0fd7400f8088adc3c22b2fa9caaa345f973",
-    "bytes": 32029570,
-    "pdf_views": 43,
+    "sha256": "b4db98a366452d74d406d34ad587309b9fe668bcecbc8eccdbf33583fdf1bd0f",
+    "bytes": 34948755,
+    "pdf_views": 47,
     "received_on": "2026-10-27",
     "transaction_number": "50948",
-    "additional_scan_received_on": "2026-10-30"
+    "additional_scan_received_on": "2026-10-30",
+    "additional_pages_received_on": "2026-11-03",
+    "assembly": "metadata/source-assembly.json"
   },
   "source": {
     "institution": "University of Arkansas Libraries, Special Collections",
@@ -55,10 +57,10 @@
   },
   "restoration": {
     "recipe": "restoration/recipe.json.gz",
-    "recipe_sha256": "f58ce88c6dce025fd222cf7929c5cbf8169bca0e2564e49c54c7a444beb9b2c2",
-    "reading_views": 84,
+    "recipe_sha256": "52dab7a4233451cdcd249d5855f381b89cc4def3827a7da5adb3ee876b2f068d",
+    "reading_views": 92,
     "method": "Source-pixel cleanup, measured staff rectification, and documented local historical-source repairs. No generated notation or lyrics.",
-    "validation": "All-page source/contact review, native checks on fourteen ordinary pages, local donor checks, and reproducible RGB fingerprints.",
+    "validation": "Prior 84 RGB fingerprints and AVIF bytes retained; eight added views reviewed against native sources, staff overlays and decoded AVIFs. All 92 RGB fingerprints regenerated.",
     "environment": {
       "python": "3.14.4",
       "architecture": "x86_64",
@@ -76,9 +78,9 @@
     "detail_pdf_pages": [
       1,
       2,
-      26,
-      42,
-      43
+      29,
+      46,
+      47
     ],
     "monochrome_when_gray": true,
     "color_chroma": "420",
@@ -105,6 +107,15 @@
       "bytes": 795092,
       "received_on": "2026-10-30",
       "description": "University scan of songs 4 and 5; its native JPEG is embedded in PDF view 4.",
+      "credit": "Special Collections, University of Arkansas Libraries, Fayetteville."
+    },
+    {
+      "id": "crs-additional-pages",
+      "file": "restoration/sources/M2198.S53_S58_1931_additional_pages.pdf",
+      "sha256": "bd7ee4011cd3355909188fb15b9577032e80ca680403c9b3276d5481c5f17c29",
+      "bytes": 2919900,
+      "received_on": "2026-11-03",
+      "description": "Four University spreads for songs 24–25, 38–39, 50–51 and 64–65; native JPEGs embedded in PDF views 14, 20, 26 and 33.",
       "credit": "Special Collections, University of Arkansas Libraries, Fayetteville."
     }
   ]

@@ -1,26 +1,27 @@
 {
   "schema_version": 1,
-  "reviewed_on": "2026-10-30",
+  "reviewed_on": "2026-11-04",
   "reviewer": "Codex",
-  "source_pdf_sha256": "2d1f7ed47f8071acd5bbbb4ca7dbd0fd7400f8088adc3c22b2fa9caaa345f973",
-  "scan_views": 84,
+  "source_pdf_sha256": "b4db98a366452d74d406d34ad587309b9fe668bcecbc8eccdbf33583fdf1bd0f",
+  "scan_views": 92,
   "numbered_entries": 109,
   "additional_entries": 2,
   "total_entries": 111,
-  "absent_numbered_entries": 17,
-  "missing_regions": 7,
-  "reviewed_mappings": 0,
-  "unmapped_entries": 111,
-  "method": "Read all page-heading contact sheets, full shared/continuation page sheets and native printed index; compare existing preservation page descriptions and fragment review. No automatic work matching. Literal-heading recheck: all 84 heading views, all 18 shared/continuation views, full native printed index, and native edge checks for Nos. 12 and 77. Songs 4 and 5: native source and restored-heading review, including the No. 4 continuation in view 7.",
+  "absent_numbered_entries": 9,
+  "missing_regions": 3,
+  "reviewed_mappings": 106,
+  "unmapped_entries": 5,
+  "method": "Read all page-heading contact sheets, full shared/continuation page sheets and native printed index; compare existing preservation page descriptions and fragment review. No automatic work matching. Literal-heading recheck: all 84 heading views, all 18 shared/continuation views, full native printed index, and native edge checks for Nos. 12 and 77. Songs 4 and 5: native source and restored-heading review, including the No. 4 continuation in view 7. November 4: all eight recovered headings, credits and first lines checked against the new University scans; No. 24 continuation recorded.",
   "exceptions": [
     "Printed index repeats Jesus, Saviour, Pilot Me (No. 91); this is one index entry, not evidence of two appearances.",
     "No. 107 has neither surviving music nor a printed index entry; no title or song is invented.",
     "Are You Washed in the Blood is an additional exposed fragment with unverified physical origin.",
     "Printed page labels have not been confidently identified; song numbers are never used as page labels.",
-    "No OpenPsalm work relationships are claimed; all entries remain explicitly Unmapped.",
     "Visible title capitalization and punctuation are retained; normalized prior display titles remain alternate search terms. Typographic spacing is collapsed and apostrophes use Unicode right quotes.",
     "Missing-heading entries use printed-index evidence; the additional exposed fragment has an explicitly supplied identification. No. 12 has a clipped terminal edge; the index question mark remains an alternate, not invented scan content.",
-    "I’ll Be Satisfied and Are You Washed in the Blood retain source-fragment regions in the supporting capture, separate from the 84 reading views."
+    "I’ll Be Satisfied and Are You Washed in the Blood retain source-fragment regions in the supporting capture, separate from the 92 reading views.",
+    "Work relationships and unresolved candidates are documented in catalog-review.json. Index-only and partial-fragment relationships retain their limitations; encrypted-only targets are withheld."
   ],
-  "source_only_fragment_entries": 2
+  "source_only_fragment_entries": 2,
+  "catalog_review": "metadata/catalog-review.json"
 }

@@ -1,33 +1,9 @@
 [
   {
-    "id": "p-absent-24-25",
-    "after_page_id": "p-0ee23bd0b82c",
-    "description": "Absent source content between printed songs 23 and 26",
-    "missing_reason": "No surviving music scan for printed song numbers 24–25. This is an absence marker, not an assertion of the number of lost physical leaves."
-  },
-  {
     "id": "p-absent-28-29",
     "after_page_id": "p-0a39330730a4",
     "description": "Absent source content between printed songs 27 and 30",
     "missing_reason": "No surviving music scan for printed song numbers 28–29. This is an absence marker, not an assertion of the number of lost physical leaves."
-  },
-  {
-    "id": "p-absent-38-39",
-    "after_page_id": "p-24393133e450",
-    "description": "Absent source content between printed songs 37 and 40",
-    "missing_reason": "No surviving music scan for printed song numbers 38–39. This is an absence marker, not an assertion of the number of lost physical leaves."
-  },
-  {
-    "id": "p-absent-50-51",
-    "after_page_id": "p-0973d7309ebd",
-    "description": "Absent source content between printed songs 49 and 52",
-    "missing_reason": "No surviving music scan for printed song numbers 50–51. This is an absence marker, not an assertion of the number of lost physical leaves."
-  },
-  {
-    "id": "p-absent-64-65",
-    "after_page_id": "p-77ed380c8ec5",
-    "description": "Absent source content between printed songs 63 and 66",
-    "missing_reason": "No surviving music scan for printed song numbers 64–65. This is an absence marker, not an assertion of the number of lost physical leaves."
   },
   {
     "id": "p-absent-89-92",

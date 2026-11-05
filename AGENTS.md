@@ -31,7 +31,7 @@
   OpenPsalm website changes remain separate. No framework or release workflow
   is needed.
 - Reuse the concise project description in README.md: the 1931 songbook, the
-  preserved original scan, 84 restored reading views and the limits of repairs.
+  preserved original scan, 92 restored reading views and the limits of repairs.
 - Make the main link “Read the story on OpenPsalm”, pointing to
   `https://openpsalm.com/blog/20270101-church-and-revival-songs`.
   The owner expects that article to become available January 1, 2027; check

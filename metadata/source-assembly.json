@@ -1,0 +1,363 @@
+{
+  "schema_version": 1,
+  "assembled_on": "2026-11-04",
+  "authorization": "Owner requested insertion of the supplied additional scans into the source PDF.",
+  "previous": {
+    "git_commit": "935aad3b5c0b7f56aecf5bc264b41e63dde17983",
+    "file": "original/M2198.S53_S58_1931.pdf",
+    "sha256": "2d1f7ed47f8071acd5bbbb4ca7dbd0fd7400f8088adc3c22b2fa9caaa345f973",
+    "pdf_views": 43
+  },
+  "additional": {
+    "file": "restoration/sources/M2198.S53_S58_1931_additional_pages.pdf",
+    "sha256": "bd7ee4011cd3355909188fb15b9577032e80ca680403c9b3276d5481c5f17c29",
+    "pdf_views": 4,
+    "received_on": "2026-11-03"
+  },
+  "output": {
+    "file": "original/M2198.S53_S58_1931.pdf",
+    "sha256": "b4db98a366452d74d406d34ad587309b9fe668bcecbc8eccdbf33583fdf1bd0f",
+    "pdf_views": 47
+  },
+  "method": "qpdf page insertion with --stream-data=preserve --object-streams=preserve; no image recompression. Extracted JPEG digests checked for every output page.",
+  "segments": [
+    [
+      "previous",
+      "1-13"
+    ],
+    [
+      "additional",
+      "1"
+    ],
+    [
+      "previous",
+      "14-18"
+    ],
+    [
+      "additional",
+      "2"
+    ],
+    [
+      "previous",
+      "19-23"
+    ],
+    [
+      "additional",
+      "3"
+    ],
+    [
+      "previous",
+      "24-29"
+    ],
+    [
+      "additional",
+      "4"
+    ],
+    [
+      "previous",
+      "30-43"
+    ]
+  ],
+  "pages": [
+    {
+      "pdf_page": 1,
+      "input": "previous",
+      "input_page": 1,
+      "jpeg_sha256": "a9f3fa5ea88de57908a6ac13b2577bcfb63968337eb8c779292709da83a27326"
+    },
+    {
+      "pdf_page": 2,
+      "input": "previous",
+      "input_page": 2,
+      "jpeg_sha256": "4a5530466c3838371f4e9f4ba788d3bdf1a2d76fc093998b7db9349ccaa9bbee"
+    },
+    {
+      "pdf_page": 3,
+      "input": "previous",
+      "input_page": 3,
+      "jpeg_sha256": "881ce94601c8c2e538fe21d6de9f8f6cd26ce3c8f413bea9488165ba6e5f5ff5"
+    },
+    {
+      "pdf_page": 4,
+      "input": "previous",
+      "input_page": 4,
+      "jpeg_sha256": "5c698224c0276cb10079c176ad6ea3c09855292ab23060f796d5e72f92f4264f"
+    },
+    {
+      "pdf_page": 5,
+      "input": "previous",
+      "input_page": 5,
+      "jpeg_sha256": "d287b6de3e6baf031b020f6ee093c9b37aa994cdeca088290e3aba973004047f"
+    },
+    {
+      "pdf_page": 6,
+      "input": "previous",
+      "input_page": 6,
+      "jpeg_sha256": "f95edeaabc0c9a9bcb60e001b1131fb9132e7745ed54f55fb0370fda01a715f7"
+    },
+    {
+      "pdf_page": 7,
+      "input": "previous",
+      "input_page": 7,
+      "jpeg_sha256": "49c086968e31cf30889683f5d2c1d59875ddee4c3801881112d510332a086fc1"
+    },
+    {
+      "pdf_page": 8,
+      "input": "previous",
+      "input_page": 8,
+      "jpeg_sha256": "e8e96937dacb99bae350e9742b6343fd8a688c1a867234bf609347e2f48593ee"
+    },
+    {
+      "pdf_page": 9,
+      "input": "previous",
+      "input_page": 9,
+      "jpeg_sha256": "7cf7f39bc9f691ed8f8c2ac7af0556240740a77f92c14d42f9a62d8c85bc9403"
+    },
+    {
+      "pdf_page": 10,
+      "input": "previous",
+      "input_page": 10,
+      "jpeg_sha256": "66901fed1f240cabf70b797c61ac9a17bfa0cdc6f0293aece764f2372317ba2b"
+    },
+    {
+      "pdf_page": 11,
+      "input": "previous",
+      "input_page": 11,
+      "jpeg_sha256": "1a0ee2c2e32e2101938d61fb9d54f48deea31b4f43ea72781502a279b8dd4748"
+    },
+    {
+      "pdf_page": 12,
+      "input": "previous",
+      "input_page": 12,
+      "jpeg_sha256": "a233c7d397b6be7ec3d8919324114cdcdafcbb5949c9d69aadc9dd8f00e4e6a8"
+    },
+    {
+      "pdf_page": 13,
+      "input": "previous",
+      "input_page": 13,
+      "jpeg_sha256": "926445baa971a632406e24df02fc8b0d46079b71f3d349cc251399e8dc4bab84"
+    },
+    {
+      "pdf_page": 14,
+      "input": "additional",
+      "input_page": 1,
+      "jpeg_sha256": "c6f8f2e9e9336cacda0c8d9113a2767b9ac70d949611d3110910a40f5d9c6959"
+    },
+    {
+      "pdf_page": 15,
+      "input": "previous",
+      "input_page": 14,
+      "jpeg_sha256": "6ca525648515739d223fc5c97f2a478157e15e04c14f43b339161a9a94741b68"
+    },
+    {
+      "pdf_page": 16,
+      "input": "previous",
+      "input_page": 15,
+      "jpeg_sha256": "d5e1fed8afd3de08b3de80d33abac2686b935483da486516f29263eaae329d3d"
+    },
+    {
+      "pdf_page": 17,
+      "input": "previous",
+      "input_page": 16,
+      "jpeg_sha256": "7b7e673b73d0340d2199064042b3614c287f878316e8dad2cb2437257306f0dc"
+    },
+    {
+      "pdf_page": 18,
+      "input": "previous",
+      "input_page": 17,
+      "jpeg_sha256": "3582ce122f6e8d8a3e006927a03d7bfa660f59ef1238c0ac7c847c8f90494b9f"
+    },
+    {
+      "pdf_page": 19,
+      "input": "previous",
+      "input_page": 18,
+      "jpeg_sha256": "4efc6fd8e0943e0cdfe120e72ceea1a0b6055f65b3080414ee8ab01d822b5021"
+    },
+    {
+      "pdf_page": 20,
+      "input": "additional",
+      "input_page": 2,
+      "jpeg_sha256": "2c007530e0a87fe9b5a4c98a890d2115fcc29091d510f28226f515bbeba7c2db"
+    },
+    {
+      "pdf_page": 21,
+      "input": "previous",
+      "input_page": 19,
+      "jpeg_sha256": "65a2cd0296b6c44508d15d5cbda96415968e2cf1eb2ed27983e8c465ffd31a27"
+    },
+    {
+      "pdf_page": 22,
+      "input": "previous",
+      "input_page": 20,
+      "jpeg_sha256": "fe569f1fee834b88a301caea6e023db8d6c18546c7271ffb75dd329192f44d6c"
+    },
+    {
+      "pdf_page": 23,
+      "input": "previous",
+      "input_page": 21,
+      "jpeg_sha256": "18b225f09aac6499dc3e0ecf575561c7ee8f5e16437013ffd3b78a55fccbf32e"
+    },
+    {
+      "pdf_page": 24,
+      "input": "previous",
+      "input_page": 22,
+      "jpeg_sha256": "744f452afdc8c314fdc6e58b0c1b7816a6a326c06b2786a552ffdba126028173"
+    },
+    {
+      "pdf_page": 25,
+      "input": "previous",
+      "input_page": 23,
+      "jpeg_sha256": "1f12d4369ebbeefbecbcab78add6b89d536aaf9347a1b26269f593a7df9266fc"
+    },
+    {
+      "pdf_page": 26,
+      "input": "additional",
+      "input_page": 3,
+      "jpeg_sha256": "a975b3f95aebbc6f730425b67d903bf84a49d2591220e2a8f18a44af53cd7fa2"
+    },
+    {
+      "pdf_page": 27,
+      "input": "previous",
+      "input_page": 24,
+      "jpeg_sha256": "125a78cfaeb44a60ddc05c81b07d906b28f5061b0405392f7c13b60db68a3365"
+    },
+    {
+      "pdf_page": 28,
+      "input": "previous",
+      "input_page": 25,
+      "jpeg_sha256": "e5f337de05732f6d316c3ff0ae70843b2649e7ff66ca5715a6a118f8368ecec1"
+    },
+    {
+      "pdf_page": 29,
+      "input": "previous",
+      "input_page": 26,
+      "jpeg_sha256": "4cbc1b94f0c71d6e68cb51ebfc7f8f184af16a91dc4e084feceac99753701857"
+    },
+    {
+      "pdf_page": 30,
+      "input": "previous",
+      "input_page": 27,
+      "jpeg_sha256": "03a343ec3a8beb81989ad9abe920f859145495eecaa1ad602bbf65eb53cba4a0"
+    },
+    {
+      "pdf_page": 31,
+      "input": "previous",
+      "input_page": 28,
+      "jpeg_sha256": "0cd7327a2fd4ae5d35c8b1323b0030f72f603a4596e4a3ec8c3452833f351ccb"
+    },
+    {
+      "pdf_page": 32,
+      "input": "previous",
+      "input_page": 29,
+      "jpeg_sha256": "0ef8f7e68a2279999fc508c6f505e61412213353ff85b9a2f79b59cf854db26d"
+    },
+    {
+      "pdf_page": 33,
+      "input": "additional",
+      "input_page": 4,
+      "jpeg_sha256": "ba173bcce4228016207a55e72310221227229aac064a4f482e5d2ce0cbc47f84"
+    },
+    {
+      "pdf_page": 34,
+      "input": "previous",
+      "input_page": 30,
+      "jpeg_sha256": "7192d2a8c20b996602886e8634a01ec13d7293883fa6509562964805778e2136"
+    },
+    {
+      "pdf_page": 35,
+      "input": "previous",
+      "input_page": 31,
+      "jpeg_sha256": "e6e43022762dc3291a4036af005f32bfc393e7767e45fae8c19d2ae3ce7c51b6"
+    },
+    {
+      "pdf_page": 36,
+      "input": "previous",
+      "input_page": 32,
+      "jpeg_sha256": "748b34289e68e855da141df35980d3a10c665f9f1381e534ca99c4c148f86996"
+    },
+    {
+      "pdf_page": 37,
+      "input": "previous",
+      "input_page": 33,
+      "jpeg_sha256": "2dbcfcc43e34202d625ccdc1abef4704fbaf8b4277ed05da7a2f2be62053dbc4"
+    },
+    {
+      "pdf_page": 38,
+      "input": "previous",
+      "input_page": 34,
+      "jpeg_sha256": "8b08fe0e089474dbf9b10e6bce2ed08819aa4779b61750d4241f9a34817830df"
+    },
+    {
+      "pdf_page": 39,
+      "input": "previous",
+      "input_page": 35,
+      "jpeg_sha256": "7e1c26342de2b6f83e4f910743ad57e13011f5a535a6e0653c871a5683f15d27"
+    },
+    {
+      "pdf_page": 40,
+      "input": "previous",
+      "input_page": 36,
+      "jpeg_sha256": "0c05797f82d7ae375d2dd910fdbaa914bf56795752add99f21a2125f037de6f9"
+    },
+    {
+      "pdf_page": 41,
+      "input": "previous",
+      "input_page": 37,
+      "jpeg_sha256": "4621268c5c889e0c1d5561e4ed230bfc42e36b172de42dbe06f3b31d4f90ebcd"
+    },
+    {
+      "pdf_page": 42,
+      "input": "previous",
+      "input_page": 38,
+      "jpeg_sha256": "397119411e3742769d4a6b70c33b480f9b566785c90dda4014f398373f318356"
+    },
+    {
+      "pdf_page": 43,
+      "input": "previous",
+      "input_page": 39,
+      "jpeg_sha256": "cd6e8b845502e9c55ba11fc44c30231ba91ae92af727b892352f43ae7d91681f"
+    },
+    {
+      "pdf_page": 44,
+      "input": "previous",
+      "input_page": 40,
+      "jpeg_sha256": "6be79f3653d6a3b3fd1e4bce67ac864630851fb29629a111ce55083668ceadba"
+    },
+    {
+      "pdf_page": 45,
+      "input": "previous",
+      "input_page": 41,
+      "jpeg_sha256": "1e6b08f8f93aa873fdf32922c33e0a1c907bd20660141b504e1d313ef079eba3"
+    },
+    {
+      "pdf_page": 46,
+      "input": "previous",
+      "input_page": 42,
+      "jpeg_sha256": "38760948508f874188551d4f17ec6ac048a1e1070cf320acb7f39542f6cb8edd"
+    },
+    {
+      "pdf_page": 47,
+      "input": "previous",
+      "input_page": 43,
+      "jpeg_sha256": "17e4d896e6ed864505c24fe1c51f30662f72dfcb6d2b01b193fa2597c90b1266"
+    }
+  ],
+  "resolved_absence_markers": {
+    "p-absent-24-25": [
+      "p-d27a52f7d67e",
+      "p-b08d9e5e8c54"
+    ],
+    "p-absent-38-39": [
+      "p-0e5f10102df0",
+      "p-1c6471c04d80"
+    ],
+    "p-absent-50-51": [
+      "p-53a5ec2501dc",
+      "p-2754344c1ed0"
+    ],
+    "p-absent-64-65": [
+      "p-cb0af7cdac6a",
+      "p-215897bbf626"
+    ]
+  }
+}

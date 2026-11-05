@@ -7,16 +7,24 @@ The reviewed song indexes stay with the preservation data on `main`:
   Are You Washed in the Blood fragment. Source-only fragments have empty
   reading-page lists and explicit `source_fragments` regions in the supporting
   capture. No. 4 spans reading views 6 and 7; No. 5 appears in view 7.
+  Recovered No. 24 spans views 26 and 27; No. 25 appears below its conclusion.
 - [missing-content.json](metadata/missing-content.json): gaps in the surviving
-  scans. Seventeen numbered titles in the printed index lack music scans.
+  scans. Nine numbered titles in the printed index lack music scans:
+  28–29, 89–92 and 104–106. The November 3 scans recover 24–25, 38–39,
+  50–51 and 64–65.
   No. 107 is absent from both the music and index; its identity is unverified.
 - [index-review.json](metadata/index-review.json) and
   [heading-review.json](metadata/heading-review.json): review notes, literal
   printed headings, alternate search wording and fragment limitations.
 - [openpsalm-manifest.json](metadata/openpsalm-manifest.json): the existing
-  reader integration record, with 84 scan views and seven absence markers.
-  OpenPsalm work mappings remain empty pending review; titles alone do not
-  establish a match.
+  reader integration record, with 92 scan views and three absence markers.
+- [catalog-review.json](metadata/catalog-review.json) and [CATALOG.md](CATALOG.md):
+  all 111 entries checked against the November 4 OP-songs corpus. There are
+  106 work links, including eight qualified index-only relationships and two
+  partial fragments. Two songs need indexing, two encrypted candidates await
+  plaintext verification, and one missing score leaves its translation uncertain.
+  Titles alone do not establish a match; work links do not assert identical
+  arrangements. Both entry inventories contain the same reviewed links.
 
 The manifest retains responsive-image records for unchanged source pixels;
 the new views reference their tracked native AVIFs. A cleaned PDF and responsive

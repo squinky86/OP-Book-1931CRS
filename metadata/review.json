@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "status": "visual-review-complete",
-  "original_pdf_sha256": "2d1f7ed47f8071acd5bbbb4ca7dbd0fd7400f8088adc3c22b2fa9caaa345f973",
+  "original_pdf_sha256": "b4db98a366452d74d406d34ad587309b9fe668bcecbc8eccdbf33583fdf1bd0f",
   "restored_rgb_index": {
     "pages_file": "metadata/pages.json",
-    "sha256": "0d58b0c86b8dbebfbc63dde9664d76f884ac29c07a132e1599ebe967dae28dbd",
+    "sha256": "bb975aa42c2970880e3effeb319a154782c4cde5a893a9fa3ce8478940b2eef1",
     "serialization": "UTF-8 compact JSON array [[id,restored_rgb_sha256],...] in pages.json order; separators comma and colon, no whitespace or trailing newline"
   },
   "scope": {
-    "full_page_views": 84,
-    "native_ordinary_views": 14,
+    "full_page_views": 92,
+    "native_ordinary_views": 22,
     "native_ordinary_ids": [
       "p-5380f5bcc2a2",
       "p-106820a51136",
@@ -24,7 +24,15 @@
       "p-a88754765642",
       "p-4cef13152bf1",
       "p-9862147a82ee",
-      "p-3463e200ec73"
+      "p-3463e200ec73",
+      "p-d27a52f7d67e",
+      "p-b08d9e5e8c54",
+      "p-0e5f10102df0",
+      "p-1c6471c04d80",
+      "p-53a5ec2501dc",
+      "p-2754344c1ed0",
+      "p-cb0af7cdac6a",
+      "p-215897bbf626"
     ],
     "independently_reviewed_special_views": 3,
     "special_ids": [
@@ -38,7 +46,8 @@
       "Local donor music and words compared with surviving source print and donor regions; source-only assemblies checked for unrelated-song contamination.",
       "Supporting overlapping-leaf capture: full upper songs, exposed lower music, torn-seam verses, handwriting and permission footer retained in the source; 18 source-ink regression landmarks checked against retained selection recipes.",
       "Views 6 and 7: all twenty staff bands, song headings, credits, all verses, No. 4 continuation and final bass staves compared with the supplied source; native AVIF decoding reviewed separately.",
-      "All 84 RGB fingerprints match the reviewed restoration masters."
+      "All 92 RGB fingerprints match the reviewed restoration masters.",
+      "November 3 supplemental captures: all 76 staff bands reviewed against native source overlays, with headings, credits, verse text, No. 24 continuation, closing systems and source wear retained."
     ],
     "excludes": [
       "Exhaustive symbolic verification of every note and letter.",
@@ -101,7 +110,7 @@
     "Worn donor strokes, source abrasions, faint print, handwriting and some fold marks remain visible.",
     "Measured flattening preserves sampled source pixels; it does not recover unknown three-dimensional page geometry."
   ],
-  "reviewers": "Codex agents, including separate-agent visual comparisons of the special-page repairs.",
+  "reviewers": "Codex agents, including separate-agent visual comparisons of the special-page repairs. November 4 additions reviewed by Codex; prior separate-agent review is historical.",
   "capture_coverage": [
     {
       "page_id": "p-ec0148267a0c",

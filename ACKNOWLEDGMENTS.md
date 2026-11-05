@@ -5,8 +5,8 @@ Fayetteville**, for preserving this songbook and providing the scans. Special
 thanks to **Casiday Long, MLIS, Research Services Coordinator**, and the Special
 Collections staff for their generous assistance with Jonathan Hood’s request.
 We deeply appreciate the care and time they devoted to making these pages
-available. The scans were delivered on October 27 and 30, 2026, under
-transaction **50948**.
+available. The scans were delivered on October 27 and 30 and November 3, 2026,
+under transaction **50948**.
 
 Library credit:
 

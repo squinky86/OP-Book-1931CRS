@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "reviewed_on": "2026-10-30",
+  "reviewed_on": "2026-11-04",
   "reviewer": "Codex",
-  "source_pdf_sha256": "2d1f7ed47f8071acd5bbbb4ca7dbd0fd7400f8088adc3c22b2fa9caaa345f973",
+  "source_pdf_sha256": "b4db98a366452d74d406d34ad587309b9fe668bcecbc8eccdbf33583fdf1bd0f",
   "method": "Visual heading/index recheck. Titles follow surviving music headings where available; source-only fragment identifications and printed-index evidence remain qualified.",
   "changes": [
     {
@@ -419,6 +419,41 @@
       "entry_id": "e-110",
       "before": "O Happy Day",
       "after": "O Happy Day."
+    },
+    {
+      "entry_id": "e-038",
+      "before": "You Can’t Do Wrong And Get By",
+      "after": "You Can’t Do Wrong and Get By",
+      "reviewed_on": "2026-11-04",
+      "evidence": "New University music scan."
+    },
+    {
+      "entry_id": "e-039",
+      "before": "Because He Loved Me So",
+      "after": "Because He Loved Me So.",
+      "reviewed_on": "2026-11-04",
+      "evidence": "New University music scan."
+    },
+    {
+      "entry_id": "e-051",
+      "before": "In The Service Of My King",
+      "after": "In the Service of My King.",
+      "reviewed_on": "2026-11-04",
+      "evidence": "New University music scan."
+    },
+    {
+      "entry_id": "e-064",
+      "before": "Some One Still Cares",
+      "after": "Someone Still Cares.",
+      "reviewed_on": "2026-11-04",
+      "evidence": "New University music scan."
+    },
+    {
+      "entry_id": "e-065",
+      "before": "By And By",
+      "after": "By and By,",
+      "reviewed_on": "2026-11-04",
+      "evidence": "New University music scan."
     }
   ]
 }

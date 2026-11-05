@@ -14,7 +14,14 @@
     "pages": [
       "p-5380f5bcc2a2"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 753,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": "Inside front cover; no confidently legible printed song number."
   },
   {
@@ -28,7 +35,14 @@
     "credits": [],
     "language": "en",
     "pages": [],
-    "works": [],
+    "works": [
+      {
+        "work_id": 648,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Partial-fragment work identification; the book does not supply a complete score."
+      }
+    ],
     "notes": "Only an exposed lower fragment survives in the supporting overlapping-leaf capture. Number 1 and title are corroborated by the printed index; the heading is obscured in the fragment. Distinct from No. 16, I’ll Be Satisfied Then.",
     "source_fragments": [
       {
@@ -56,7 +70,14 @@
     "pages": [
       "p-63363c5efb1a"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 2044,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted. The Rowe/Denton work; OP-songs 221 is the different Russell/Sellers song."
+      }
+    ],
     "notes": ""
   },
   {
@@ -72,7 +93,14 @@
     "pages": [
       "p-faa10fe2578d"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 2045,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -93,7 +121,14 @@
       "p-9862147a82ee",
       "p-3463e200ec73"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 2046,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": "Begins in reading view 6 and concludes above No. 5 in view 7. Heading, credits and opening words transcribed from the music scan."
   },
   {
@@ -113,7 +148,14 @@
     "pages": [
       "p-3463e200ec73"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 1210,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": "Appears below the conclusion of No. 4 in reading view 7. Heading, printed credits and opening words transcribed from the music scan; the lyric says “Savior’s” while the heading says “Saviour’s”."
   },
   {
@@ -129,7 +171,14 @@
     "pages": [
       "p-90b65ff02f59"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 581,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -145,7 +194,14 @@
     "pages": [
       "p-26d45b90b27b"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 385,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -161,7 +217,14 @@
     "pages": [
       "p-8f631e93f75d"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 1445,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -177,7 +240,14 @@
     "pages": [
       "p-a759da659c01"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 507,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -194,7 +264,14 @@
       "p-745c0509a7f1",
       "p-ea3ad947c2cc"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 2047,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -210,7 +287,14 @@
     "pages": [
       "p-ea3ad947c2cc"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 2048,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -227,7 +311,14 @@
     "pages": [
       "p-6b816c50583f"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 2014,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": " The visible heading ends at the right image edge after WATCHING; the printed index supplies a question mark. No unseen terminal punctuation is invented in the heading transcription."
   },
   {
@@ -243,7 +334,14 @@
     "pages": [
       "p-199f234597a1"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 135,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -259,7 +357,14 @@
     "pages": [
       "p-52fac837eeaf"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 2049,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -275,7 +380,14 @@
     "pages": [
       "p-5c637f9ea781"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 2050,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -291,7 +403,14 @@
     "pages": [
       "p-6f5aa7f22b03"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 552,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -305,7 +424,14 @@
     "pages": [
       "p-a20c77085d59"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 2051,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -319,7 +445,14 @@
     "pages": [
       "p-8e84213fce75"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 2052,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -335,7 +468,14 @@
     "pages": [
       "p-0a07cd264f8d"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 2053,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -351,7 +491,14 @@
     "pages": [
       "p-059a81db8cce"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 2054,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -367,7 +514,14 @@
     "pages": [
       "p-014480458055"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 2055,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -383,7 +537,14 @@
     "pages": [
       "p-13ecf82814cd"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 2056,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -397,36 +558,58 @@
     "pages": [
       "p-0ee23bd0b82c"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 1243,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted. Opening words “When the trumpet shall sound” and Showalter credit agree; the printed lyric credit uses Mrs. R. A. Evilsizer."
+      }
+    ],
     "notes": ""
   },
   {
     "id": "e-024",
     "title": "Consider Him",
     "number": "24",
-    "first_line": "",
+    "first_line": "Are the burdens very heavy You must bear?",
     "alternate_titles": [],
-    "credits": [],
+    "credits": [
+      "T. O. Chisholm",
+      "T. B. Mosley"
+    ],
     "language": "en",
     "pages": [
-      "p-absent-24-25"
+      "p-d27a52f7d67e",
+      "p-b08d9e5e8c54"
     ],
     "works": [],
-    "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page. Title follows the surviving printed index because the music heading is unavailable."
+    "notes": "Music scan supplied by the University on November 3, 2026. Copyright, 1927, by T. B. Mosley. The conclusion is above No. 25 in the next view."
   },
   {
     "id": "e-025",
     "title": "Follow On",
     "number": "25",
-    "first_line": "",
+    "first_line": "My soul o’erflows with joy and peace, Where Jesus shows His face",
     "alternate_titles": [],
-    "credits": [],
+    "credits": [
+      "Mrs. E. Greer Floyd",
+      "F. L. E. (adaptation)",
+      "Jas. B. Franklin"
+    ],
     "language": "en",
     "pages": [
-      "p-absent-24-25"
+      "p-b08d9e5e8c54"
     ],
-    "works": [],
-    "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page. Title follows the surviving printed index because the music heading is unavailable."
+    "works": [
+      {
+        "work_id": 172,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
+    "notes": "Music scan supplied by the University on November 3, 2026. Adapted by F. L. E.; four verses and refrain. Appears below the conclusion of No. 24."
   },
   {
     "id": "e-026",
@@ -441,7 +624,14 @@
     "pages": [
       "p-eafa21aec998"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 2058,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -455,7 +645,14 @@
     "pages": [
       "p-0a39330730a4"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 2012,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -471,7 +668,14 @@
     "pages": [
       "p-absent-28-29"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 651,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Prior reviewed index-title relationship; music is absent, so this edition’s tune, translation and arrangement remain unverified."
+      }
+    ],
     "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page. Title follows the surviving printed index because the music heading is unavailable."
   },
   {
@@ -487,7 +691,14 @@
     "pages": [
       "p-absent-28-29"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 657,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Prior reviewed index-title relationship; music is absent, so this edition’s tune, translation and arrangement remain unverified."
+      }
+    ],
     "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page. Title follows the surviving printed index because the music heading is unavailable."
   },
   {
@@ -501,7 +712,14 @@
     "pages": [
       "p-457c90c3bf31"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 569,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -529,7 +747,14 @@
     "pages": [
       "p-10b0464ba860"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 2060,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -545,7 +770,14 @@
     "pages": [
       "p-f0c251c679ed"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 549,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -561,7 +793,14 @@
     "pages": [
       "p-548eaa3cb02d"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 415,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -575,7 +814,14 @@
     "pages": [
       "p-dee110eafbe4"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 1066,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -592,7 +838,14 @@
       "p-8b9d398c3915",
       "p-24393133e450"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 655,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -608,38 +861,68 @@
     "pages": [
       "p-24393133e450"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 656,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
     "id": "e-038",
-    "title": "You Can’t Do Wrong And Get By",
+    "title": "You Can’t Do Wrong and Get By",
     "number": "38",
-    "first_line": "",
+    "first_line": "There’s a God who’s standing at heaven’s door",
     "alternate_titles": [
-      "You Can't Do Wrong and Get By"
+      "You Can't Do Wrong and Get By",
+      "You Can’t Do Wrong And Get By"
     ],
-    "credits": [],
+    "credits": [
+      "L. A. E.",
+      "Lethal A. Ellis"
+    ],
     "language": "en",
     "pages": [
-      "p-absent-38-39"
+      "p-0e5f10102df0"
     ],
-    "works": [],
-    "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page. Title follows the surviving printed index because the music heading is unavailable."
+    "works": [
+      {
+        "work_id": 2061,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
+    "notes": "Music scan supplied by the University on November 3, 2026. Copyright, 1929, by Lethal A. Ellis. Three verses and chorus; binding-related wear remains."
   },
   {
     "id": "e-039",
-    "title": "Because He Loved Me So",
+    "title": "Because He Loved Me So.",
     "number": "39",
-    "first_line": "",
-    "alternate_titles": [],
-    "credits": [],
+    "first_line": "Why did my Saviour come to earth, And to the humble go?",
+    "alternate_titles": [
+      "Because He Loved Me So"
+    ],
+    "credits": [
+      "J. G. D.",
+      "J. G. Dailey"
+    ],
     "language": "en",
     "pages": [
-      "p-absent-38-39"
+      "p-1c6471c04d80"
     ],
-    "works": [],
-    "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page. Title follows the surviving printed index because the music heading is unavailable."
+    "works": [
+      {
+        "work_id": 573,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
+    "notes": "Music scan supplied by the University on November 3, 2026. Copyright, 1892, by J. G. Dailey. Used by permission; four verses and chorus."
   },
   {
     "id": "e-040",
@@ -654,7 +937,14 @@
     "pages": [
       "p-fd0d5791f13c"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 725,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -670,7 +960,14 @@
     "pages": [
       "p-9ba80582419b"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 2033,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -684,7 +981,14 @@
     "pages": [
       "p-95c30a08828b"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 488,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -700,7 +1004,14 @@
     "pages": [
       "p-3f12be8fe0c0"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 2062,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -717,7 +1028,14 @@
       "p-65b7601a9584",
       "p-237df902ff4e"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 544,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -731,7 +1049,14 @@
     "pages": [
       "p-237df902ff4e"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 991,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -747,7 +1072,14 @@
     "pages": [
       "p-eb9c75e12a4a"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 567,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -761,7 +1093,14 @@
     "pages": [
       "p-ba391313f21d"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 2063,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -775,7 +1114,14 @@
     "pages": [
       "p-e754a244653b"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 2064,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -791,38 +1137,66 @@
     "pages": [
       "p-0973d7309ebd"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 127,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
     "id": "e-050",
     "title": "Worthy Art Thou",
     "number": "50",
-    "first_line": "",
+    "first_line": "Worthy of praise is Christ our Redeemer",
     "alternate_titles": [],
-    "credits": [],
+    "credits": [
+      "T. S. T.",
+      "Tillit S. Teddlie"
+    ],
     "language": "en",
     "pages": [
-      "p-absent-50-51"
+      "p-53a5ec2501dc"
     ],
-    "works": [],
-    "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page. Title follows the surviving printed index because the music heading is unavailable."
+    "works": [
+      {
+        "work_id": 2065,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted. Same work; source prints copyright 1929 while the corpus says 1930. Record the discrepancy for catalog review."
+      }
+    ],
+    "notes": "Music scan supplied by the University on November 3, 2026. Printed copyright is 1929; OP-songs 2065 currently dates the work 1930. Matching words/composer; this discrepancy does not establish identical arrangements."
   },
   {
     "id": "e-051",
-    "title": "In The Service Of My King",
+    "title": "In the Service of My King.",
     "number": "51",
-    "first_line": "",
+    "first_line": "To the harvest fields I will gladly go",
     "alternate_titles": [
-      "In the Service of My King"
+      "In the Service of My King",
+      "In The Service Of My King"
     ],
-    "credits": [],
+    "credits": [
+      "T. S. T.",
+      "Tillit S. Teddlie"
+    ],
     "language": "en",
     "pages": [
-      "p-absent-50-51"
+      "p-2754344c1ed0"
     ],
-    "works": [],
-    "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page. Title follows the surviving printed index because the music heading is unavailable."
+    "works": [
+      {
+        "work_id": 491,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
+    "notes": "Music scan supplied by the University on November 3, 2026. Used by permission of the author. Four verses and refrain; source crease retained."
   },
   {
     "id": "e-052",
@@ -835,7 +1209,14 @@
     "pages": [
       "p-0ed5f11a6c1d"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 2066,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -851,7 +1232,14 @@
     "pages": [
       "p-9ae8ca7e6f32"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 2067,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -867,7 +1255,14 @@
     "pages": [
       "p-93e142a7cd54"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 2068,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -884,7 +1279,14 @@
     "pages": [
       "p-9e3b93494afb"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 470,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": " Printed index wording: Lilly of the Valley. The surviving music heading supplies the displayed title."
   },
   {
@@ -900,7 +1302,14 @@
     "pages": [
       "p-0c4a832ebfcb"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 2069,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -916,7 +1325,14 @@
     "pages": [
       "p-668edc85a015"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 2070,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -932,7 +1348,14 @@
     "pages": [
       "p-2b7a5a247d3b"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 299,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -948,7 +1371,14 @@
     "pages": [
       "p-69c4897b0f9f"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 1302,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted. Cataloged by the first line “Jesus, My Savior, to Bethlehem Came”; E. E. Hasty credit agrees. Corpus lyric attribution is anonymous; scan prints E. E. H."
+      }
+    ],
     "notes": ""
   },
   {
@@ -965,7 +1395,14 @@
       "p-13fc745fc47a",
       "p-aae5a13030ae"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 620,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -981,7 +1418,14 @@
     "pages": [
       "p-aae5a13030ae"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 336,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -997,7 +1441,14 @@
     "pages": [
       "p-72c27ed717c6"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 2071,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -1013,38 +1464,60 @@
     "pages": [
       "p-77ed380c8ec5"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 748,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
     "id": "e-064",
-    "title": "Some One Still Cares",
+    "title": "Someone Still Cares.",
     "number": "64",
-    "first_line": "",
-    "alternate_titles": [],
-    "credits": [],
+    "first_line": "When troubles or sorrows o’ertake you",
+    "alternate_titles": [
+      "Some One Still Cares"
+    ],
+    "credits": [
+      "James Rowe",
+      "Homer F. Morris"
+    ],
     "language": "en",
     "pages": [
-      "p-absent-64-65"
+      "p-cb0af7cdac6a"
     ],
     "works": [],
-    "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page. Title follows the surviving printed index because the music heading is unavailable."
+    "notes": "Music scan supplied by the University on November 3, 2026. Heading says “Someone”; printed index says “Some One”. Owner line: Homer F. Morris, owner, 1926. Three verses and refrain; abrasion through the refrain at the binding remains."
   },
   {
     "id": "e-065",
-    "title": "By And By",
+    "title": "By and By,",
     "number": "65",
-    "first_line": "",
+    "first_line": "It may be far, it may be near, There is a hope, there is a fear",
     "alternate_titles": [
-      "By and By"
+      "By and By",
+      "By And By"
     ],
-    "credits": [],
+    "credits": [
+      "R. M. McIntosh"
+    ],
     "language": "en",
     "pages": [
-      "p-absent-64-65"
+      "p-215897bbf626"
     ],
-    "works": [],
-    "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page. Title follows the surviving printed index because the music heading is unavailable."
+    "works": [
+      {
+        "work_id": 137,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted. Same work as OP-songs 137: four verses, refrain, McIntosh credit and melodic opening agree, with rhythmic notation changed from 3/2 to 6/8. The corpus title is literally “The Glorious  and By” and needs editorial correction. OP-songs 1551 is a different W. T. Dale work."
+      }
+    ],
+    "notes": "Music scan supplied by the University on November 3, 2026. The heading ends with a comma. Four verses and chorus; the source uses 3/2 time. This is the work in OP-songs 137, whose arrangement uses 6/8, not the W. T. Dale song in OP-songs 1551."
   },
   {
     "id": "e-066",
@@ -1059,7 +1532,14 @@
     "pages": [
       "p-a53b32dd9b9c"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 484,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": " Printed index wording: What Shall Our Answer Be?. The surviving music heading supplies the displayed title."
   },
   {
@@ -1075,7 +1555,14 @@
     "pages": [
       "p-2404a27ea87d"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 300,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -1091,7 +1578,14 @@
     "pages": [
       "p-6ed69d621262"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 124,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -1108,7 +1602,14 @@
     "pages": [
       "p-c9a485c48330"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 2073,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": " Printed index wording: Sheltering by Atoning Grace. The surviving music heading supplies the displayed title."
   },
   {
@@ -1141,7 +1642,14 @@
     "pages": [
       "p-685e4708c675"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 732,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -1157,7 +1665,14 @@
     "pages": [
       "p-685e4708c675"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 498,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted. Retain existing relationship to the Hart/Wilson work 498; do not substitute the Teddlie song 169 with the same title. Donor repairs remain local, not evidence of identical complete arrangements."
+      }
+    ],
     "notes": ""
   },
   {
@@ -1173,7 +1688,14 @@
     "pages": [
       "p-ca739c25b57b"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 120,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -1189,7 +1711,14 @@
     "pages": [
       "p-28be6a209775"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 205,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -1205,7 +1734,14 @@
     "pages": [
       "p-f62bbd5dc129"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 751,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -1221,7 +1757,14 @@
     "pages": [
       "p-583d18bd1672"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 453,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -1237,7 +1780,14 @@
     "pages": [
       "p-70b4f873e509"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 334,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -1251,7 +1801,14 @@
     "pages": [
       "p-f74ae3fb63aa"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 2011,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -1268,7 +1825,14 @@
       "p-f74ae3fb63aa",
       "p-ed3029abffba"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 2075,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -1285,7 +1849,14 @@
     "pages": [
       "p-ed3029abffba"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 2002,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted. Same Slade/Everett work; scan says “Who at my door”, corpus says “Who at the door”. Wording and arrangements are not asserted identical."
+      }
+    ],
     "notes": " Printed index wording: Who at My Door Is Knocking?. The surviving music heading supplies the displayed title."
   },
   {
@@ -1301,7 +1872,14 @@
     "pages": [
       "p-e9e528e2ca59"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 485,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -1317,7 +1895,14 @@
     "pages": [
       "p-e9e528e2ca59"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 335,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -1333,7 +1918,14 @@
     "pages": [
       "p-b8146482f6b8"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 76,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -1349,7 +1941,14 @@
     "pages": [
       "p-b8146482f6b8"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 204,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -1365,7 +1964,14 @@
     "pages": [
       "p-521079c49cd2"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 2076,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -1381,7 +1987,14 @@
     "pages": [
       "p-521079c49cd2"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 611,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -1397,7 +2010,14 @@
     "pages": [
       "p-f67022ab3ca1"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 82,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -1413,7 +2033,14 @@
     "pages": [
       "p-f67022ab3ca1"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 78,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -1427,7 +2054,14 @@
     "pages": [
       "p-absent-89-92"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 387,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Prior reviewed index-title relationship; music is absent, so this edition’s tune, translation and arrangement remain unverified."
+      }
+    ],
     "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page. Title follows the surviving printed index because the music heading is unavailable."
   },
   {
@@ -1455,7 +2089,14 @@
     "pages": [
       "p-absent-89-92"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 281,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Prior reviewed index-title relationship; music is absent, so this edition’s tune, translation and arrangement remain unverified."
+      }
+    ],
     "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page. Title follows the surviving printed index because the music heading is unavailable."
   },
   {
@@ -1469,7 +2110,14 @@
     "pages": [
       "p-absent-89-92"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 605,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Prior reviewed index-title relationship; music is absent, so this edition’s tune, translation and arrangement remain unverified."
+      }
+    ],
     "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page. Title follows the surviving printed index because the music heading is unavailable."
   },
   {
@@ -1485,7 +2133,14 @@
     "pages": [
       "p-88d8f68a04f3"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 90,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -1504,7 +2159,14 @@
       "p-88d8f68a04f3",
       "p-dbfd16eeaeda"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 268,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": " Printed index wording: Saviour, More Than Life. The surviving music heading supplies the displayed title."
   },
   {
@@ -1520,7 +2182,14 @@
     "pages": [
       "p-dbfd16eeaeda"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 396,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -1537,7 +2206,14 @@
     "pages": [
       "p-1b665e1c7d4b"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 392,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": " Printed index wording: I Will Follow. The surviving music heading supplies the displayed title."
   },
   {
@@ -1553,7 +2229,14 @@
     "pages": [
       "p-1b665e1c7d4b"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 722,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -1569,7 +2252,14 @@
     "pages": [
       "p-4e3a9d48237c"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 490,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -1585,7 +2275,14 @@
     "pages": [
       "p-4e3a9d48237c"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 699,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -1599,7 +2296,14 @@
     "pages": [
       "p-0762fc34c7e6"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 243,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -1615,7 +2319,14 @@
     "pages": [
       "p-0762fc34c7e6"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 121,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -1631,7 +2342,14 @@
     "pages": [
       "p-8a7f9d19310a"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 47,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -1645,7 +2363,14 @@
     "pages": [
       "p-8a7f9d19310a"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 2010,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -1661,7 +2386,14 @@
     "pages": [
       "p-absent-104-107"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 252,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Prior reviewed index-title relationship; music is absent, so this edition’s tune, translation and arrangement remain unverified."
+      }
+    ],
     "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page. Title follows the surviving printed index because the music heading is unavailable."
   },
   {
@@ -1675,7 +2407,14 @@
     "pages": [
       "p-absent-104-107"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 105,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Prior reviewed index-title relationship; music is absent, so this edition’s tune, translation and arrangement remain unverified."
+      }
+    ],
     "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page. Title follows the surviving printed index because the music heading is unavailable."
   },
   {
@@ -1691,7 +2430,14 @@
     "pages": [
       "p-absent-104-107"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 604,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Prior reviewed index-title relationship; music is absent, so this edition’s tune, translation and arrangement remain unverified."
+      }
+    ],
     "notes": "Title and number transcribed from the printed index; the music page is absent. The index mention is not counted as music on the index page. Title follows the surviving printed index because the music heading is unavailable."
   },
   {
@@ -1707,7 +2453,14 @@
     "pages": [
       "p-a88754765642"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 206,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -1723,7 +2476,14 @@
     "pages": [
       "p-a88754765642"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 362,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -1739,7 +2499,14 @@
     "pages": [
       "p-a88754765642"
     ],
-    "works": [],
+    "works": [
+      {
+        "work_id": 400,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Catalog work relationship; complete engraving, arrangement and verse equivalence are not asserted."
+      }
+    ],
     "notes": ""
   },
   {
@@ -1751,7 +2518,14 @@
     "credits": [],
     "language": "en",
     "pages": [],
-    "works": [],
+    "works": [
+      {
+        "work_id": 582,
+        "language": "en",
+        "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+        "notes": "Partial-fragment work identification; the book does not supply a complete score."
+      }
+    ],
     "notes": "Exposed lower fragment in the supporting overlapping-leaf capture. Identification follows surviving words and the preservation review; physical origin within this edition is unverified. No complete text or score is claimed. No title heading survives in this fragment; this supplied identification is not claimed as a literal surviving heading.",
     "source_fragments": [
       {

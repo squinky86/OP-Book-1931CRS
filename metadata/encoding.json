@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "format": "AVIF",
-  "page_count": 84,
+  "page_count": 92,
   "resolution": "one native-resolution image per page",
   "bit_depth": 8,
   "quality": {
@@ -10,9 +10,9 @@
     "detail_source_pdf_pages": [
       1,
       2,
-      26,
-      42,
-      43
+      29,
+      46,
+      47
     ]
   },
   "speed": 0,
@@ -21,7 +21,7 @@
     "monochrome": "400",
     "color": "420",
     "monochrome_condition": "Every source RGB pixel has exactly equal channels.",
-    "monochrome_page_count": 82,
+    "monochrome_page_count": 90,
     "color_page_count": 2
   },
   "color_space": "sRGB; unprofiled source RGB interpreted as sRGB",
@@ -49,8 +49,8 @@
     "limits": "Sample-supported selection; no claim of an exhaustive global size minimum or every-glyph visual certification."
   },
   "verification": {
-    "files": 84,
-    "bytes": 9636270,
+    "files": 92,
+    "bytes": 10344904,
     "checks": [
       "All source/restoration lineage and recorded donor-region approvals verified",
       "All final file digests and dimensions verified",
@@ -211,9 +211,9 @@
         "result": "No added musical or textual ambiguity observed in the compared regions."
       },
       {
-        "sequence": 27,
+        "sequence": 29,
         "page_id": "p-0a39330730a4",
-        "file": "pages/0027.avif",
+        "file": "pages/0029.avif",
         "sha256": "b80f3259c0d61ed5fd7ee16bf8e44571687f9329546cca8db46e9a733c0dc230",
         "native_regions": [
           [
@@ -227,9 +227,9 @@
         "result": "No added musical or textual ambiguity observed in the compared regions."
       },
       {
-        "sequence": 51,
+        "sequence": 57,
         "page_id": "p-668edc85a015",
-        "file": "pages/0051.avif",
+        "file": "pages/0057.avif",
         "sha256": "f06f39d848004d697902928c2d9a06ca6fca3278c4b425f036ab88165422a25b",
         "native_regions": [
           [
@@ -243,9 +243,9 @@
         "result": "No added musical or textual ambiguity observed in the compared regions."
       },
       {
-        "sequence": 64,
+        "sequence": 72,
         "page_id": "p-685e4708c675",
-        "file": "pages/0064.avif",
+        "file": "pages/0072.avif",
         "sha256": "3134d05195bdb51e8d73948362da28fe53e3f20114720b7406936f368883cefc",
         "native_regions": [
           [
@@ -260,9 +260,9 @@
         "independent_review": "A second Codex review confirmed the original diamond and oval remain distinct without a third head; key, clef, neighboring hollow head and beam retain structure at native, 2x and 4x inspection."
       },
       {
-        "sequence": 83,
+        "sequence": 91,
         "page_id": "p-4cef13152bf1",
-        "file": "pages/0083.avif",
+        "file": "pages/0091.avif",
         "sha256": "2b4ef96ca02e1e366fe55d7bfe7f3a1db1374682193725bdc3ad4b8866f09d24",
         "native_regions": [
           [
@@ -276,9 +276,9 @@
         "result": "No added musical or textual ambiguity observed in the compared regions."
       },
       {
-        "sequence": 84,
+        "sequence": 92,
         "page_id": "p-c88851ff7b1c",
-        "file": "pages/0084.avif",
+        "file": "pages/0092.avif",
         "sha256": "270f5c0e29277ce8d046f97723a872eaf5039e8fe4acfeb303c746602867166a",
         "native_regions": [
           [
@@ -289,6 +289,188 @@
           ]
         ],
         "reviewed_features": "Faint penciled arithmetic and retained cover color.",
+        "result": "No added musical or textual ambiguity observed in the compared regions."
+      },
+      {
+        "sequence": 26,
+        "page_id": "p-d27a52f7d67e",
+        "file": "pages/0026.avif",
+        "sha256": "795f4c8ffad8fe2fc653c87d1f6cea6399d52b7312288f2ee69bf07f2778a862",
+        "native_regions": [
+          [
+            0,
+            0,
+            892,
+            420
+          ],
+          [
+            0,
+            1116,
+            892,
+            1516
+          ]
+        ],
+        "reviewed_features": "Headings and credits, opening and closing music/lyrics, accidentals, repeat endings and final bass staves; source crease at No. 64 checked separately.",
+        "result": "No added musical or textual ambiguity observed in the compared regions."
+      },
+      {
+        "sequence": 27,
+        "page_id": "p-b08d9e5e8c54",
+        "file": "pages/0027.avif",
+        "sha256": "e72414d00c2f754eaf2e6a1674176933fd8dab05b4cb894ee15a89bb5b60e7c6",
+        "native_regions": [
+          [
+            0,
+            0,
+            931,
+            420
+          ],
+          [
+            0,
+            1149,
+            931,
+            1549
+          ]
+        ],
+        "reviewed_features": "Headings and credits, opening and closing music/lyrics, accidentals, repeat endings and final bass staves; source crease at No. 64 checked separately.",
+        "result": "No added musical or textual ambiguity observed in the compared regions."
+      },
+      {
+        "sequence": 38,
+        "page_id": "p-0e5f10102df0",
+        "file": "pages/0038.avif",
+        "sha256": "88a4ca23a52e1e4505d5b4aa3f88f10df355480dfb5b60a315c7a0ed40663e95",
+        "native_regions": [
+          [
+            0,
+            0,
+            895,
+            420
+          ],
+          [
+            0,
+            1131,
+            895,
+            1531
+          ]
+        ],
+        "reviewed_features": "Headings and credits, opening and closing music/lyrics, accidentals, repeat endings and final bass staves; source crease at No. 64 checked separately.",
+        "result": "No added musical or textual ambiguity observed in the compared regions."
+      },
+      {
+        "sequence": 39,
+        "page_id": "p-1c6471c04d80",
+        "file": "pages/0039.avif",
+        "sha256": "03fe1b1a8391010a326d4813e1c91d8ea4e4b01704497585012a5cc4b0a1637a",
+        "native_regions": [
+          [
+            0,
+            0,
+            922,
+            420
+          ],
+          [
+            0,
+            1129,
+            922,
+            1529
+          ]
+        ],
+        "reviewed_features": "Headings and credits, opening and closing music/lyrics, accidentals, repeat endings and final bass staves; source crease at No. 64 checked separately.",
+        "result": "No added musical or textual ambiguity observed in the compared regions."
+      },
+      {
+        "sequence": 50,
+        "page_id": "p-53a5ec2501dc",
+        "file": "pages/0050.avif",
+        "sha256": "45a64d067243d087af58f3b4a23c80c8171e50ca2460195d583499661254b437",
+        "native_regions": [
+          [
+            0,
+            0,
+            910,
+            420
+          ],
+          [
+            0,
+            1141,
+            910,
+            1541
+          ]
+        ],
+        "reviewed_features": "Headings and credits, opening and closing music/lyrics, accidentals, repeat endings and final bass staves; source crease at No. 64 checked separately.",
+        "result": "No added musical or textual ambiguity observed in the compared regions."
+      },
+      {
+        "sequence": 51,
+        "page_id": "p-2754344c1ed0",
+        "file": "pages/0051.avif",
+        "sha256": "d9dc7d32ec92ded781d579becac31e48bafec5ddbba90ecd61a22205cd1c3cd8",
+        "native_regions": [
+          [
+            0,
+            0,
+            920,
+            420
+          ],
+          [
+            0,
+            1153,
+            920,
+            1553
+          ]
+        ],
+        "reviewed_features": "Headings and credits, opening and closing music/lyrics, accidentals, repeat endings and final bass staves; source crease at No. 64 checked separately.",
+        "result": "No added musical or textual ambiguity observed in the compared regions."
+      },
+      {
+        "sequence": 64,
+        "page_id": "p-cb0af7cdac6a",
+        "file": "pages/0064.avif",
+        "sha256": "f2a70c2d3b19a15336b440b7b35697a2795e2427596080daae2b8506a2d08dea",
+        "native_regions": [
+          [
+            0,
+            0,
+            902,
+            420
+          ],
+          [
+            0,
+            650,
+            902,
+            1020
+          ],
+          [
+            0,
+            1140,
+            902,
+            1540
+          ]
+        ],
+        "reviewed_features": "Headings and credits, opening and closing music/lyrics, accidentals, repeat endings and final bass staves; source crease at No. 64 checked separately.",
+        "result": "No added musical or textual ambiguity observed in the compared regions."
+      },
+      {
+        "sequence": 65,
+        "page_id": "p-215897bbf626",
+        "file": "pages/0065.avif",
+        "sha256": "7e168576932408bfcca38bddd15059ffe4a68aa281e0817049118d3ae91f8702",
+        "native_regions": [
+          [
+            0,
+            0,
+            917,
+            420
+          ],
+          [
+            0,
+            1133,
+            917,
+            1533
+          ]
+        ],
+        "reviewed_features": "Headings and credits, opening and closing music/lyrics, accidentals, repeat endings and final bass staves; source crease at No. 64 checked separately.",
         "result": "No added musical or textual ambiguity observed in the compared regions."
       }
     ]

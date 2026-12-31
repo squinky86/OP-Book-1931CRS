@@ -14,6 +14,7 @@ Nos. 31 and 70 have encrypted candidate files (2059 and 2074), with January 1, 2
 
 | Book no. | Printed title / fragment identification | OP-songs source | Review status |
 | --- | --- | --- | --- |
+| Unnumbered | Are You Washed in the Blood | [582 — Are You Washed in the Blood?](https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/582/song.toml) | Partial fragment |
 | Unnumbered | Watching You. | [753 — Watching You](https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/753/song.toml) | Work identified |
 | 1 | I’ll Be Satisfied | [648 — I’ll Be Satisfied](https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/648/song.toml) | Partial fragment |
 | 2 | Wonderful Jesus. | [2044 — Wonderful Jesus](https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/2044/song.toml) | Work identified |
@@ -124,4 +125,3 @@ Nos. 31 and 70 have encrypted candidate files (2059 and 2074), with January 1, 2
 | 108 | Revive Us Again. | [206 — Revive Us Again](https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/206/song.toml) | Work identified |
 | 109 | Jesus Shall Reign. | [362 — Jesus Shall Reign](https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/362/song.toml) | Work identified |
 | 110 | O Happy Day. | [400 — O, Happy Day](https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/400/song.toml) | Work identified |
-| Unnumbered | Are You Washed in the Blood | [582 — Are You Washed in the Blood?](https://github.com/squinky86/OP-songs/blob/3c44982d7dca114e4bf5aa7b8413e57f4804a094/582/song.toml) | Partial fragment |

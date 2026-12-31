@@ -3455,6 +3455,37 @@
   ],
   "entries": [
     {
+      "id": "e-washed-fragment",
+      "title": "Are You Washed in the Blood",
+      "number": null,
+      "first_line": "",
+      "alternate_titles": [],
+      "credits": [],
+      "language": "en",
+      "pages": [],
+      "works": [
+        {
+          "work_id": 582,
+          "language": "en",
+          "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
+          "notes": "Partial-fragment work identification; the book does not supply a complete score."
+        }
+      ],
+      "notes": "Exposed lower fragment in the supporting overlapping-leaf capture. Identification follows surviving words and the preservation review; physical origin within this edition is unverified. No complete text or score is claimed. No title heading survives in this fragment; this supplied identification is not claimed as a literal surviving heading.",
+      "source_fragments": [
+        {
+          "source_id": "crs-overlapping-leaves",
+          "region": [
+            0,
+            1135,
+            1396,
+            2240
+          ],
+          "supporting_view_id": "p-ec0148267a0c"
+        }
+      ]
+    },
+    {
       "id": "e-watching-you",
       "title": "Watching You.",
       "number": null,
@@ -5963,37 +5994,6 @@
         }
       ],
       "notes": ""
-    },
-    {
-      "id": "e-washed-fragment",
-      "title": "Are You Washed in the Blood",
-      "number": null,
-      "first_line": "",
-      "alternate_titles": [],
-      "credits": [],
-      "language": "en",
-      "pages": [],
-      "works": [
-        {
-          "work_id": 582,
-          "language": "en",
-          "reviewed_by": "Codex, 2026-11-04; OP-songs 3c44982d7dca",
-          "notes": "Partial-fragment work identification; the book does not supply a complete score."
-        }
-      ],
-      "notes": "Exposed lower fragment in the supporting overlapping-leaf capture. Identification follows surviving words and the preservation review; physical origin within this edition is unverified. No complete text or score is claimed. No title heading survives in this fragment; this supplied identification is not claimed as a literal surviving heading.",
-      "source_fragments": [
-        {
-          "source_id": "crs-overlapping-leaves",
-          "region": [
-            0,
-            1135,
-            1396,
-            2240
-          ],
-          "supporting_view_id": "p-ec0148267a0c"
-        }
-      ]
     }
   ],
   "assets": [

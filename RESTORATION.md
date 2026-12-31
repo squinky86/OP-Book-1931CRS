@@ -49,7 +49,8 @@ Its native JPEG is preserved without recompression; source regions and the
 reviewed selection recipes remain in the metadata and recipe's `supporting_views`.
 It is separate from the 92 reading views. The lower fragments are partial
 because other leaves cover them; covered or missing passages are not recreated.
-The physical origin of the exposed *Are You Washed* fragment is unverified.
+The OpenPsalm maintainer identifies *Are You Washed in the Blood* as an unnumbered
+bonus song placed before *Watching You* and the numbered songs.
 *I’ll Be Satisfied* differs from the complete *I’ll Be Satisfied Then*, No. 16,
 elsewhere in the book.
 

@@ -3,8 +3,9 @@
 The reviewed song indexes stay with the preservation data on `main`:
 
 - [entries.json](metadata/entries.json): 111 indexed appearances, including 109
-  numbered entries, Watching You inside the front cover and the exposed
-  Are You Washed in the Blood fragment. Source-only fragments have empty
+  numbered entries. Two unnumbered bonus songs come first: Are You Washed in
+  the Blood, surviving only as an exposed fragment, and Watching You, inside
+  the front cover. Source-only fragments have empty
   reading-page lists and explicit `source_fragments` regions in the supporting
   capture. No. 4 spans reading views 6 and 7; No. 5 appears in view 7.
   Recovered No. 24 spans views 26 and 27; No. 25 appears below its conclusion.
